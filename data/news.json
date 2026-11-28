@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-11-28-18h",
+      "date": "2026-11-28",
+      "slot": "18h",
+      "publishedAt": "2026-11-28T22:00:02.589Z",
+      "items": [
+        {
+          "id": "JlaW5vLXVuaWRvLw",
+          "title": "Ataque hacker derruba sistemas de previdência do governo do Reino Unido",
+          "originalTitle": "Ataque hacker derruba sistemas de previdência do governo do Reino Unido",
+          "summary": "Ainda não há previsão para o restabelecimento dos serviços, mas governo garantiu que aposentadorias e benefícios sociais serão pagos normalmente O post Ataque hacker derruba sistemas de previdência do governo do Reino Unido apareceu primeiro em Olhar Digital .",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/11/28/seguranca/ataque-hacker-derruba-sistemas-de-previdencia-do-governo-do-reino-unido/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-11-28T18:30:00.000Z",
+          "alsoIn": [],
+          "score": 5.54
+        },
+        {
+          "id": "FzLWFudW5jaW9zLw",
+          "title": "SleeperWidget: anúncios ativavam coleta em campanha com mais de 250 listagens",
+          "originalTitle": "SleeperWidget: anúncios ativavam coleta em campanha com mais de 250 listagens",
+          "summary": "A Microsoft identificou mais de 250 listagens ligadas à campanha SleeperWidget em lojas do Edge, Chrome e Firefox. Em uma amostra, a instalação iniciada por um anúncio pago ativava funções adicionais, incluindo coleta de URLs e títulos de páginas. Mais de um milhão de identificadores bloqueados no…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/sleeperwidget-extensoes-ativadas-anuncios/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-11-28T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 3.96
+        },
+        {
+          "id": "Fpcy1hdmFuY2FtLw",
+          "title": "Ataques ao varejo sobem 28% e fraudes digitais avançam",
+          "originalTitle": "Ataques ao varejo sobem 28% e fraudes digitais avançam",
+          "summary": "Levantamento da Check Point Research (CPR), divisão de inteligência de ameaças da Check Point Software, revela que os ataques cibernéticos contra organizações do setor de Bens de Consumo e Serviços, que inclui varejistas e lojas on-line, aumentaram 28% em setembro e outubro de 2026 em relação à…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/ataques-ao-varejo-sobem-28-e-fraudes-digitais-avancam/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-11-27T18:28:18.000Z",
+          "alsoIn": [],
+          "score": 3.92
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-12h",
       "date": "2026-11-28",
       "slot": "12h",
@@ -1148,7 +1213,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T17:16:36.503Z",
+  "updatedAt": "2026-11-28T22:00:02.589Z",
   "sources": [
     {
       "name": "CISO Advisor",
