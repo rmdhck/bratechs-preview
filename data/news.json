@@ -4,7 +4,7 @@
       "id": "2026-11-28-18h",
       "date": "2026-11-28",
       "slot": "18h",
-      "publishedAt": "2026-11-28T22:00:02.589Z",
+      "publishedAt": "2026-11-29T01:48:33.928Z",
       "items": [
         {
           "id": "JlaW5vLXVuaWRvLw",
@@ -23,26 +23,7 @@
           },
           "publishedAt": "2026-11-28T18:30:00.000Z",
           "alsoIn": [],
-          "score": 5.54
-        },
-        {
-          "id": "FzLWFudW5jaW9zLw",
-          "title": "SleeperWidget: anúncios ativavam coleta em campanha com mais de 250 listagens",
-          "originalTitle": "SleeperWidget: anúncios ativavam coleta em campanha com mais de 250 listagens",
-          "summary": "A Microsoft identificou mais de 250 listagens ligadas à campanha SleeperWidget em lojas do Edge, Chrome e Firefox. Em uma amostra, a instalação iniciada por um anúncio pago ativava funções adicionais, incluindo coleta de URLs e títulos de páginas. Mais de um milhão de identificadores bloqueados no…",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://minutodaseguranca.blog.br/sleeperwidget-extensoes-ativadas-anuncios/",
-          "source": {
-            "name": "Minuto da Segurança",
-            "home": "https://minutodaseguranca.blog.br"
-          },
-          "publishedAt": "2026-11-28T06:00:00.000Z",
-          "alsoIn": [],
-          "score": 3.96
+          "score": 4.98
         },
         {
           "id": "Fpcy1hdmFuY2FtLw",
@@ -61,7 +42,26 @@
           },
           "publishedAt": "2026-11-27T18:28:18.000Z",
           "alsoIn": [],
-          "score": 3.92
+          "score": 3.82
+        },
+        {
+          "id": "FzLWFudW5jaW9zLw",
+          "title": "SleeperWidget: anúncios ativavam coleta em campanha com mais de 250 listagens",
+          "originalTitle": "SleeperWidget: anúncios ativavam coleta em campanha com mais de 250 listagens",
+          "summary": "A Microsoft identificou mais de 250 listagens ligadas à campanha SleeperWidget em lojas do Edge, Chrome e Firefox. Em uma amostra, a instalação iniciada por um anúncio pago ativava funções adicionais, incluindo coleta de URLs e títulos de páginas. Mais de um milhão de identificadores bloqueados no…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/sleeperwidget-extensoes-ativadas-anuncios/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-11-28T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 3.73
         }
       ]
     },
@@ -1213,7 +1213,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T22:00:02.589Z",
+  "updatedAt": "2026-11-29T01:48:33.928Z",
   "sources": [
     {
       "name": "CISO Advisor",
