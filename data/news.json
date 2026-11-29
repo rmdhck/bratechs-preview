@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-11-29-18h",
+      "date": "2026-11-29",
+      "slot": "18h",
+      "publishedAt": "2026-11-29T21:59:49.268Z",
+      "items": [
+        {
+          "id": "bGFjay1mcmlkYXkv",
+          "title": "Agentes de IA entram na jornada de compra e ampliam os desafios contra fraudes na Black Friday",
+          "originalTitle": "Agentes de IA entram na jornada de compra e ampliam os desafios contra fraudes na Black Friday",
+          "summary": "A Black Friday deste ano inaugura uma nova etapa para o varejo digital brasileiro. Além dos consumidores, agentes de inteligência artificial passam a participar da jornada de compra, pesquisando produtos, comparando ofertas e até concluindo transações de forma autônoma, conforme as orientações dos…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/agentes-de-ia-entram-na-jornada-de-compra-e-ampliam-os-desafios-contra-fraudes-na-black-friday/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-11-26T18:33:17.000Z",
+          "alsoIn": [],
+          "score": 4.71
+        },
+        {
+          "id": "Bvci1oYWNrZXJzLw",
+          "title": "Falha crítica em sistema de criação de sites é explorada por hackers",
+          "originalTitle": "Falha crítica em sistema de criação de sites é explorada por hackers",
+          "summary": "Administradores devem atualizar o Drupal, executar o update.php e proteger o instalador; a interface não revela se o site está vulnerável O post Falha crítica em sistema de criação de sites é explorada por hackers apareceu primeiro em Olhar Digital .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/11/26/seguranca/falha-critica-em-sistema-de-criacao-de-sites-e-explorada-por-hackers/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-11-26T15:01:12.000Z",
+          "alsoIn": [],
+          "score": 4.51
+        },
+        {
+          "id": "jYS1pbnZhc29lcy8",
+          "title": "Agentes de IA aceleram ataques; Itália relata campanhas e Suíça confirma invasões",
+          "originalTitle": "Agentes de IA aceleram ataques; Itália relata campanhas e Suíça confirma invasões",
+          "summary": "A Itália relata campanhas com agentes de IA em paralelo; a Suíça confirma sistemas comprometidos em organizações e operadores de infraestrutura crítica. [...] The post Agentes de IA aceleram ataques; Itália relata campanhas e Suíça confirma invasões appeared first on Minuto da Segurança da…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/agentes-ia-ciberataques-italia-suica-invasoes/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-11-26T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 4.31
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-12h",
       "date": "2026-11-29",
       "slot": "12h",
@@ -1278,7 +1343,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T17:21:20.781Z",
+  "updatedAt": "2026-11-29T21:59:49.268Z",
   "sources": [
     {
       "name": "CISO Advisor",
