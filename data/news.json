@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-11-29-12h",
+      "date": "2026-11-29",
+      "slot": "12h",
+      "publishedAt": "2026-11-29T17:21:20.781Z",
+      "items": [
+        {
+          "id": "RpZ2FjYW8tZXVhLw",
+          "title": "EUA investigam ataques a navios com falhas em FortiGate",
+          "originalTitle": "EUA investigam ataques a navios com falhas em FortiGate",
+          "summary": "Reportagens baseadas em fontes oficiais dizem que até 50 embarcações podem ter sido comprometidas; autoridades confirmaram investigações em dois navios, sem relatar interrupção operacional, perigo à tripulação ou dano ambiental. O alcance dos acessos e a autoria permanecem sob apuração. [...] The…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/ataques-navios-fortigate-investigacao-eua/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-11-26T11:57:59.000Z",
+          "alsoIn": [],
+          "score": 5.51
+        },
+        {
+          "id": "uZmlyYS1saXN0YS8",
+          "title": "5 apps pagos estão de graça na Play Store por tempo limitado; confira lista",
+          "originalTitle": "5 apps pagos estão de graça na Play Store por tempo limitado; confira lista",
+          "summary": "A Play Store disponibilizou mais uma seleção de aplicativos pagos gratuitamente por tempo limitado. Nesta semana, as ofertas incluem ferramentas para produzir efeitos sonoros, editar vídeos, proteger aplicativos com senha e organizar a tela inicial do Android. Além dos cinco aplicativos em destaque,…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/5-apps-pagos-estao-de-graca-na-play-store-por-tempo-limitado-confira-lista/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-11-29T12:00:00.000Z",
+          "alsoIn": [],
+          "score": 5.25
+        },
+        {
+          "id": "5pYS1kaWdpdGFsLw",
+          "title": "Brasil Ciberseguro 2026 debate resiliência e soberania digital em Brasília",
+          "originalTitle": "Brasil Ciberseguro 2026 debate resiliência e soberania digital em Brasília",
+          "summary": "Com programação em Brasília nos dias 25 e 26 de novembro, o Brasil Ciberseguro 2026 debate resiliência de serviços essenciais, antecipação de ameaças e soberania digital, com foco em como transformar diretrizes nacionais em capacidade operacional. [...] The post Brasil Ciberseguro 2026 debate…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/brasil-ciberseguro-2026-resiliencia-soberania-digital/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-11-26T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 4.81
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-18h",
       "date": "2026-11-28",
       "slot": "18h",
@@ -1213,7 +1278,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T01:48:33.928Z",
+  "updatedAt": "2026-11-29T17:21:20.781Z",
   "sources": [
     {
       "name": "CISO Advisor",
