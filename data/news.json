@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-01-06h",
+      "date": "2026-12-01",
+      "slot": "06h",
+      "publishedAt": "2026-12-01T05:26:49.911Z",
+      "items": [
+        {
+          "id": "uY2EtZGlnaXRhbC8",
+          "title": "Aumento nos ataques cibernéticos com IA sobrecarrega empresas de segurança digital",
+          "originalTitle": "Aumento nos ataques cibernéticos com IA sobrecarrega empresas de segurança digital",
+          "summary": "Empresas especializadas em segurança digital estão sobrecarregadas e algumas precisaram recusar novos clientes após o aumento da demanda associado aos ataques cibernéticos impulsionados pela inteligência artificial (IA) . É o que revela um levantamento da Reuters , divulgado nesta segunda-feira…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/aumento-nos-ataques-ciberneticos-com-ia-sobrecarrega-empresas-de-seguranca-digital/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-11-30T22:00:00.000Z",
+          "alsoIn": [],
+          "score": 5.96
+        },
+        {
+          "id": "FzLWRpZ2l0YWlzLw",
+          "title": "Trellix alerta: ataques à cadeia de suprimentos e uso criminoso de IA intensificam ameaças digitais",
+          "originalTitle": "Trellix alerta: ataques à cadeia de suprimentos e uso criminoso de IA intensificam ameaças digitais",
+          "summary": "A confiança em softwares, ferramentas de desenvolvimento e sistemas de autenticação continua sendo um risco cibernético crítico para organizações em todo o mundo. O Relatório de Ameaças Cibernéticas da Trellix, referente a novembro de 2026, destaca as últimas tendências globais de atores de ameaças,…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/trellix-alerta-ataques-a-cadeia-de-suprimentos-e-uso-criminoso-de-ia-intensificam-ameacas-digitais/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-11-30T13:00:20.000Z",
+          "alsoIn": [],
+          "score": 5.43
+        },
+        {
+          "id": "tY2liZXJjcmltZS8",
+          "title": "ARTEX transforma IA em operador de ataques e amplia escala do Cibercrime",
+          "originalTitle": "ARTEX transforma IA em operador de ataques e amplia escala do Cibercrime",
+          "summary": "A inteligência artificial começa a mudar o papel da tecnologia nas operações criminosas. Em vez de apenas auxiliar na criação de códigos ou na busca por vulnerabilidades, sistemas como o ARTEX permitem que agentes de IA executem diferentes etapas de uma intrusão, a partir de um objetivo definido…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/artex-transforma-ia-em-operador-de-ataques-e-amplia-escala-do-cibercrime/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-11-30T20:50:21.000Z",
+          "alsoIn": [],
+          "score": 4.62
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-18h",
       "date": "2026-11-30",
       "slot": "18h",
@@ -1408,7 +1473,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T21:50:51.624Z",
+  "updatedAt": "2026-12-01T05:26:49.911Z",
   "sources": [
     {
       "name": "CISO Advisor",
