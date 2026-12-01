@@ -4,8 +4,27 @@
       "id": "2026-12-01-06h",
       "date": "2026-12-01",
       "slot": "06h",
-      "publishedAt": "2026-12-01T05:26:49.911Z",
+      "publishedAt": "2026-12-01T09:41:58.355Z",
       "items": [
+        {
+          "id": "lvbmEtZW1haWxzLw",
+          "title": "SYS010 usa anúncios de apps para espionar e-mails e contas comerciais",
+          "originalTitle": "SYS010 usa anúncios de apps para espionar e-mails e contas comerciais",
+          "summary": "Uma campanha identificada como SYS010 usa anúncios de aplicativos de papel de parede para instalar componentes que forçam políticas nos navegadores, roubam sessões e leem mensagens do Gmail e do Outlook. Há telemetria originada no Brasil, mas sem contagem pública de infecções confirmadas. [...] The…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/sys010-malware-anuncios-espiona-emails/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-01T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 8.33
+        },
         {
           "id": "uY2EtZGlnaXRhbC8",
           "title": "Aumento nos ataques cibernéticos com IA sobrecarrega empresas de segurança digital",
@@ -23,7 +42,7 @@
           },
           "publishedAt": "2026-11-30T22:00:00.000Z",
           "alsoIn": [],
-          "score": 5.96
+          "score": 5.5
         },
         {
           "id": "FzLWRpZ2l0YWlzLw",
@@ -42,26 +61,7 @@
           },
           "publishedAt": "2026-11-30T13:00:20.000Z",
           "alsoIn": [],
-          "score": 5.43
-        },
-        {
-          "id": "tY2liZXJjcmltZS8",
-          "title": "ARTEX transforma IA em operador de ataques e amplia escala do Cibercrime",
-          "originalTitle": "ARTEX transforma IA em operador de ataques e amplia escala do Cibercrime",
-          "summary": "A inteligência artificial começa a mudar o papel da tecnologia nas operações criminosas. Em vez de apenas auxiliar na criação de códigos ou na busca por vulnerabilidades, sistemas como o ARTEX permitem que agentes de IA executem diferentes etapas de uma intrusão, a partir de um objetivo definido…",
-          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
-          "category": "Vulnerabilidade",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://securityleaders.com.br/artex-transforma-ia-em-operador-de-ataques-e-amplia-escala-do-cibercrime/",
-          "source": {
-            "name": "Security Leaders",
-            "home": "https://securityleaders.com.br"
-          },
-          "publishedAt": "2026-11-30T20:50:21.000Z",
-          "alsoIn": [],
-          "score": 4.62
+          "score": 5.18
         }
       ]
     },
@@ -1473,7 +1473,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T05:26:49.911Z",
+  "updatedAt": "2026-12-01T09:41:58.355Z",
   "sources": [
     {
       "name": "CISO Advisor",
