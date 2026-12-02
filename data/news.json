@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-02-12h",
+      "date": "2026-12-02",
+      "slot": "12h",
+      "publishedAt": "2026-12-02T12:50:34.216Z",
+      "items": [
+        {
+          "id": "FzLWRlLXZpZGVvLw",
+          "title": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
+          "originalTitle": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
+          "summary": "A próxima geração de placas de vídeo da Nvidia parece estar avançando nos bastidores, segundo o informante kopite7kimi. Informações publicadas por ele indicam que a companhia teria estabelecido um cronograma mais concreto de lançamento, e o insider até nomeou quais devem ser os chips usados na…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/rtx-60-vazamento-cita-lista-de-chips-das-futuras-placas-de-video/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-02T09:00:00.000Z",
+          "alsoIn": [],
+          "score": 7.28
+        },
+        {
+          "id": "1nYWxheHktczI3Lw",
+          "title": "Site vaza as quatro cores disponíveis para o Galaxy S27",
+          "originalTitle": "Site vaza as quatro cores disponíveis para o Galaxy S27",
+          "summary": "Os futuros Galaxy S27 e Galaxy S27+ devem trazer pelo menos quatro opções de cores: preto, azul, rosa-claro e branco . A informação foi revelada pelo site SammyGuru por meio de registros comerciais alfandegários. No entanto, detalhes a respeito das cores dos Galaxy S27 Pro e Galaxy S27 Ultra ainda…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/site-vaza-as-quatro-cores-disponiveis-para-o-galaxy-s27/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-01T17:00:00.000Z",
+          "alsoIn": [],
+          "score": 6.93
+        },
+        {
+          "id": "JhbS12YXphZG9zLw",
+          "title": "MedSênior sofre ataque cibernético e dados de saúde de clientes foram vazados",
+          "originalTitle": "MedSênior sofre ataque cibernético e dados de saúde de clientes foram vazados",
+          "summary": "Empresa admite que que houve um acesso não autorizado a sistemas na unidade em Serra, no Espírito Santo, no dia 23 de outubro. ANPD foi comunicada. MedSênior não revela o número de clientes com dados vazados.",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/mercado/medsenior-sofre-ataque-cibernetico-e-dados-de-saude-de-clientes-foram-vazados/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-01T19:21:03.000Z",
+          "alsoIn": [],
+          "score": 5.66
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-06h",
       "date": "2026-12-02",
       "slot": "06h",
@@ -1538,7 +1603,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T06:24:55.657Z",
+  "updatedAt": "2026-12-02T12:50:34.216Z",
   "sources": [
     {
       "name": "CISO Advisor",
