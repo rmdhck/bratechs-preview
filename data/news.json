@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-02-06h",
+      "date": "2026-12-02",
+      "slot": "06h",
+      "publishedAt": "2026-12-02T06:24:55.657Z",
+      "items": [
+        {
+          "id": "RlLWNsaWVudGVzLw",
+          "title": "Estapar sofre ataque cibernético e expõe cartões de crédito e identidade de clientes",
+          "originalTitle": "Estapar sofre ataque cibernético e expõe cartões de crédito e identidade de clientes",
+          "summary": "A Estapar, rede de estacionamento e autotech brasileira, alertou clientes de um vazamento de dados decorrente de um ataque cibernético nesta terça-feira (1). Em e-mail, a empresa informa que o incidente afetou dados pessoais e expôs cartões de crédito de usuários. O TecMundo entrou em contato com a…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/estapar-sofre-ataque-cibernetico-e-expoe-cartoes-de-credito-e-identidade-de-clientes/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-01T20:26:00.000Z",
+          "alsoIn": [],
+          "score": 12.17
+        },
+        {
+          "id": "yb3MtbWludXRvcy8",
+          "title": "Durante um ciberataque, a reação do funcionário pode ampliar o dano",
+          "originalTitle": "Durante um ciberataque, a reação do funcionário pode ampliar o dano",
+          "summary": "Guia da Kaspersky reúne casos de MFA, fraude por e-mail e ClickFix para mostrar como funcionários devem comunicar suspeitas e preservar evidências durante um incidente. [...] The post Durante um ciberataque, a reação do funcionário pode ampliar o dano appeared first on Minuto da Segurança da…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/funcionarios-resposta-ciberataque-primeiros-minutos/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-02T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 8.41
+        },
+        {
+          "id": "1idXJsYW0tbWZhLw",
+          "title": "Sites falsos que imitam IA miram contas de publicidade online e burlam MFA",
+          "originalTitle": "Sites falsos que imitam IA miram contas de publicidade online e burlam MFA",
+          "summary": "Sites que imitam ferramentas de inteligência artificial, como ChatGPT, Gemini, Claude e Perplexity, foram utilizados em uma campanha de phishing para roubar credenciais de quem administra contas de publicidade online. Identificada pela Island, a operação usou páginas falsas que reproduziram telas de…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/sites-falsos-que-imitam-ia-miram-contas-de-publicidade-online-e-burlam-mfa/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-01T20:03:12.000Z",
+          "alsoIn": [],
+          "score": 7.73
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-06h",
       "date": "2026-12-01",
       "slot": "06h",
@@ -1473,7 +1538,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T09:41:58.355Z",
+  "updatedAt": "2026-12-02T06:24:55.657Z",
   "sources": [
     {
       "name": "CISO Advisor",
