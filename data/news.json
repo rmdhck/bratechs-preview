@@ -4,27 +4,8 @@
       "id": "2026-12-02-12h",
       "date": "2026-12-02",
       "slot": "12h",
-      "publishedAt": "2026-12-02T12:50:34.216Z",
+      "publishedAt": "2026-12-02T16:32:56.485Z",
       "items": [
-        {
-          "id": "FzLWRlLXZpZGVvLw",
-          "title": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
-          "originalTitle": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
-          "summary": "A próxima geração de placas de vídeo da Nvidia parece estar avançando nos bastidores, segundo o informante kopite7kimi. Informações publicadas por ele indicam que a companhia teria estabelecido um cronograma mais concreto de lançamento, e o insider até nomeou quais devem ser os chips usados na…",
-          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
-          "category": "Vazamento de dados",
-          "severity": "alta",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/rtx-60-vazamento-cita-lista-de-chips-das-futuras-placas-de-video/",
-          "source": {
-            "name": "Tecmundo",
-            "home": "https://www.estadao.com.br"
-          },
-          "publishedAt": "2026-12-02T09:00:00.000Z",
-          "alsoIn": [],
-          "score": 7.28
-        },
         {
           "id": "1nYWxheHktczI3Lw",
           "title": "Site vaza as quatro cores disponíveis para o Galaxy S27",
@@ -42,26 +23,45 @@
           },
           "publishedAt": "2026-12-01T17:00:00.000Z",
           "alsoIn": [],
-          "score": 6.93
+          "score": 6.76
         },
         {
-          "id": "JhbS12YXphZG9zLw",
-          "title": "MedSênior sofre ataque cibernético e dados de saúde de clientes foram vazados",
-          "originalTitle": "MedSênior sofre ataque cibernético e dados de saúde de clientes foram vazados",
-          "summary": "Empresa admite que que houve um acesso não autorizado a sistemas na unidade em Serra, no Espírito Santo, no dia 23 de outubro. ANPD foi comunicada. MedSênior não revela o número de clientes com dados vazados.",
+          "id": "FzLWRlLXZpZGVvLw",
+          "title": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
+          "originalTitle": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
+          "summary": "A próxima geração de placas de vídeo da Nvidia parece estar avançando nos bastidores, segundo o informante kopite7kimi. Informações publicadas por ele indicam que a companhia teria estabelecido um cronograma mais concreto de lançamento, e o insider até nomeou quais devem ser os chips usados na…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/rtx-60-vazamento-cita-lista-de-chips-das-futuras-placas-de-video/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-02T09:00:00.000Z",
+          "alsoIn": [],
+          "score": 6.75
+        },
+        {
+          "id": "ZXJzZWd1cmFuY2Ev",
+          "title": "IAs da OpenAI superam teste difícil do Aisi em cibersegurança",
+          "originalTitle": "IAs da OpenAI superam teste difícil do Aisi em cibersegurança",
+          "summary": "GPT-6.2 Astra concluiu em pouco mais de cinco horas um teste de ciberataque que levou cinco meses para ser preparado pelo Aisi. O post IAs da OpenAI superam teste difícil do Aisi em cibersegurança apareceu primeiro em Olhar Digital .",
           "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
           "category": "Ameaças",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://convergenciadigital.com.br/mercado/medsenior-sofre-ataque-cibernetico-e-dados-de-saude-de-clientes-foram-vazados/",
+          "link": "https://olhardigital.com.br/2026/12/02/seguranca/ias-da-openai-superam-teste-dificil-do-aisi-em-ciberseguranca/",
           "source": {
-            "name": "Convergência Digital",
-            "home": "https://convergenciadigital.com.br"
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
           },
-          "publishedAt": "2026-12-01T19:21:03.000Z",
+          "publishedAt": "2026-12-02T16:10:02.000Z",
           "alsoIn": [],
-          "score": 5.66
+          "score": 4.92
         }
       ]
     },
@@ -1603,7 +1603,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T12:50:34.216Z",
+  "updatedAt": "2026-12-02T16:32:56.485Z",
   "sources": [
     {
       "name": "CISO Advisor",
