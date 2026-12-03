@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-03-06h",
+      "date": "2026-12-03",
+      "slot": "06h",
+      "publishedAt": "2026-12-03T10:52:52.269Z",
+      "items": [
+        {
+          "id": "l0ZXMtZmFsc29zLw",
+          "title": "Fim das bets no Brasil aumenta golpes de phishing com sites falsos",
+          "originalTitle": "Fim das bets no Brasil aumenta golpes de phishing com sites falsos",
+          "summary": "A proibição das apostas esportivas no Brasil gerou uma explosão de sites de phishing, páginas que simulam serviços legítimos para enganar o consumidor. A informação é de um levantamento da Unit 42, divisão de inteligência contra ameaças e respostas a incidentes da Palo Alto Networks. Segundo o…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/fim-das-bets-no-brasil-aumenta-golpes-de-phishing-com-sites-falsos/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-02T19:00:00.000Z",
+          "alsoIn": [],
+          "score": 8.66
+        },
+        {
+          "id": "cy1wYWNpZW50ZXMv",
+          "title": "Hospital Albert Einstein investiga suposto vazamento de dados sensíveis de pacientes",
+          "originalTitle": "Hospital Albert Einstein investiga suposto vazamento de dados sensíveis de pacientes",
+          "summary": "O Hospital Albert Einstein pode ter sofrido um ataque hacker que expôs dados sensíveis de pacientes e funcionários. O incidente foi publicado pelo grupo cibercriminoso “WhiteArmor”, que alega ter obtido os dados sem criptografia para fins de extorsão. Em resposta ao TecMundo, a instituição afirma…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/hospital-albert-einstein-investiga-vazamento-de-dados-sensiveis-que-expos-pacientes/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-02T23:00:00.000Z",
+          "alsoIn": [],
+          "score": 7.48
+        },
+        {
+          "id": "tZWFjYXMtY3RlbS8",
+          "title": "O varejo precisa encontrar suas brechas antes dos criminosos",
+          "originalTitle": "O varejo precisa encontrar suas brechas antes dos criminosos",
+          "summary": "Em janeiro de 2026, uma instabilidade no e-commerce da Pague Menos expôs inconsistências de preço e de pagamento via Pix. A empresa disse que o ambiente foi estabilizado; a causa não foi confirmada publicamente como [...] The post O varejo precisa encontrar suas brechas antes dos criminosos appeared…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/varejo-gestao-continua-exposicao-ameacas-ctem/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-03T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 6.92
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-12h",
       "date": "2026-12-02",
       "slot": "12h",
@@ -1603,7 +1668,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T16:32:56.485Z",
+  "updatedAt": "2026-12-03T10:52:52.269Z",
   "sources": [
     {
       "name": "CISO Advisor",
