@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-03-18h",
+      "date": "2026-12-03",
+      "slot": "18h",
+      "publishedAt": "2026-12-03T20:50:33.894Z",
+      "items": [
+        {
+          "id": "lyby1lbS0yMDI2Lw",
+          "title": "Fraudes respondem por 69% dos incidentes cibernéticos no setor financeiro em 2026",
+          "originalTitle": "Fraudes respondem por 69% dos incidentes cibernéticos no setor financeiro em 2026",
+          "summary": "O sistema financeiro brasileiro registrou 99 incidentes cibernéticos até setembro de 2026, superando os 76 casos de todo o ano passado e os 59 de 2024. Do total deste ano, 68 ocorrências foram classificadas como fraude, o equivalente a 69%. Os dados constam no Relatório de Estabilidade Financeira do…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/fraudes-respondem-por-69-dos-incidentes-ciberneticos-no-setor-financeiro-em-2026/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-03T18:06:05.000Z",
+          "alsoIn": [],
+          "score": 10.17
+        },
+        {
+          "id": "Etbm8tdG9wLTEwLw",
+          "title": "Ransomware bate recorde de vítimas em cenário mais fragmentado; Brasil figura no top 10",
+          "originalTitle": "Ransomware bate recorde de vítimas em cenário mais fragmentado; Brasil figura no top 10",
+          "summary": "A atividade de ransomware atingiu um novo recorde no terceiro trimestre de 2026, com 2.830 vítimas identificadas em sites de vazamento de dados, segundo o relatório Status do Ransomware – Terceiro Trimestre de 2026, da Check Point Research (CPR). O levantamento identificou 117 grupos de ransomware…",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/ransomware-bate-recorde-de-vitimas-em-cenario-mais-fragmentado-brasil-figura-no-top-10/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-03T20:00:13.000Z",
+          "alsoIn": [],
+          "score": 9.83
+        },
+        {
+          "id": "YS02LXBhcmEtcGMv",
+          "title": "Rockstar derruba quase 8 mil ports não oficiais de GTA 6 para PC",
+          "originalTitle": "Rockstar derruba quase 8 mil ports não oficiais de GTA 6 para PC",
+          "summary": "A comunidade de modders que tentava levar GTA 6 para PC por meio de versões não oficiais tomou um duro golpe essa semana. Desde que o vazador CyberLeek divulgou o executável da versão de Xbox nas redes sociais, diferentes grupos começaram a desenvolver adaptações para computadores . Agora, a…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/voxel/rockstar-derruba-do-github-quase-8-mil-ports-nao-oficiais-de-gta-6-para-pc/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-03T19:15:00.000Z",
+          "alsoIn": [],
+          "score": 9.18
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-12h",
       "date": "2026-12-03",
       "slot": "12h",
@@ -1733,7 +1798,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T16:59:24.309Z",
+  "updatedAt": "2026-12-03T20:50:33.894Z",
   "sources": [
     {
       "name": "CISO Advisor",
