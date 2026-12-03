@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-03-12h",
+      "date": "2026-12-03",
+      "slot": "12h",
+      "publishedAt": "2026-12-03T16:59:24.309Z",
+      "items": [
+        {
+          "id": "1bmNpb25hcmlvcy8",
+          "title": "Foxconn sofre ciberataque e roubo de 55 GB em dados de funcionários",
+          "originalTitle": "Foxconn sofre ciberataque e roubo de 55 GB em dados de funcionários",
+          "summary": "A fabricante de componentes e eletrônicos Foxconn confirmou, nesta quarta-feira (2), que foi vítima de uma invasão aos sistemas por meio de um acesso não autorizado de terceiros. O comunicado foi enviado ao site Bleeping Computer . De acordo com a nota, a Hon Hai Precision Industry, que é o nome…",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/foxconn-sofre-ciberataque-e-roubo-de-55-gb-em-dados-de-funcionarios/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-03T13:00:00.000Z",
+          "alsoIn": [],
+          "score": 8.46
+        },
+        {
+          "id": "9zLXF1YW50aWNhLw",
+          "title": "Amazon, Apple, Google e outras big techs pedem adoção rápida de criptografia pós-quântica",
+          "originalTitle": "Amazon, Apple, Google e outras big techs pedem adoção rápida de criptografia pós-quântica",
+          "summary": "Várias das principais big techs do mundo lançaram, na noite da última quarta-feira (3), um manifesto em conjunto pedindo para que as organizações acelerem a velocidade da transição para criptografia pós-quântica. As empresas disseram estar tralhando no apoio a governos na implementação da mudança em…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/gigantes-tech-lancam-manifesto-pedindo-aceleracao-na-adotacao-de-criptografia-pos-quantica/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-03T13:30:00.000Z",
+          "alsoIn": [],
+          "score": 6.54
+        },
+        {
+          "id": "LWFydGlmaWNpYWwv",
+          "title": "O mundo se preparava para uma ameaça quântica. Então veio a inteligência artificial",
+          "originalTitle": "O mundo se preparava para uma ameaça quântica. Então veio a inteligência artificial",
+          "summary": "Em outras palavras, uma ameaça que se imaginava depender de uma revolução no hardware pode acabar sendo antecipada por uma revolução no software O post O mundo se preparava para uma ameaça quântica. Então veio a inteligência artificial apareceu primeiro em Olhar Digital .",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/03/seguranca/o-mundo-se-preparava-para-uma-ameaca-quantica-entao-veio-a-inteligencia-artificial/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-03T16:13:00.000Z",
+          "alsoIn": [],
+          "score": 5.84
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-06h",
       "date": "2026-12-03",
       "slot": "06h",
@@ -1668,7 +1733,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T10:52:52.269Z",
+  "updatedAt": "2026-12-03T16:59:24.309Z",
   "sources": [
     {
       "name": "CISO Advisor",
