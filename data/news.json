@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-04-12h",
+      "date": "2026-12-04",
+      "slot": "12h",
+      "publishedAt": "2026-12-04T17:35:58.112Z",
+      "items": [
+        {
+          "id": "kZS1jbGllbnRlcy8",
+          "title": "Prevent Senior assume que ataque hacker vazou dados de clientes",
+          "originalTitle": "Prevent Senior assume que ataque hacker vazou dados de clientes",
+          "summary": "Operadora comunicou o incidente à política e à ANPD, mas não informa quantos beneficiários tiveram suas informações vazadas.",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/mercado/prevent-senior-assume-que-ataque-hacker-vazou-dados-de-clientes/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-04T17:34:08.000Z",
+          "alsoIn": [],
+          "score": 8.99
+        },
+        {
+          "id": "LWJyYXNpbGVpcm8v",
+          "title": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
+          "originalTitle": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
+          "summary": "Golpes digitais tiraram R$ 45,8 bilhões das organizações. Micro, pequenas e médias empresas foram as mais afetadas.",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/mercado/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-04T13:20:10.000Z",
+          "alsoIn": [],
+          "score": 8.51
+        },
+        {
+          "id": "kZS1jbGllbnRlcy8",
+          "title": "Mercado Livre nega vazamento massivo de dados de clientes",
+          "originalTitle": "Mercado Livre nega vazamento massivo de dados de clientes",
+          "summary": "Posts no X/Twitter alegavam exposição de dados pessoais e CVV de cartões. Empresa diz que acusações são falsas. Mercado Livre nega vazamento massivo de dados de clientes",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/mercado-livre-nega-vazamento-massivo-de-dados-de-clientes/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-04T15:43:36.000Z",
+          "alsoIn": [],
+          "score": 7.62
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-06h",
       "date": "2026-12-04",
       "slot": "06h",
@@ -1863,7 +1928,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T10:29:43.540Z",
+  "updatedAt": "2026-12-04T17:35:58.112Z",
   "sources": [
     {
       "name": "CISO Advisor",
