@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-04-18h",
+      "date": "2026-12-04",
+      "slot": "18h",
+      "publishedAt": "2026-12-04T22:17:43.044Z",
+      "items": [
+        {
+          "id": "6YWNhby1kYS1pYS8",
+          "title": "Denúncias de brechas de segurança quadruplicam em meio à popularização da IA",
+          "originalTitle": "Denúncias de brechas de segurança quadruplicam em meio à popularização da IA",
+          "summary": "O volume de relatórios de brechas de segurança chegou a 4,2 vezes a média mensal de 2025 em maio deste ano, revela um levantamento da BugHunt compartilhado com o TecMundo . Segundo a startup brasileira, o uso de inteligência artificial para gerar e enviar relatórios contribuiu para o aumento no…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/denuncias-de-brechas-de-seguranca-quadruplicam-em-meio-a-popularizacao-da-ia/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-04T22:00:00.000Z",
+          "alsoIn": [],
+          "score": 10.14
+        },
+        {
+          "id": "ljb3MtY29tLWlhLw",
+          "title": "O governo do Brasil está preparado para enfrentar ataques cibernéticos com IA?",
+          "originalTitle": "O governo do Brasil está preparado para enfrentar ataques cibernéticos com IA?",
+          "summary": "A IA amplia as ameaças digitais, enquanto auditorias identificam falhas na proteção de órgãos públicos. Entenda os desafios do Brasil O post O governo do Brasil está preparado para enfrentar ataques cibernéticos com IA? apareceu primeiro em Olhar Digital .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/04/seguranca/o-governo-do-brasil-esta-preparado-para-enfrentar-ataques-ciberneticos-com-ia/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-04T21:24:40.000Z",
+          "alsoIn": [],
+          "score": 9.02
+        },
+        {
+          "id": "VuZGEtby1jYXNvLw",
+          "title": "Mercado Livre desmente boato de vazamento de dados; entenda o caso",
+          "originalTitle": "Mercado Livre desmente boato de vazamento de dados; entenda o caso",
+          "summary": "Mercado Livre nega incidente de segurança após rumores no X sobre dados, cartões e CVV; não há evidências verificáveis do suposto vazamento O post Mercado Livre desmente boato de vazamento de dados; entenda o caso apareceu primeiro em Olhar Digital .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/04/seguranca/mercado-livre-desmente-boato-de-vazamento-de-dados-entenda-o-caso/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-04T14:24:44.000Z",
+          "alsoIn": [],
+          "score": 6.71
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-12h",
       "date": "2026-12-04",
       "slot": "12h",
@@ -1928,7 +1993,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T17:35:58.112Z",
+  "updatedAt": "2026-12-04T22:17:43.044Z",
   "sources": [
     {
       "name": "CISO Advisor",
