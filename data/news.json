@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-05-18h",
+      "date": "2026-12-05",
+      "slot": "18h",
+      "publishedAt": "2026-12-05T22:07:45.502Z",
+      "items": [
+        {
+          "id": "cm1hLWRpc2NvcmQv",
+          "title": "Justiça derruba decisão da ANPD e permite volta das lives na plataforma Discord",
+          "originalTitle": "Justiça derruba decisão da ANPD e permite volta das lives na plataforma Discord",
+          "summary": "Decisão foi da 14ª Vara Federal Cível da Seção Judiciária de Brasília.",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/governo/justica-derruba-decisao-da-anpd-e-permite-volta-das-lives-na-plataforma-discord/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-04T13:52:17.000Z",
+          "alsoIn": [],
+          "score": 5.1
+        },
+        {
+          "id": "uZGVyLWdvbHBlcy8",
+          "title": "Cuidado! Wi-Fi gratuito em hotéis e aeroportos pode esconder golpes",
+          "originalTitle": "Cuidado! Wi-Fi gratuito em hotéis e aeroportos pode esconder golpes",
+          "summary": "Redes Wi-Fi falsas em hotéis, aeroportos e restaurantes podem expor dados pessoais; veja como identificar conexões suspeitas e evitar golpes durante as viagens O post Cuidado! Wi-Fi gratuito em hotéis e aeroportos pode esconder golpes apareceu primeiro em Olhar Digital .",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/05/seguranca/cuidado-wi-fi-gratuito-em-hoteis-e-aeroportos-pode-esconder-golpes/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-05T08:10:00.000Z",
+          "alsoIn": [],
+          "score": 4.61
+        },
+        {
+          "id": "ZGEtaW50ZXJuZXQv",
+          "title": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
+          "originalTitle": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
+          "summary": "IAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-05T19:00:25.000Z",
+          "alsoIn": [],
+          "score": 4.4
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-12h",
       "date": "2026-12-05",
       "slot": "12h",
@@ -2058,7 +2123,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T17:38:33.026Z",
+  "updatedAt": "2026-12-05T22:07:45.502Z",
   "sources": [
     {
       "name": "CISO Advisor",
