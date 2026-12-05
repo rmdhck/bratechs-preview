@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-05-12h",
+      "date": "2026-12-05",
+      "slot": "12h",
+      "publishedAt": "2026-12-05T17:38:33.026Z",
+      "items": [
+        {
+          "id": "5hLWludGVybmV0Lw",
+          "title": "Google e Mozilla vão trocar escudo que protege senhas na internet",
+          "originalTitle": "Google e Mozilla vão trocar escudo que protege senhas na internet",
+          "summary": "Agência dos EUA alertou que avanços na IA enfraqueceram travas atuais; empresas anunciaram atualizações no Chrome e no Firefox O post Google e Mozilla vão trocar escudo que protege senhas na internet apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/05/seguranca/google-e-mozilla-vao-trocar-escudo-que-protege-senhas-na-internet/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-05T14:04:07.000Z",
+          "alsoIn": [],
+          "score": 5.52
+        },
+        {
+          "id": "YnVjby1tYW5hdXMv",
+          "title": "PF investiga crimes de abuso sexual infantojuvenil na internet em Pernambuco e Manaus",
+          "originalTitle": "PF investiga crimes de abuso sexual infantojuvenil na internet em Pernambuco e Manaus",
+          "summary": "Investigações distintas em Pernambuco e no Amazonas apuram a circulação de arquivos de abuso sexual infantojuvenil. Ações revelam os desafios da cooperação policial, da proteção de vítimas e da resposta das plataformas digitais. A Polícia [...] The post PF investiga crimes de abuso sexual…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/pf-investiga-abuso-sexual-infantojuvenil-internet-pernambuco-manaus/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-05T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 5.51
+        },
+        {
+          "id": "VuZGEtby1jYXNvLw",
+          "title": "Mercado Livre desmente boato de vazamento de dados; entenda o caso",
+          "originalTitle": "Mercado Livre desmente boato de vazamento de dados; entenda o caso",
+          "summary": "Mercado Livre nega incidente de segurança após rumores no X sobre dados, cartões e CVV; não há evidências verificáveis do suposto vazamento O post Mercado Livre desmente boato de vazamento de dados; entenda o caso apareceu primeiro em Olhar Digital .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/04/seguranca/mercado-livre-desmente-boato-de-vazamento-de-dados-entenda-o-caso/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-04T14:24:44.000Z",
+          "alsoIn": [],
+          "score": 5.43
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-18h",
       "date": "2026-12-04",
       "slot": "18h",
@@ -1993,7 +2058,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T02:44:21.924Z",
+  "updatedAt": "2026-12-05T17:38:33.026Z",
   "sources": [
     {
       "name": "CISO Advisor",
