@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-06-12h",
+      "date": "2026-12-06",
+      "slot": "12h",
+      "publishedAt": "2026-12-06T17:35:35.298Z",
+      "items": [
+        {
+          "id": "cy1wYWNpZW50ZXMv",
+          "title": "Einstein apura alegação de vazamento de dados de pacientes e funcionários",
+          "originalTitle": "Einstein apura alegação de vazamento de dados de pacientes e funcionários",
+          "summary": "O Hospital Israelita Albert Einstein apura uma alegação de exposição de informações atribuída ao grupo WhiteArmor. A instituição informou à imprensa que investiga o caso; até o momento, não confirmou a autenticidade dos arquivos nem [...] The post Einstein apura alegação de vazamento de dados de…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/einstein-apura-alegacao-vazamento-dados-pacientes/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-06T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 7.31
+        },
+        {
+          "id": "lzLWVzdHJlaXRhLw",
+          "title": "Itaú aponta que fronteira entre cyber e fraude está cada vez mais estreita",
+          "originalTitle": "Itaú aponta que fronteira entre cyber e fraude está cada vez mais estreita",
+          "summary": "O avanço dos golpes financeiros e a evolução das estratégias dos criminosos estão tornando cada vez mais tênue a separação entre fraude e incidente cibernético. Se antes os ataques digitais tinham como foco principal interromper operações, sequestrar dados ou exigir pagamentos de resgate, agora…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/itau-aponta-que-fronteira-entre-cyber-e-fraude-esta-cada-vez-mais-estreita/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-04T19:17:11.000Z",
+          "alsoIn": [],
+          "score": 3.61
+        },
+        {
+          "id": "tZ2l0ZXgtMjAyNi8",
+          "title": "A corrida pela IA deu origem a outra corrida: a da cibersegurança | GITEX 2026",
+          "originalTitle": "A corrida pela IA deu origem a outra corrida: a da cibersegurança | GITEX 2026",
+          "summary": "Estamos falando da Gitex, em Dubai. O Olhar Digital estará presente no evento O post A corrida pela IA deu origem a outra corrida: a da cibersegurança | GITEX 2026 apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/06/seguranca/a-corrida-pela-ia-deu-origem-a-outra-corrida-a-da-ciberseguranca-gitex-2026/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-06T07:05:00.000Z",
+          "alsoIn": [],
+          "score": 3.42
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-18h",
       "date": "2026-12-05",
       "slot": "18h",
@@ -2123,7 +2188,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T02:00:07.643Z",
+  "updatedAt": "2026-12-06T17:35:35.298Z",
   "sources": [
     {
       "name": "CISO Advisor",
