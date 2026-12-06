@@ -4,8 +4,27 @@
       "id": "2026-12-05-18h",
       "date": "2026-12-05",
       "slot": "18h",
-      "publishedAt": "2026-12-05T22:07:45.502Z",
+      "publishedAt": "2026-12-06T02:00:07.643Z",
       "items": [
+        {
+          "id": "8tdmF6YW1lbnRvLw",
+          "title": "Motorola Razr Flex 27 tem visual revelado em novo vazamento",
+          "originalTitle": "Motorola Razr Flex 27 tem visual revelado em novo vazamento",
+          "summary": "Smartphone dobrável deve ter tela interna de 6,92 polegadas, chip Snapdragon 8 Gen 5 e duas câmeras de 50 MP. Motorola Razr Flex 27 tem visual revelado em novo vazamento",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/motorola-razr-flex-27-tem-visual-revelado-em-novo-vazamento/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-03T17:54:36.000Z",
+          "alsoIn": [],
+          "score": 5.05
+        },
         {
           "id": "cm1hLWRpc2NvcmQv",
           "title": "Justiça derruba decisão da ANPD e permite volta das lives na plataforma Discord",
@@ -23,7 +42,7 @@
           },
           "publishedAt": "2026-12-04T13:52:17.000Z",
           "alsoIn": [],
-          "score": 5.1
+          "score": 5.03
         },
         {
           "id": "uZGVyLWdvbHBlcy8",
@@ -42,26 +61,7 @@
           },
           "publishedAt": "2026-12-05T08:10:00.000Z",
           "alsoIn": [],
-          "score": 4.61
-        },
-        {
-          "id": "ZGEtaW50ZXJuZXQv",
-          "title": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
-          "originalTitle": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
-          "summary": "IAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet apareceu primeiro em Olhar Digital .",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/",
-          "source": {
-            "name": "Olhar Digital",
-            "home": "https://olhardigital.com.br"
-          },
-          "publishedAt": "2026-12-05T19:00:25.000Z",
-          "alsoIn": [],
-          "score": 4.4
+          "score": 4.34
         }
       ]
     },
@@ -2123,7 +2123,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T22:07:45.502Z",
+  "updatedAt": "2026-12-06T02:00:07.643Z",
   "sources": [
     {
       "name": "CISO Advisor",
