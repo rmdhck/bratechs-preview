@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-06-18h",
+      "date": "2026-12-06",
+      "slot": "18h",
+      "publishedAt": "2026-12-06T22:14:07.509Z",
+      "items": [
+        {
+          "id": "5zLWRvLWdtYWlsLw",
+          "title": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
+          "originalTitle": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
+          "summary": "O programa malicioso Remus está usando uma extensão falsa do Planilhas Google para roubar e-mails do Gmail navegador Chrome . A descoberta, publicada em um relatório técnico da Gen Digital na terça-feira (24), derruba a propaganda de cibercriminosos que vendiam o ataque com uma vulnerabilidade na no…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/golpe-usa-extensao-falsa-do-planilhas-google-para-roubar-mensagens-do-gmail/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-06T18:00:00.000Z",
+          "alsoIn": [],
+          "score": 6.92
+        },
+        {
+          "id": "pbmVzcGVyYWRvcy8",
+          "title": "Empresas de IA terão de criar controles contra acessos inesperados",
+          "originalTitle": "Empresas de IA terão de criar controles contra acessos inesperados",
+          "summary": "Governo Trump e gigantes como OpenAI, Google e Meta definem metas de auditoria e controle de segurança para modelos de IA até início de 2027 O post Empresas de IA terão de criar controles contra acessos inesperados apareceu primeiro em Olhar Digital .",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/04/seguranca/empresas-de-ia-terao-de-criar-controles-contra-acessos-inesperados/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-04T10:51:31.000Z",
+          "alsoIn": [],
+          "score": 3.24
+        },
+        {
+          "id": "vcy1xdWFudGljYS8",
+          "title": "Big techs se unem por um mundo com criptografia pós-quântica",
+          "originalTitle": "Big techs se unem por um mundo com criptografia pós-quântica",
+          "summary": "Oito big techs, incluindo Google, Microsoft, Amazon e Apple, formaram uma coalizão para incentivar a adoção da Criptografia Pós-Quântica (PQC) como padrão na internet. Big techs se unem por um mundo com criptografia pós-quântica",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/big-techs-se-unem-por-um-mundo-com-criptografia-pos-quantica/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-03T14:25:30.000Z",
+          "alsoIn": [],
+          "score": 3.21
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-12h",
       "date": "2026-12-06",
       "slot": "12h",
@@ -2188,7 +2253,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T17:35:35.298Z",
+  "updatedAt": "2026-12-06T22:14:07.509Z",
   "sources": [
     {
       "name": "CISO Advisor",
