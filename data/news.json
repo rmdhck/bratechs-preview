@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-07-18h",
+      "date": "2026-12-07",
+      "slot": "18h",
+      "publishedAt": "2026-12-07T22:21:16.621Z",
+      "items": [
+        {
+          "id": "tbWFuYWdlbWVudC8",
+          "title": "CISA alerta para exploração de falha crítica no Azure API Management",
+          "originalTitle": "CISA alerta para exploração de falha crítica no Azure API Management",
+          "summary": "Falha crítica no Azure API Management foi explorada. A correção da plataforma não invalida credenciais anteriormente expostas. [...] The post CISA alerta para exploração de falha crítica no Azure API Management appeared first on Minuto da Segurança da Informação .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/cve-2026-139934-azure-api-management/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-07T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 8.94
+        },
+        {
+          "id": "RvLWRlLWRhZG9zLw",
+          "title": "Trinta dias depois do ataque hacker, Porto de Santos não confirma se houve vazamento de dados",
+          "originalTitle": "Trinta dias depois do ataque hacker, Porto de Santos não confirma se houve vazamento de dados",
+          "summary": "Mas a Autoridade Portuária de Santos (APS) informou que os serviços prioritários já foram restabelecidos incluindo o controle eletrônico de acesso às áreas restritas do Porto de Santos. Mas admite que sistemas secundários e o upload de dados ainda estão em processo de recuperação.",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/mercado/trinta-dias-depois-do-ataque-hacker-porto-de-santos-nao-confirma-se-houve-vazamento-de-dados/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-07T19:19:35.000Z",
+          "alsoIn": [],
+          "score": 8.42
+        },
+        {
+          "id": "dHNhcHAtZS1waXgv",
+          "title": "Seu Pix e WhatsApp estão seguros? Entenda a criptografia pós-quântica",
+          "originalTitle": "Seu Pix e WhatsApp estão seguros? Entenda a criptografia pós-quântica",
+          "summary": "Avanço da IA acelerou a troca dos \"cadeados\" da internet; saiba se essa mudança protege seus dados (e exige um celular novo) O post Seu Pix e WhatsApp estão seguros? Entenda a criptografia pós-quântica apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/07/seguranca/saiba-se-a-criptografia-pos-quantica-afeta-seu-whatsapp-e-pix/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-07T18:45:30.000Z",
+          "alsoIn": [],
+          "score": 7.32
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-18h",
       "date": "2026-12-06",
       "slot": "18h",
@@ -2253,7 +2318,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T02:12:51.425Z",
+  "updatedAt": "2026-12-07T22:21:16.621Z",
   "sources": [
     {
       "name": "CISO Advisor",
