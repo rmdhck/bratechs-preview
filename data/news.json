@@ -4,7 +4,7 @@
       "id": "2026-12-06-18h",
       "date": "2026-12-06",
       "slot": "18h",
-      "publishedAt": "2026-12-06T22:14:07.509Z",
+      "publishedAt": "2026-12-07T02:12:51.425Z",
       "items": [
         {
           "id": "5zLWRvLWdtYWlsLw",
@@ -23,7 +23,26 @@
           },
           "publishedAt": "2026-12-06T18:00:00.000Z",
           "alsoIn": [],
-          "score": 6.92
+          "score": 6.37
+        },
+        {
+          "id": "yZXNhcy1kZS1pYS8",
+          "title": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
+          "originalTitle": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
+          "summary": "O diretor executivo da OpenAI , Sam Altman , afirmou que o governo dos Estados Unidos pretende supervisionar o trabalho que as empresas líderes do setor de inteligência artificial realizam na área de criptografia, de acordo com um podcast divulgado no domingo. Nos últimos meses, empresas líderes em…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/openai-afirma-que-o-governo-dos-eua-quer-supervisionar-a-criptografia-das-empresas-de-ia/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-07T01:24:00.000Z",
+          "alsoIn": [],
+          "score": 5.83
         },
         {
           "id": "pbmVzcGVyYWRvcy8",
@@ -42,26 +61,7 @@
           },
           "publishedAt": "2026-12-04T10:51:31.000Z",
           "alsoIn": [],
-          "score": 3.24
-        },
-        {
-          "id": "vcy1xdWFudGljYS8",
-          "title": "Big techs se unem por um mundo com criptografia pós-quântica",
-          "originalTitle": "Big techs se unem por um mundo com criptografia pós-quântica",
-          "summary": "Oito big techs, incluindo Google, Microsoft, Amazon e Apple, formaram uma coalizão para incentivar a adoção da Criptografia Pós-Quântica (PQC) como padrão na internet. Big techs se unem por um mundo com criptografia pós-quântica",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://tecnoblog.net/noticias/big-techs-se-unem-por-um-mundo-com-criptografia-pos-quantica/",
-          "source": {
-            "name": "Tecnoblog",
-            "home": "https://tecnoblog.net"
-          },
-          "publishedAt": "2026-12-03T14:25:30.000Z",
-          "alsoIn": [],
-          "score": 3.21
+          "score": 3.23
         }
       ]
     },
@@ -2253,7 +2253,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T22:14:07.509Z",
+  "updatedAt": "2026-12-07T02:12:51.425Z",
   "sources": [
     {
       "name": "CISO Advisor",
