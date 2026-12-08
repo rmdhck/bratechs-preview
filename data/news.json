@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-08-18h",
+      "date": "2026-12-08",
+      "slot": "18h",
+      "publishedAt": "2026-12-08T21:02:12.566Z",
+      "items": [
+        {
+          "id": "1kZS1tZW1vcmlhLw",
+          "title": "Produção do iPhone 18 pode atrasar por causa de CEO e chips de memória",
+          "originalTitle": "Produção do iPhone 18 pode atrasar por causa de CEO e chips de memória",
+          "summary": "O lançamento dos próximos celulares da Apple está sob o risco de, no mínimo, ter um estoque menor do que o esperado. Os aparelhos em questão são o iPhone 18 , versão base da atual geração da linha da empresa, e o mais acessível em preço iPhone 18e . De acordo com o usuário Fixed Focus Digital, um…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/producao-do-iphone-18-pode-atrasar-por-causa-de-ceo-e-chips-de-memoria/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-08T14:00:00.000Z",
+          "alsoIn": [],
+          "score": 8.01
+        },
+        {
+          "id": "NvZXMtYW1wbGFzLw",
+          "title": "Tráfego de nuvem exige cautela: CERT.br alerta para o risco das liberações amplas",
+          "originalTitle": "Tráfego de nuvem exige cautela: CERT.br alerta para o risco das liberações amplas",
+          "summary": "Levantamento apresentado no GTS 41 mostra que redes classificadas como nuvem concentraram 51,62% dos registros captados por sensores do CERT.br entre janeiro e novembro de 2026. O resultado chama atenção para exceções amplas de segurança, [...] The post Tráfego de nuvem exige cautela: CERT.br alerta…",
+          "why": "Grupos patrocinados por Estados miram cadeias de fornecedores; organizações sensíveis devem redobrar a atenção.",
+          "category": "Espionagem",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/certbr-trafego-nuvem-risco-liberacoes-amplas/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-08T16:07:39.000Z",
+          "alsoIn": [],
+          "score": 5.71
+        },
+        {
+          "id": "YS1hZGlhci1pcG8v",
+          "title": "Ataques cibernéticos paralisam fábricas da LG e levam empresa japonesa a adiar IPO",
+          "originalTitle": "Ataques cibernéticos paralisam fábricas da LG e levam empresa japonesa a adiar IPO",
+          "summary": "Ataques cibernéticos estão afetando operações de companhias na Ásia, da suspensão temporária da produção de baterias pela sul-coreana LG Energy Solution à retirada de planos de abertura de capital da japonesa WHI Holdings, enquanto defesas corporativas enfrentam invasões facilitadas por inteligência…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/ataques-ciberneticos-paralisam-fabricas-da-lg-e-levam-empresa-japonesa-a-adiar-ipo/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-08T18:00:57.000Z",
+          "alsoIn": [],
+          "score": 5.42
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-06h",
       "date": "2026-12-08",
       "slot": "06h",
@@ -2383,7 +2448,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T06:57:45.930Z",
+  "updatedAt": "2026-12-08T21:02:12.566Z",
   "sources": [
     {
       "name": "CISO Advisor",
