@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-08-06h",
+      "date": "2026-12-08",
+      "slot": "06h",
+      "publishedAt": "2026-12-08T03:57:26.266Z",
+      "items": [
+        {
+          "id": "YXMtZW1wcmVzYXMv",
+          "title": "TV Security debate avanço das identidades não humanas e o papel dos dados confiáveis nas empresas",
+          "originalTitle": "TV Security debate avanço das identidades não humanas e o papel dos dados confiáveis nas empresas",
+          "summary": "A expansão dos agentes de Inteligência Artificial nas empresas está trazendo novos desafios para a segurança, a governança e a confiabilidade dos dados corporativos. À medida que essas tecnologias passam a executar tarefas, tomar decisões e interagir com aplicações de negócio de forma autônoma,…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/tv-security-debate-avanco-das-identidades-nao-humanas-e-o-papel-dos-dados-confiaveis-nas-empresas/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-07T20:14:25.000Z",
+          "alsoIn": [],
+          "score": 5.93
+        },
+        {
+          "id": "YXMtZW1wcmVzYXMv",
+          "title": "IA muda a dinâmica de circulação dos dados e desafia os modelos de proteção nas empresas",
+          "originalTitle": "IA muda a dinâmica de circulação dos dados e desafia os modelos de proteção nas empresas",
+          "summary": "O avanço da inteligência artificial tem acelerado a identificação de vulnerabilidades e ampliado a complexidade dos desafios enfrentados pelas equipes de Segurança. Durante debate promovido pela TVSecurity, em encontro com a Actar Peers Group e a Jazz Security, Tiago Iahn, CISO do Serpro, chamou…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/ia-muda-a-dinamica-de-circulacao-dos-dados-e-desafia-os-modelos-de-protecao-nas-empresas/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-07T20:13:34.000Z",
+          "alsoIn": [],
+          "score": 5.93
+        },
+        {
+          "id": "RlLWJhdGVyaWFzLw",
+          "title": "Após ataque hacker, LG retoma parte da produção global de baterias",
+          "originalTitle": "Após ataque hacker, LG retoma parte da produção global de baterias",
+          "summary": "Fornecedora de baterias para Tesla e GM investiga suspeita de invasão na nuvem; empresa afirma não haver vazamento confirmado de dados. O post Após ataque hacker, LG retoma parte da produção global de baterias apareceu primeiro em Olhar Digital .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/07/seguranca/apos-ataque-hacker-lg-retoma-parte-da-producao-global-de-baterias/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-07T10:32:44.000Z",
+          "alsoIn": [],
+          "score": 5.86
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-18h",
       "date": "2026-12-07",
       "slot": "18h",
@@ -2318,7 +2383,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T22:21:16.621Z",
+  "updatedAt": "2026-12-08T03:57:26.266Z",
   "sources": [
     {
       "name": "CISO Advisor",
