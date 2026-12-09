@@ -4,8 +4,27 @@
       "id": "2026-12-08-18h",
       "date": "2026-12-08",
       "slot": "18h",
-      "publishedAt": "2026-12-08T21:02:12.566Z",
+      "publishedAt": "2026-12-09T01:07:46.876Z",
       "items": [
+        {
+          "id": "Vyc2VndXJhbmNhLw",
+          "title": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança",
+          "originalTitle": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança",
+          "summary": "Nesta terça-feira (8), o Brasil e os Emirados Árabes Unidos oficializaram uma parceria para fortalecer a segurança cibernética nos dois países. Com duração prevista de três anos e renovação automática, a iniciativa foi formalizada por meio de um “Memorando de Entendimento” assinado durante a GITEX…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/brasil-e-emirados-arabes-unidos-assinam-memorando-de-cooperacao-em-ciberseguranca/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-08T22:44:00.000Z",
+          "alsoIn": [],
+          "score": 10.03
+        },
         {
           "id": "1kZS1tZW1vcmlhLw",
           "title": "Produção do iPhone 18 pode atrasar por causa de CEO e chips de memória",
@@ -23,7 +42,7 @@
           },
           "publishedAt": "2026-12-08T14:00:00.000Z",
           "alsoIn": [],
-          "score": 8.01
+          "score": 7.55
         },
         {
           "id": "NvZXMtYW1wbGFzLw",
@@ -42,26 +61,7 @@
           },
           "publishedAt": "2026-12-08T16:07:39.000Z",
           "alsoIn": [],
-          "score": 5.71
-        },
-        {
-          "id": "YS1hZGlhci1pcG8v",
-          "title": "Ataques cibernéticos paralisam fábricas da LG e levam empresa japonesa a adiar IPO",
-          "originalTitle": "Ataques cibernéticos paralisam fábricas da LG e levam empresa japonesa a adiar IPO",
-          "summary": "Ataques cibernéticos estão afetando operações de companhias na Ásia, da suspensão temporária da produção de baterias pela sul-coreana LG Energy Solution à retirada de planos de abertura de capital da japonesa WHI Holdings, enquanto defesas corporativas enfrentam invasões facilitadas por inteligência…",
-          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
-          "category": "IA e segurança",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://securityleaders.com.br/ataques-ciberneticos-paralisam-fabricas-da-lg-e-levam-empresa-japonesa-a-adiar-ipo/",
-          "source": {
-            "name": "Security Leaders",
-            "home": "https://securityleaders.com.br"
-          },
-          "publishedAt": "2026-12-08T18:00:57.000Z",
-          "alsoIn": [],
-          "score": 5.42
+          "score": 5.18
         }
       ]
     },
@@ -2448,7 +2448,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T21:02:12.566Z",
+  "updatedAt": "2026-12-09T01:07:46.876Z",
   "sources": [
     {
       "name": "CISO Advisor",
