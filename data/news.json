@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-09-06h",
+      "date": "2026-12-09",
+      "slot": "06h",
+      "publishedAt": "2026-12-09T05:16:38.757Z",
+      "items": [
+        {
+          "id": "RhZGUtZGEtY2luLw",
+          "title": "Governo do Brasil utiliza inteligência artificial para reforçar controle de qualidade da Carteira de Identidade Nacional",
+          "originalTitle": "Governo do Brasil utiliza inteligência artificial para reforçar controle de qualidade da Carteira de Identidade Nacional",
+          "summary": "ITI lança ferramenta de IA que reduz o tempo de verificação da CIN e amplia o controle de qualidade e a padronização do documento. O post Governo do Brasil utiliza inteligência artificial para reforçar controle de qualidade da Carteira de Identidade Nacional apareceu primeiro em CryptoID .",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://cryptoid.com.br/governo-digital-government/ia-reforca-controle-de-qualidade-da-cin/",
+          "source": {
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
+          },
+          "publishedAt": "2026-12-08T19:07:30.000Z",
+          "alsoIn": [],
+          "score": 6.85
+        },
+        {
+          "id": "1ZGVzLWNvbS1pYS8",
+          "title": "FICO integra inteligência artificial e contexto do cliente para reforçar combate a fraudes financeiras",
+          "originalTitle": "FICO integra inteligência artificial e contexto do cliente para reforçar combate a fraudes financeiras",
+          "summary": "FICO integra soluções de IA para analisar o comportamento dos clientes, identificar fraudes e reduzir falsos positivos nas instituições. O post FICO integra inteligência artificial e contexto do cliente para reforçar combate a fraudes financeiras apareceu primeiro em CryptoID .",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://cryptoid.com.br/ciberseguranca-seguranca-da-informacao/fico-reforca-combate-a-fraudes-com-ia/",
+          "source": {
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
+          },
+          "publishedAt": "2026-12-08T18:54:50.000Z",
+          "alsoIn": [],
+          "score": 5.33
+        },
+        {
+          "id": "YXMtZW1wcmVzYXMv",
+          "title": "TV Security debate avanço das identidades não humanas e o papel dos dados confiáveis nas empresas",
+          "originalTitle": "TV Security debate avanço das identidades não humanas e o papel dos dados confiáveis nas empresas",
+          "summary": "A expansão dos agentes de Inteligência Artificial nas empresas está trazendo novos desafios para a segurança, a governança e a confiabilidade dos dados corporativos. À medida que essas tecnologias passam a executar tarefas, tomar decisões e interagir com aplicações de negócio de forma autônoma,…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/tv-security-debate-avanco-das-identidades-nao-humanas-e-o-papel-dos-dados-confiaveis-nas-empresas/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-07T20:14:25.000Z",
+          "alsoIn": [],
+          "score": 4.48
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-18h",
       "date": "2026-12-08",
       "slot": "18h",
@@ -2448,7 +2513,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T01:07:46.876Z",
+  "updatedAt": "2026-12-09T05:16:38.757Z",
   "sources": [
     {
       "name": "CISO Advisor",
