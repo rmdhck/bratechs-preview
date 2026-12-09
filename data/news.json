@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-09-18h",
+      "date": "2026-12-09",
+      "slot": "18h",
+      "publishedAt": "2026-12-09T23:48:39.280Z",
+      "items": [
+        {
+          "id": "b3NvZnQtZS1zYXAv",
+          "title": "Redbelt Security alerta para falhas críticas em Palo Alto, Fortinet, Microsoft e SAP",
+          "originalTitle": "Redbelt Security alerta para falhas críticas em Palo Alto, Fortinet, Microsoft e SAP",
+          "summary": "A Redbelt Security, consultoria brasileira especializada em segurança da informação, identificou em novembro falhas críticas em tecnologias presentes na rotina de grandes empresas, como os firewalls da Palo Alto Networks e da Fortinet, o Outlook, da Microsoft, o sistema de gestão SAP e o Confluence,…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/redbelt-security-alerta-para-falhas-criticas-em-palo-alto-fortinet-microsoft-e-sap/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-09T18:00:15.000Z",
+          "alsoIn": [],
+          "score": 14.98
+        },
+        {
+          "id": "LXJhbnNvbXdhcmUv",
+          "title": "Reino Unido propõe proibir resgates de ransomware em serviços essenciais",
+          "originalTitle": "Reino Unido propõe proibir resgates de ransomware em serviços essenciais",
+          "summary": "Proposta britânica prevê restrição para órgãos públicos e infraestrutura crítica e novos prazos de comunicação de ataques. [...] The post Reino Unido propõe proibir resgates de ransomware em serviços essenciais appeared first on Minuto da Segurança da Informação .",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/reino-unido-propoe-proibir-resgates-ransomware/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-09T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 8.15
+        },
+        {
+          "id": "aWRlLWRpZ2l0YWwv",
+          "title": "PL das Big Techs: Relator abre brecha para alíquota cair de 5% para 2,5% e retira segurança cibernética da Cide-Digital",
+          "originalTitle": "PL das Big Techs: Relator abre brecha para alíquota cair de 5% para 2,5% e retira segurança cibernética da Cide-Digital",
+          "summary": "Relator, deputado Cláudio Cajado (PP/BA) inseriu uma série de mudanças, entre elas, a possibilidade de reduzir a tributação para empresas que utilizem intensivamente mão de obra com vínculo empregatício no Brasil.",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/governo/pl-das-big-techs-relator-abre-brecha-para-aliquota-cair-de-5-para-25-e-retira-seguranca-cibernetica-da-cide-digital/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-09T21:56:34.000Z",
+          "alsoIn": [],
+          "score": 7.43
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-06h",
       "date": "2026-12-09",
       "slot": "06h",
@@ -2513,7 +2578,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T05:16:38.757Z",
+  "updatedAt": "2026-12-09T23:48:39.280Z",
   "sources": [
     {
       "name": "CISO Advisor",
