@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-10-06h",
+      "date": "2026-12-10",
+      "slot": "06h",
+      "publishedAt": "2026-12-10T05:27:31.950Z",
+      "items": [
+        {
+          "id": "pYmVybmV0aWNvcy8",
+          "title": "Reino Unido anuncia plano para reforçar a segurança contra ataques cibernéticos",
+          "originalTitle": "Reino Unido anuncia plano para reforçar a segurança contra ataques cibernéticos",
+          "summary": "O Reino Unido anunciou, nesta quarta-feira (9), um novo plano de segurança para proteger órgãos públicos, infraestruturas críticas, empresas e cidadãos contra ataques cibernéticos . A estratégia inclui dezenas de medidas para fortalecer as defesas diante do aumento de incidentes envolvendo…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/reino-unido-anuncia-plano-para-reforcar-a-seguranca-contra-ataques-ciberneticos/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-09T17:30:00.000Z",
+          "alsoIn": [],
+          "score": 6.78
+        },
+        {
+          "id": "VzdGEtZGVjYWRhLw",
+          "title": "Criptografia pós-quântica entra no planejamento global e impacta empresas brasileiras nesta década",
+          "originalTitle": "Criptografia pós-quântica entra no planejamento global e impacta empresas brasileiras nesta década",
+          "summary": "Ainda não há consenso sobre quando computadores quânticos conseguirão quebrar os principais algoritmos de chave pública atuais, mas governos e empresas já ajustam sua preparação. Estimativas do Quantum Readiness Assessment and Migration Methodology (QRAMM) projetam o surgimento dos chamados…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/criptografia-pos-quantica-entra-no-planejamento-global-e-impacta-empresas-brasileiras-nesta-decada/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-09T17:00:42.000Z",
+          "alsoIn": [],
+          "score": 6.23
+        },
+        {
+          "id": "zLW1lbnNhZ2Vucy8",
+          "title": "WhatsApp prepara criptografia pós-quântica para reforçar segurança das mensagens",
+          "originalTitle": "WhatsApp prepara criptografia pós-quântica para reforçar segurança das mensagens",
+          "summary": "O WhatsApp prepara o aplicativo para a implementação de criptografia pós-quântica. Um novo símbolo encontrado na versão Beta do mensageiro deve indicar quando uma determinada mensagem está protegida por algoritmos resistentes a ataques de computadores quânticos. As informações vêm do site WABetaInfo…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-prepara-criptografia-pos-quantica-para-reforcar-seguranca-das-mensagens/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-09T23:00:00.000Z",
+          "alsoIn": [],
+          "score": 5.09
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-18h",
       "date": "2026-12-09",
       "slot": "18h",
@@ -2578,7 +2643,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T23:48:39.280Z",
+  "updatedAt": "2026-12-10T05:27:31.950Z",
   "sources": [
     {
       "name": "CISO Advisor",
