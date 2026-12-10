@@ -4,8 +4,46 @@
       "id": "2026-12-10-06h",
       "date": "2026-12-10",
       "slot": "06h",
-      "publishedAt": "2026-12-10T05:27:31.950Z",
+      "publishedAt": "2026-12-10T09:10:37.108Z",
       "items": [
+        {
+          "id": "IwMjYtMTQyNzQ4Lw",
+          "title": "NemesIIS: falha crítica no ASP.NET expõe servidores IIS a execução remota de código",
+          "originalTitle": "NemesIIS: falha crítica no ASP.NET expõe servidores IIS a execução remota de código",
+          "summary": "Correção foi divulgada em 8 de dezembro; pesquisadores relatam tentativas de exploração contra servidores com ASP.NET clássico. Aplicar a atualização do .NET Framework, verificar exposição e investigar sinais de comprometimento são prioridades. Uma falha crítica [...] The post NemesIIS: falha…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/nemesiis-falha-aspnet-iis-cve-2026-142748/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-10T06:30:00.000Z",
+          "alsoIn": [],
+          "score": 7.78
+        },
+        {
+          "id": "YWwtYmFuY2FyaWEv",
+          "title": "PF investiga golpe que usa SMS e falsa central para obter dados bancários",
+          "originalTitle": "PF investiga golpe que usa SMS e falsa central para obter dados bancários",
+          "summary": "A Polícia Federal investiga um esquema de falsas centrais bancárias que começava com mensagens SMS em nome da Caixa Econômica Federal. O alerta orientava o cliente a ligar para um número 0800; do outro lado [...] The post PF investiga golpe que usa SMS e falsa central para obter dados bancários…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/pf-call-phishing-sms-falsa-central-bancaria/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-10T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 6.92
+        },
         {
           "id": "pYmVybmV0aWNvcy8",
           "title": "Reino Unido anuncia plano para reforçar a segurança contra ataques cibernéticos",
@@ -23,45 +61,7 @@
           },
           "publishedAt": "2026-12-09T17:30:00.000Z",
           "alsoIn": [],
-          "score": 6.78
-        },
-        {
-          "id": "VzdGEtZGVjYWRhLw",
-          "title": "Criptografia pós-quântica entra no planejamento global e impacta empresas brasileiras nesta década",
-          "originalTitle": "Criptografia pós-quântica entra no planejamento global e impacta empresas brasileiras nesta década",
-          "summary": "Ainda não há consenso sobre quando computadores quânticos conseguirão quebrar os principais algoritmos de chave pública atuais, mas governos e empresas já ajustam sua preparação. Estimativas do Quantum Readiness Assessment and Migration Methodology (QRAMM) projetam o surgimento dos chamados…",
-          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
-          "category": "Regulação e justiça",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://securityleaders.com.br/criptografia-pos-quantica-entra-no-planejamento-global-e-impacta-empresas-brasileiras-nesta-decada/",
-          "source": {
-            "name": "Security Leaders",
-            "home": "https://securityleaders.com.br"
-          },
-          "publishedAt": "2026-12-09T17:00:42.000Z",
-          "alsoIn": [],
-          "score": 6.23
-        },
-        {
-          "id": "zLW1lbnNhZ2Vucy8",
-          "title": "WhatsApp prepara criptografia pós-quântica para reforçar segurança das mensagens",
-          "originalTitle": "WhatsApp prepara criptografia pós-quântica para reforçar segurança das mensagens",
-          "summary": "O WhatsApp prepara o aplicativo para a implementação de criptografia pós-quântica. Um novo símbolo encontrado na versão Beta do mensageiro deve indicar quando uma determinada mensagem está protegida por algoritmos resistentes a ataques de computadores quânticos. As informações vêm do site WABetaInfo…",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-prepara-criptografia-pos-quantica-para-reforcar-seguranca-das-mensagens/",
-          "source": {
-            "name": "Tecmundo",
-            "home": "https://www.estadao.com.br"
-          },
-          "publishedAt": "2026-12-09T23:00:00.000Z",
-          "alsoIn": [],
-          "score": 5.09
+          "score": 6.48
         }
       ]
     },
@@ -2643,7 +2643,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T05:27:31.950Z",
+  "updatedAt": "2026-12-10T09:10:37.108Z",
   "sources": [
     {
       "name": "CISO Advisor",
