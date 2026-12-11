@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-10-18h",
+      "date": "2026-12-10",
+      "slot": "18h",
+      "publishedAt": "2026-12-11T02:13:38.854Z",
+      "items": [
+        {
+          "id": "c2lsLWVtLTIwMjcv",
+          "title": "Check Point prevê que agentes de IA podem abrir nova frente de fraudes financeiras no Brasil em 2027",
+          "originalTitle": "Check Point prevê que agentes de IA podem abrir nova frente de fraudes financeiras no Brasil em 2027",
+          "summary": "A Check Point Software prevê que a integração de agentes de inteligência artificial a serviços financeiros poderá abrir uma nova frente de fraudes no Brasil em 2027. Sistemas capazes de acessar dados e executar tarefas em nome de usuários ou empresas podem ser manipulados ou usados indevidamente,…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/check-point-preve-que-agentes-de-ia-podem-abrir-nova-frente-de-fraudes-financeiras-no-brasil-em-2027/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-10T18:00:52.000Z",
+          "alsoIn": [],
+          "score": 10.37
+        },
+        {
+          "id": "1hcG9zLWZhbGhhLw",
+          "title": "Apple restabelece serviços após falha que afetou App Store, Music e TV",
+          "originalTitle": "Apple restabelece serviços após falha que afetou App Store, Music e TV",
+          "summary": "A Apple restabeleceu, na manhã desta quarta-feira (9), seus serviços digitais após uma instabilidade que afetou simultaneamente cinco plataformas da companhia. O incidente teve início por volta das 21h37 de terça-feira (8), no horário de Brasília, e atingiu a App Store, Apple Music, Apple TV, iTunes…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://itforum.com.br/noticias/apple-restabelece-servicos-apos-falha/",
+          "source": {
+            "name": "IT Forum",
+            "home": "https://itforum.com.br"
+          },
+          "publishedAt": "2026-12-09T15:14:40.000Z",
+          "alsoIn": [],
+          "score": 10.05
+        },
+        {
+          "id": "LWVtLTYwLWRpYXMv",
+          "title": "Hospital Israelita Albert Einstein sofre segundo ataque hacker em 60 dias",
+          "originalTitle": "Hospital Israelita Albert Einstein sofre segundo ataque hacker em 60 dias",
+          "summary": "Vazamento de dados expõe exames e prescrições médicas e houve pedido de resgate com pagamento em criptomoedas. Hospital não revela se fez o pagamento ou não. Incidentes foram comunicados à ANPD e à Polícia Federal.",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/mercado/hospital-israelita-albert-einstein-sofre-segundo-ataque-hacker-em-60-dias/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-10T18:52:35.000Z",
+          "alsoIn": [],
+          "score": 9.57
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-06h",
       "date": "2026-12-10",
       "slot": "06h",
@@ -2643,7 +2708,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T09:10:37.108Z",
+  "updatedAt": "2026-12-11T02:13:38.854Z",
   "sources": [
     {
       "name": "CISO Advisor",
