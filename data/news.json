@@ -4,7 +4,7 @@
       "id": "2026-12-11-06h",
       "date": "2026-12-11",
       "slot": "06h",
-      "publishedAt": "2026-12-11T07:26:21.904Z",
+      "publishedAt": "2026-12-11T10:45:37.613Z",
       "items": [
         {
           "id": "0ZXMtaW1wYWN0by8",
@@ -23,7 +23,7 @@
           },
           "publishedAt": "2026-12-11T06:10:00.000Z",
           "alsoIn": [],
-          "score": 10.04
+          "score": 9.46
         },
         {
           "id": "5vLXRnYS0yMDI2Lw",
@@ -42,26 +42,26 @@
           },
           "publishedAt": "2026-12-11T02:52:00.000Z",
           "alsoIn": [],
-          "score": 8.36
+          "score": 7.91
         },
         {
-          "id": "YWxnb3JpdG1pY2Ev",
-          "title": "Estudo apresentado à ANPD aponta falta de transparência sobre dados de trabalhadores de aplicativos",
-          "originalTitle": "Estudo apresentado à ANPD aponta falta de transparência sobre dados de trabalhadores de aplicativos",
-          "summary": "Pesquisa preliminar apresentada à ANPD analisou dez aplicativos de transporte e entrega e identificou dificuldades para entender como informações dos trabalhadores alimentam a gestão das plataformas e outras atividades comerciais. O aplicativo conhece os trajetos, [...] The post Estudo apresentado à…",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
+          "id": "LW5lZ2F0aXZhZG8v",
+          "title": "Golpe no WhatsApp utiliza falso perfil verificado da Tim para cobrar por suposto CPF negativado",
+          "originalTitle": "Golpe no WhatsApp utiliza falso perfil verificado da Tim para cobrar por suposto CPF negativado",
+          "summary": "Um novo golpe digital aplicado no mensageiro WhatsApp tem se espalhado nos últimos dias entre brasileiros. A fraude usa uma conta falsa atribuída à operadora de internet e telefonia Tim , mas não tem qualquer relação com a empresa. Tim e Meta foram contatadas pelo TecMundo sobre um posicionamento. A…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://minutodaseguranca.blog.br/anpd-dados-trabalhadores-aplicativos-gestao-algoritmica/",
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/golpe-no-whatsapp-utiliza-falso-perfil-verificado-da-tim-para-cobrar-por-suposto-cpf-negativado/",
           "source": {
-            "name": "Minuto da Segurança",
-            "home": "https://minutodaseguranca.blog.br"
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
           },
-          "publishedAt": "2026-12-11T06:00:00.000Z",
+          "publishedAt": "2026-12-10T15:00:00.000Z",
           "alsoIn": [],
-          "score": 7.51
+          "score": 7.23
         }
       ]
     },
@@ -2773,7 +2773,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T07:26:21.904Z",
+  "updatedAt": "2026-12-11T10:45:37.613Z",
   "sources": [
     {
       "name": "CISO Advisor",
