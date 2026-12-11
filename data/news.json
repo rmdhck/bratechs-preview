@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-11-06h",
+      "date": "2026-12-11",
+      "slot": "06h",
+      "publishedAt": "2026-12-11T07:26:21.904Z",
+      "items": [
+        {
+          "id": "0ZXMtaW1wYWN0by8",
+          "title": "Como identificar sinais de um ataque cibernético antes do impacto",
+          "originalTitle": "Como identificar sinais de um ataque cibernético antes do impacto",
+          "summary": "Dados da Sophos mostram que a maioria das ativações de ransomware e das extrações de dados observadas ocorreu fora do expediente. A combinação de telemetria, contexto de negócio e resposta contínua pode ajudar a conter uma invasão antes que ela cause danos maiores. [...] The post Como identificar…",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/identificar-sinais-ataque-cibernetico-antes-impacto/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-11T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 10.04
+        },
+        {
+          "id": "5vLXRnYS0yMDI2Lw",
+          "title": "Depois de vazar na Steam, Back 4 Blood 2 é anunciado com trailer visceral no TGA 2026",
+          "originalTitle": "Depois de vazar na Steam, Back 4 Blood 2 é anunciado com trailer visceral no TGA 2026",
+          "summary": "Back 4 Blood 2 foi anunciado oficialmente, nesta quinta-feira (10), no The Game Awards 2026, poucos dias depois de aparecer no banco de dados da Steam. A revelação foi feita pela Turtle Rock Studios, responsável pelo desenvolvimento do primeiro jogo e também conhecida pela criação do saudoso Left 4…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/voxel/depois-de-vazar-na-steam-back-4-blood-2-e-anunciado-com-trailer-visceral-no-tga-2026/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-11T02:52:00.000Z",
+          "alsoIn": [],
+          "score": 8.36
+        },
+        {
+          "id": "YWxnb3JpdG1pY2Ev",
+          "title": "Estudo apresentado à ANPD aponta falta de transparência sobre dados de trabalhadores de aplicativos",
+          "originalTitle": "Estudo apresentado à ANPD aponta falta de transparência sobre dados de trabalhadores de aplicativos",
+          "summary": "Pesquisa preliminar apresentada à ANPD analisou dez aplicativos de transporte e entrega e identificou dificuldades para entender como informações dos trabalhadores alimentam a gestão das plataformas e outras atividades comerciais. O aplicativo conhece os trajetos, [...] The post Estudo apresentado à…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/anpd-dados-trabalhadores-aplicativos-gestao-algoritmica/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-11T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 7.51
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-18h",
       "date": "2026-12-10",
       "slot": "18h",
@@ -2708,7 +2773,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T02:13:38.854Z",
+  "updatedAt": "2026-12-11T07:26:21.904Z",
   "sources": [
     {
       "name": "CISO Advisor",
