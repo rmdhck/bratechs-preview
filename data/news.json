@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-11-18h",
+      "date": "2026-12-11",
+      "slot": "18h",
+      "publishedAt": "2026-12-12T02:01:02.555Z",
+      "items": [
+        {
+          "id": "Y2lhLWZlZGVyYWwv",
+          "title": "CAIXA sofre ataque cibernético com desvio financeiro e aciona Polícia Federal",
+          "originalTitle": "CAIXA sofre ataque cibernético com desvio financeiro e aciona Polícia Federal",
+          "summary": "Um ataque cibernético aos sistemas da Caixa Econômica Federal (CAIXA) permitiu que criminosos desviassem cerca de R$ 140 milhões de uma conta interna de um dos departamentos do banco por meio de transferências via Pix, segundo a Coluna Esplanada. O TecMundo entrou em contato com a instituição…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/caixa-sofre-ataque-cibernetico-com-desvio-financeiro-e-aciona-policia-federal/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-11T21:48:00.000Z",
+          "alsoIn": [],
+          "score": 10.22
+        },
+        {
+          "id": "F0dWFsaXphY2FvLw",
+          "title": "Hackers mantêm acesso a servidores Windows mesmo após atualização",
+          "originalTitle": "Hackers mantêm acesso a servidores Windows mesmo após atualização",
+          "summary": "Falha permite invadir servidores, roubar credenciais e instalar programas maliciosos, incluindo mineradores de criptomoedas e ransomware O post Hackers mantêm acesso a servidores Windows mesmo após atualização apareceu primeiro em Olhar Digital .",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/11/seguranca/hackers-mantem-acesso-a-servidores-windows-mesmo-apos-atualizacao/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-12T01:31:33.000Z",
+          "alsoIn": [],
+          "score": 9.1
+        },
+        {
+          "id": "hLWdwdXMtbWFsaS8",
+          "title": "Emulador de PS3 para Android ganha suporte a novo driver para GPUs Mali",
+          "originalTitle": "Emulador de PS3 para Android ganha suporte a novo driver para GPUs Mali",
+          "summary": "O ARMSX3, emulador de PlayStation 3 para Android, ganhou suporte ao driver Vulkan MaliSX2 na quarta-feira (9). O componente de software pode ajudar a extrair mais desempenho de GPUs Mali, comumente presentes em chipsets MediaTek. O suporte ao driver é um dos destaques da versão 1.8 do ARMSX3 ,…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/emulador-de-ps3-para-android-ganha-suporte-a-novo-driver-para-gpus-mali/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-11T13:00:00.000Z",
+          "alsoIn": [],
+          "score": 8.38
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-06h",
       "date": "2026-12-11",
       "slot": "06h",
@@ -2773,7 +2838,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T10:45:37.613Z",
+  "updatedAt": "2026-12-12T02:01:02.555Z",
   "sources": [
     {
       "name": "CISO Advisor",
