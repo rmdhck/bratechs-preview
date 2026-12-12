@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-12-06h",
+      "date": "2026-12-12",
+      "slot": "06h",
+      "publishedAt": "2026-12-12T07:22:23.797Z",
+      "items": [
+        {
+          "id": "5hby1odW1hbmFzLw",
+          "title": "Governança de acessos e dados confiáveis são essenciais para a proteção de identidades não humanas",
+          "originalTitle": "Governança de acessos e dados confiáveis são essenciais para a proteção de identidades não humanas",
+          "summary": "A multiplicação de identidades não humanas nas empresas amplia a superfície de exposição e exige uma revisão dos modelos tradicionais de segurança. Aplicações, pipelines, robôs e agentes de inteligência artificial passaram a acessar e manipular informações corporativas em escala crescente. Cada…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/governanca-de-acessos-e-dados-confiaveis-sao-essenciais-para-a-protecao-de-identidades-nao-humanas/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-11T16:00:54.000Z",
+          "alsoIn": [],
+          "score": 7
+        },
+        {
+          "id": "YWxnb3JpdG1pY2Ev",
+          "title": "Estudo apresentado à ANPD aponta falta de transparência sobre dados de trabalhadores de aplicativos",
+          "originalTitle": "Estudo apresentado à ANPD aponta falta de transparência sobre dados de trabalhadores de aplicativos",
+          "summary": "Pesquisa preliminar apresentada à ANPD analisou dez aplicativos de transporte e entrega e identificou dificuldades para entender como informações dos trabalhadores alimentam a gestão das plataformas e outras atividades comerciais. O aplicativo conhece os trajetos, [...] The post Estudo apresentado à…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/anpd-dados-trabalhadores-aplicativos-gestao-algoritmica/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-11T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 5.29
+        },
+        {
+          "id": "1lbWVyZ2VuY2lhLw",
+          "title": "Ataques hackers obrigam Microsoft a lançar correção de emergência",
+          "originalTitle": "Ataques hackers obrigam Microsoft a lançar correção de emergência",
+          "summary": "Atualização é para o Internet Information Services (IIS), o servidor web da Microsoft para Windows, amplamente utilizado para hospedar sites e aplicativos internos de negócios",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/mercado/ataques-hackers-obrigam-microsoft-a-lancar-correcao-de-emergencia/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-11T14:22:51.000Z",
+          "alsoIn": [],
+          "score": 4.89
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-18h",
       "date": "2026-12-11",
       "slot": "18h",
@@ -2838,7 +2903,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T02:01:02.555Z",
+  "updatedAt": "2026-12-12T07:22:23.797Z",
   "sources": [
     {
       "name": "CISO Advisor",
