@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-12-18h",
+      "date": "2026-12-12",
+      "slot": "18h",
+      "publishedAt": "2026-12-13T00:47:27.595Z",
+      "items": [
+        {
+          "id": "VzdGEtZGVjYWRhLw",
+          "title": "Criptografia pós-quântica entra no planejamento global e impacta empresas brasileiras nesta década",
+          "originalTitle": "Criptografia pós-quântica entra no planejamento global e impacta empresas brasileiras nesta década",
+          "summary": "Ainda não há consenso sobre quando computadores quânticos conseguirão quebrar os principais algoritmos de chave pública atuais, mas governos e empresas já ajustam sua preparação. Estimativas do Quantum Readiness Assessment and Migration Methodology (QRAMM) projetam o surgimento dos chamados…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/criptografia-pos-quantica-entra-no-planejamento-global-e-impacta-empresas-brasileiras-nesta-decada/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-09T17:00:42.000Z",
+          "alsoIn": [],
+          "score": 5.01
+        },
+        {
+          "id": "wb3ItaGFja2Vycy8",
+          "title": "Microsoft lança atualização emergencial para corrigir falha explorada por hackers",
+          "originalTitle": "Microsoft lança atualização emergencial para corrigir falha explorada por hackers",
+          "summary": "Vulnerabilidade afeta o servidor IIS e pode permitir que invasores sem autenticação contornem restrições de acesso; correção foi liberada fora do calendário habitual O post Microsoft lança atualização emergencial para corrigir falha explorada por hackers apareceu primeiro em Olhar Digital .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/10/seguranca/microsoft-lanca-atualizacao-emergencial-para-corrigir-falha-explorada-por-hackers/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-10T21:15:32.000Z",
+          "alsoIn": [],
+          "score": 4.28
+        },
+        {
+          "id": "IwMjYtMTQ1NjkzLw",
+          "title": "Exchange Server SE: Microsoft confirma exploração de falha no OWA e orienta verificar mitigação",
+          "originalTitle": "Exchange Server SE: Microsoft confirma exploração de falha no OWA e orienta verificar mitigação",
+          "summary": "A Microsoft detectou ataques contra uma falha no acesso web do Exchange instalado localmente. Ainda sem correção definitiva para o Exchange Server SE, empresas precisam confirmar a proteção em cada servidor e bloquear o acesso [...] The post Exchange Server SE: Microsoft confirma exploração de falha…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/exchange-server-se-falha-owa-cve-2026-145693/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-09T06:20:00.000Z",
+          "alsoIn": [],
+          "score": 4
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-06h",
       "date": "2026-12-12",
       "slot": "06h",
@@ -2903,7 +2968,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T10:51:50.857Z",
+  "updatedAt": "2026-12-13T00:47:27.595Z",
   "sources": [
     {
       "name": "CISO Advisor",
