@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-13-06h",
+      "date": "2026-12-13",
+      "slot": "06h",
+      "publishedAt": "2026-12-13T05:48:37.057Z",
+      "items": [
+        {
+          "id": "LWRlLWZhbW9zb3Mv",
+          "title": "Hacker encontra falhas em sistemas de seis países e expõe dados de autoridades e empresários",
+          "originalTitle": "Hacker encontra falhas em sistemas de seis países e expõe dados de autoridades e empresários",
+          "summary": "Pesquisador de segurança acessou milhões de registros, incluindo passaportes e solicitações de visto atribuídos a figuras como Bill Gates, Emmanuel Macron e príncipe Harry O post Hacker encontra falhas em sistemas de seis países e expõe dados de autoridades e empresários apareceu primeiro em Olhar…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/11/seguranca/falhas-em-sistemas-de-imigracao-expoem-passaportes-de-famosos/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-11T14:58:57.000Z",
+          "alsoIn": [],
+          "score": 3.39
+        },
+        {
+          "id": "tbm8td2luZG93cy8",
+          "title": "Vulnerabilidade da Microsoft já foi explorada em mais de 3 mil servidores",
+          "originalTitle": "Vulnerabilidade da Microsoft já foi explorada em mais de 3 mil servidores",
+          "summary": "Pesquisadores identificaram impactos em 3.004 servidores de 2.724 organizações; ataques também envolveram tentativas de roubo de credenciais e instalação de malware O post Vulnerabilidade da Microsoft já foi explorada em mais de 3 mil servidores apareceu primeiro em Olhar Digital .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/11/seguranca/microsoft-lanca-atualizacao-para-corrigir-falha-critica-no-windows/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-11T11:00:16.000Z",
+          "alsoIn": [],
+          "score": 3.34
+        },
+        {
+          "id": "Y2EtYWdlbnRpY2Ev",
+          "title": "Dell Technologies aponta seis tendências para 2027 e prevê o início da era da governança agêntica",
+          "originalTitle": "Dell Technologies aponta seis tendências para 2027 e prevê o início da era da governança agêntica",
+          "summary": "A Dell Technologies apresenta suas previsões de tecnologia para 2027, ano que deve ser marcado pela convergência entre a inteligência artificial agêntica e a governança. À medida que sistemas autônomos ganham maturidade e escala nas organizações, a capacidade de equilibrar autonomia,…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/dell-technologies-aponta-seis-tendencias-para-2027-e-preve-o-inicio-da-era-da-governanca-agentica/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-11T17:00:09.000Z",
+          "alsoIn": [],
+          "score": 3.22
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-18h",
       "date": "2026-12-12",
       "slot": "18h",
@@ -2968,7 +3033,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T00:47:27.595Z",
+  "updatedAt": "2026-12-13T05:48:37.057Z",
   "sources": [
     {
       "name": "CISO Advisor",
