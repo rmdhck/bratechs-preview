@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-14-06h",
+      "date": "2026-12-14",
+      "slot": "06h",
+      "publishedAt": "2026-12-14T05:25:17.464Z",
+      "items": [
+        {
+          "id": "tZmluYW5jZWlyby8",
+          "title": "Agentes de IA aceleram ataques e elevam a pressão sobre a Segurança do setor financeiro",
+          "originalTitle": "Agentes de IA aceleram ataques e elevam a pressão sobre a Segurança do setor financeiro",
+          "summary": "A inteligência artificial está mudando a dinâmica dos ataques cibernéticos contra o ecossistema financeiro. Agentes autônomos já são utilizados para automatizar etapas que vão do reconhecimento de alvos à exploração de vulnerabilidades, permitindo operações mais rápidas, escaláveis e com menor…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/agentes-de-ia-aceleram-ataques-e-elevam-a-pressao-sobre-a-seguranca-do-setor-financeiro/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-10T18:36:32.000Z",
+          "alsoIn": [],
+          "score": 3.01
+        },
+        {
+          "id": "ZlLW5ldHNrb3BlLw",
+          "title": "Pressão por produtividade com IA deve ampliar riscos para empresas em 2027, prevê Netskope",
+          "originalTitle": "Pressão por produtividade com IA deve ampliar riscos para empresas em 2027, prevê Netskope",
+          "summary": "A pressão para reduzir custos e ampliar a produtividade com inteligência artificial deverá elevar a exposição das empresas a incidentes de segurança em 2027. A Netskope prevê que o uso corporativo da tecnologia provocará mais violações de grande porte do que a atuação direta dos criminosos,…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/pressao-por-produtividade-com-ia-deve-ampliar-riscos-para-empresas-em-2027-preve-netskope/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-10T18:00:58.000Z",
+          "alsoIn": [],
+          "score": 3.01
+        },
+        {
+          "id": "wYXNzYWdlaXJvcy8",
+          "title": "Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros",
+          "originalTitle": "Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros",
+          "summary": "Ataque à processadora de pagamentos Apexx expôs clientes das empresas Ryanair, Jet2 e Virgin Atlantic; Wizz Air sofreu invasão paralela O post Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/12/seguranca/virgin-atlantic-e-outras-tres-empresas-aereas-sofrem-ataques-digitais-que-expoem-mais-de-575-mil-passageiros/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-12T16:34:26.000Z",
+          "alsoIn": [],
+          "score": 2.22
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-18h",
       "date": "2026-12-13",
       "slot": "18h",
@@ -3098,7 +3163,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T00:22:30.747Z",
+  "updatedAt": "2026-12-14T05:25:17.464Z",
   "sources": [
     {
       "name": "CISO Advisor",
