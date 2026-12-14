@@ -4,8 +4,46 @@
       "id": "2026-12-14-06h",
       "date": "2026-12-14",
       "slot": "06h",
-      "publishedAt": "2026-12-14T05:25:17.464Z",
+      "publishedAt": "2026-12-14T09:18:54.175Z",
       "items": [
+        {
+          "id": "dGFvLXBhdGNoZXMv",
+          "title": "Patch Tuesday em outra escala: o que os números da Microsoft revelam sobre riscos e capacidade de resposta",
+          "originalTitle": "Patch Tuesday em outra escala: o que os números da Microsoft revelam sobre riscos e capacidade de resposta",
+          "summary": "A evolução de três anos do Patch Tuesday mostra como o aumento de vulnerabilidades desafia a gestão de riscos, a operação e as equipes de TI e segurança. [...] The post Patch Tuesday em outra escala: o que os números da Microsoft revelam sobre riscos e capacidade de resposta appeared first on Minuto…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/numeros-patch-tuesday-microsoft-gestao-patches/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-14T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 6.37
+        },
+        {
+          "id": "pYS1zb2Z0d2FyZS8",
+          "title": "GitHub confirma exposição de informações de clientes após ataque à cadeia de software",
+          "originalTitle": "GitHub confirma exposição de informações de clientes após ataque à cadeia de software",
+          "summary": "Investigação concluída aponta cópia de repositórios internos, exposição limitada de informações empresariais e comprometimento de chave usada para assinar atualizações do GitHub Enterprise Server. Uma extensão de desenvolvimento adulterada abriu caminho para um ataque que [...] The post GitHub…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/github-exposicao-clientes-ataque-cadeia-software/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-14T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 5.4
+        },
         {
           "id": "tZmluYW5jZWlyby8",
           "title": "Agentes de IA aceleram ataques e elevam a pressão sobre a Segurança do setor financeiro",
@@ -24,44 +62,6 @@
           "publishedAt": "2026-12-10T18:36:32.000Z",
           "alsoIn": [],
           "score": 3.01
-        },
-        {
-          "id": "ZlLW5ldHNrb3BlLw",
-          "title": "Pressão por produtividade com IA deve ampliar riscos para empresas em 2027, prevê Netskope",
-          "originalTitle": "Pressão por produtividade com IA deve ampliar riscos para empresas em 2027, prevê Netskope",
-          "summary": "A pressão para reduzir custos e ampliar a produtividade com inteligência artificial deverá elevar a exposição das empresas a incidentes de segurança em 2027. A Netskope prevê que o uso corporativo da tecnologia provocará mais violações de grande porte do que a atuação direta dos criminosos,…",
-          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
-          "category": "IA e segurança",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://securityleaders.com.br/pressao-por-produtividade-com-ia-deve-ampliar-riscos-para-empresas-em-2027-preve-netskope/",
-          "source": {
-            "name": "Security Leaders",
-            "home": "https://securityleaders.com.br"
-          },
-          "publishedAt": "2026-12-10T18:00:58.000Z",
-          "alsoIn": [],
-          "score": 3.01
-        },
-        {
-          "id": "wYXNzYWdlaXJvcy8",
-          "title": "Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros",
-          "originalTitle": "Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros",
-          "summary": "Ataque à processadora de pagamentos Apexx expôs clientes das empresas Ryanair, Jet2 e Virgin Atlantic; Wizz Air sofreu invasão paralela O post Empresas aéreas europeias sofrem ataques digitais que expõem mais de 575 mil passageiros apareceu primeiro em Olhar Digital .",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://olhardigital.com.br/2026/12/12/seguranca/virgin-atlantic-e-outras-tres-empresas-aereas-sofrem-ataques-digitais-que-expoem-mais-de-575-mil-passageiros/",
-          "source": {
-            "name": "Olhar Digital",
-            "home": "https://olhardigital.com.br"
-          },
-          "publishedAt": "2026-12-12T16:34:26.000Z",
-          "alsoIn": [],
-          "score": 2.22
         }
       ]
     },
@@ -3163,7 +3163,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T05:25:17.464Z",
+  "updatedAt": "2026-12-14T09:18:54.175Z",
   "sources": [
     {
       "name": "CISO Advisor",
