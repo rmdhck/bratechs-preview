@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-13-18h",
+      "date": "2026-12-13",
+      "slot": "18h",
+      "publishedAt": "2026-12-14T00:22:30.747Z",
+      "items": [
+        {
+          "id": "ZG8tZ3JhdHVpdG8v",
+          "title": "Harvard: curso gratuito de cibersegurança",
+          "originalTitle": "Harvard: curso gratuito de cibersegurança",
+          "summary": "O CS50 oferece um curso gratuito de cibersegurança em inglês. O certificado gratuito depende de nota mínima em cada atividade; veja a diferença para a credencial verificada da edX. [...] The post Harvard: curso gratuito de cibersegurança appeared first on Minuto da Segurança da Informação .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/curso-cs50-ciberseguranca-certificado-gratuito/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-13T14:46:22.000Z",
+          "alsoIn": [],
+          "score": 3.31
+        },
+        {
+          "id": "tbm8td2luZG93cy8",
+          "title": "Vulnerabilidade da Microsoft já foi explorada em mais de 3 mil servidores",
+          "originalTitle": "Vulnerabilidade da Microsoft já foi explorada em mais de 3 mil servidores",
+          "summary": "Pesquisadores identificaram impactos em 3.004 servidores de 2.724 organizações; ataques também envolveram tentativas de roubo de credenciais e instalação de malware O post Vulnerabilidade da Microsoft já foi explorada em mais de 3 mil servidores apareceu primeiro em Olhar Digital .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/11/seguranca/microsoft-lanca-atualizacao-para-corrigir-falha-critica-no-windows/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-11T11:00:16.000Z",
+          "alsoIn": [],
+          "score": 3.24
+        },
+        {
+          "id": "Y2EtYWdlbnRpY2Ev",
+          "title": "Dell Technologies aponta seis tendências para 2027 e prevê o início da era da governança agêntica",
+          "originalTitle": "Dell Technologies aponta seis tendências para 2027 e prevê o início da era da governança agêntica",
+          "summary": "A Dell Technologies apresenta suas previsões de tecnologia para 2027, ano que deve ser marcado pela convergência entre a inteligência artificial agêntica e a governança. À medida que sistemas autônomos ganham maturidade e escala nas organizações, a capacidade de equilibrar autonomia,…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/dell-technologies-aponta-seis-tendencias-para-2027-e-preve-o-inicio-da-era-da-governanca-agentica/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-11T17:00:09.000Z",
+          "alsoIn": [],
+          "score": 3.06
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-06h",
       "date": "2026-12-13",
       "slot": "06h",
@@ -3033,7 +3098,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T08:58:24.068Z",
+  "updatedAt": "2026-12-14T00:22:30.747Z",
   "sources": [
     {
       "name": "CISO Advisor",
