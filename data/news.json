@@ -1,6 +1,76 @@
 {
   "editions": [
     {
+      "id": "2026-12-15-06h",
+      "date": "2026-12-15",
+      "slot": "06h",
+      "publishedAt": "2026-12-15T05:57:13.815Z",
+      "items": [
+        {
+          "id": "bXdhcmUtYWtpcmEv",
+          "title": "Operação derruba mais de 300 servers do grupo de ransomware Akira",
+          "originalTitle": "Operação derruba mais de 300 servers do grupo de ransomware Akira",
+          "summary": "Uma grande operação policial atingiu fortemente o grupo de ransomware Akira após a prisão de um suspeito, desativação de mais de 300 servidores e domínios e a apreensão de mais de 3 milhões de euros (cerca de R$ 18 milhões) em criptomoedas. Batizada de Operação Distopia, a ação ocorreu em 9 de…",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/operacao-derruba-mais-de-300-servers-do-grupo-de-ransomware-akira/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "alsoIn": [],
+          "score": 9.36
+        },
+        {
+          "id": "0tdXNvLWRlLWlhLw",
+          "title": "NASA e cerca de 80 agências dos EUA são invadidas com uso de IA",
+          "originalTitle": "NASA e cerca de 80 agências dos EUA são invadidas com uso de IA",
+          "summary": "Uma nova onda de ataques cibernéticos auxiliados por inteligência artificial (IA) atingiu a NASA, o Departamento de Energia, o Escritório de Patentes e pelo menos outras 80 agências dos Estados Unidos nos últimos dias. Dados obtidos pela Reuters apontam que as invasões exploraram vulnerabilidades…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/nasa-e-cerca-de-80-agencias-dos-eua-sao-invadidas-com-uso-de-ia/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-14T16:45:00.000Z",
+          "alsoIn": [
+            {
+              "name": "Tecnoblog",
+              "link": "https://tecnoblog.net/noticias/hackers-invadem-servidores-da-nasa-apos-correcao-da-microsoft/"
+            }
+          ],
+          "score": 8.37
+        },
+        {
+          "id": "0xN2EtZWRpY2FvLw",
+          "title": "Prêmio Security Leaders reconhece CISOs de todo o Brasil em sua 17ª edição",
+          "originalTitle": "Prêmio Security Leaders reconhece CISOs de todo o Brasil em sua 17ª edição",
+          "summary": "A 17ª edição do Prêmio Security Leaders reforçou o protagonismo do CISO como agente de transformação dentro e fora das organizações. Ao reconhecer os vencedores do Prêmio Líder do Ano, a iniciativa destacou profissionais que, além de conduzirem estratégias de cibersegurança, exercem influência ativa…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/premio-security-leaders-reconhece-cisos-de-todo-o-brasil-em-sua-17a-edicao/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-14T21:06:41.000Z",
+          "alsoIn": [],
+          "score": 6.6
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-06h",
       "date": "2026-12-14",
       "slot": "06h",
@@ -3163,7 +3233,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T09:18:54.175Z",
+  "updatedAt": "2026-12-15T05:57:13.815Z",
   "sources": [
     {
       "name": "CISO Advisor",
