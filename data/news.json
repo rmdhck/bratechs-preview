@@ -4,7 +4,7 @@
       "id": "2026-12-15-06h",
       "date": "2026-12-15",
       "slot": "06h",
-      "publishedAt": "2026-12-15T05:57:13.815Z",
+      "publishedAt": "2026-12-15T11:48:48.854Z",
       "items": [
         {
           "id": "bXdhcmUtYWtpcmEv",
@@ -23,7 +23,7 @@
           },
           "publishedAt": "2026-12-15T00:00:00.000Z",
           "alsoIn": [],
-          "score": 9.36
+          "score": 8.69
         },
         {
           "id": "0tdXNvLWRlLWlhLw",
@@ -47,26 +47,26 @@
               "link": "https://tecnoblog.net/noticias/hackers-invadem-servidores-da-nasa-apos-correcao-da-microsoft/"
             }
           ],
-          "score": 8.37
+          "score": 7.97
         },
         {
-          "id": "0xN2EtZWRpY2FvLw",
-          "title": "Prêmio Security Leaders reconhece CISOs de todo o Brasil em sua 17ª edição",
-          "originalTitle": "Prêmio Security Leaders reconhece CISOs de todo o Brasil em sua 17ª edição",
-          "summary": "A 17ª edição do Prêmio Security Leaders reforçou o protagonismo do CISO como agente de transformação dentro e fora das organizações. Ao reconhecer os vencedores do Prêmio Líder do Ano, a iniciativa destacou profissionais que, além de conduzirem estratégias de cibersegurança, exercem influência ativa…",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
+          "id": "Z2VvZ3JhZmljb3Mv",
+          "title": "Governo regulamenta CEP Digital e amplia uso de dados geográficos",
+          "originalTitle": "Governo regulamenta CEP Digital e amplia uso de dados geográficos",
+          "summary": "Governo regulamenta o CEP Digital. Sistema dos Correios poderá apoiar validação cadastral e levanta questões sobre privacidade e proteção de dados. O endereço, um dos atributos utilizados na identificação cadastral de pessoas físicas e jurídicas, ganhará uma nova dimensão tecnológica no Brasil. O…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://securityleaders.com.br/premio-security-leaders-reconhece-cisos-de-todo-o-brasil-em-sua-17a-edicao/",
+          "link": "https://cryptoid.com.br/governo-digital-government/governo-regulamenta-cep-digital-e-amplia-uso-de-dados-geograficos/",
           "source": {
-            "name": "Security Leaders",
-            "home": "https://securityleaders.com.br"
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
           },
-          "publishedAt": "2026-12-14T21:06:41.000Z",
+          "publishedAt": "2026-12-14T17:04:05.000Z",
           "alsoIn": [],
-          "score": 6.6
+          "score": 6.39
         }
       ]
     },
@@ -3233,7 +3233,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T05:57:13.815Z",
+  "updatedAt": "2026-12-15T11:48:48.854Z",
   "sources": [
     {
       "name": "CISO Advisor",
