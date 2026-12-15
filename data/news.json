@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-15-12h",
+      "date": "2026-12-15",
+      "slot": "12h",
+      "publishedAt": "2026-12-15T15:13:13.556Z",
+      "items": [
+        {
+          "id": "b3MtcGVzc29haXMv",
+          "title": "Netflix cria ferramenta gratuita para checar vazamento de dados pessoais na rede",
+          "originalTitle": "Netflix cria ferramenta gratuita para checar vazamento de dados pessoais na rede",
+          "summary": "Plataforma Risco Rauls permite checar exposição pessoal e aponta riscos de fraudes digitais com base em relatório recente",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://itforum.com.br/netflix-verificar-vazamento-dados-pessoais/",
+          "source": {
+            "name": "IT Forum",
+            "home": "https://itforum.com.br"
+          },
+          "publishedAt": "2026-12-15T12:19:42.000Z",
+          "alsoIn": [],
+          "score": 8.54
+        },
+        {
+          "id": "kZS1kby1ha2lyYS8",
+          "title": "Roubo de credenciais: Europol e Eurojust atingem rede do Akira",
+          "originalTitle": "Roubo de credenciais: Europol e Eurojust atingem rede do Akira",
+          "summary": "O ransomware Akira usava credenciais roubadas para invadir redes. Europol e Eurojust atingiram mais de 300 servidores e domínios em operação internacional O post Roubo de credenciais: Europol e Eurojust atingem rede do Akira apareceu primeiro em CryptoID .",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://cryptoid.com.br/ciberseguranca-seguranca-da-informacao/roubo-de-credenciais-europol-e-eurojust-atingem-rede-do-akira/",
+          "source": {
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
+          },
+          "publishedAt": "2026-12-15T12:12:57.000Z",
+          "alsoIn": [],
+          "score": 8.02
+        },
+        {
+          "id": "EtZW5yb2xhdmVsLw",
+          "title": "Samsung registra marca Z Flex para possível celular com tela enrolável",
+          "originalTitle": "Samsung registra marca Z Flex para possível celular com tela enrolável",
+          "summary": "A fabricante sul-coreana Samsung está no processo de registro de uma nova marca que pode ser o nome de um aguardado smartphone. O aparelho em questão se chama Galaxy Z Flex . De acordo com o especialista em vazamentos Ice Universe, a companhia iniciou a expansão de registro de marca do nome para…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/produto-e-review/samsung-registra-marca-z-flex-para-possivel-celular-com-tela-enrolavel/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "alsoIn": [],
+          "score": 6.79
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-06h",
       "date": "2026-12-15",
       "slot": "06h",
@@ -3233,7 +3298,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T11:48:48.854Z",
+  "updatedAt": "2026-12-15T15:13:13.556Z",
   "sources": [
     {
       "name": "CISO Advisor",
