@@ -4,7 +4,7 @@
       "id": "2026-12-16-06h",
       "date": "2026-12-16",
       "slot": "06h",
-      "publishedAt": "2026-12-16T04:00:31.838Z",
+      "publishedAt": "2026-12-16T07:16:33.481Z",
       "items": [
         {
           "id": "RlLWNsaWVudGVzLw",
@@ -28,26 +28,7 @@
               "link": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/"
             }
           ],
-          "score": 11.51
-        },
-        {
-          "id": "liZXJhdGFxdWVzLw",
-          "title": "Governo brasileiro testa IA de fronteira contra ciberataques",
-          "originalTitle": "Governo brasileiro testa IA de fronteira contra ciberataques",
-          "summary": "André Molina, Secretário de Segurança da Informação e Cibernética do Gabinete de Segurança Institucional da Presidência da República, cedeu uma entrevista exclusiva ao TecMundo detalhando o uso de inteligência artificial nos sistemas de defesa no Governo Brasileiro. O encontro ocorreu na última…",
-          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
-          "category": "Regulação e justiça",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/governo-brasileiro-testa-ia-de-fronteira-contra-ciberataques/",
-          "source": {
-            "name": "Tecmundo",
-            "home": "https://www.estadao.com.br"
-          },
-          "publishedAt": "2026-12-16T01:00:00.000Z",
-          "alsoIn": [],
-          "score": 8.42
+          "score": 11.11
         },
         {
           "id": "cGFyYS1nb2xwZXMv",
@@ -66,7 +47,26 @@
           },
           "publishedAt": "2026-12-15T21:31:39.000Z",
           "alsoIn": [],
-          "score": 8.39
+          "score": 8
+        },
+        {
+          "id": "liZXJhdGFxdWVzLw",
+          "title": "Governo brasileiro testa IA de fronteira contra ciberataques",
+          "originalTitle": "Governo brasileiro testa IA de fronteira contra ciberataques",
+          "summary": "André Molina, Secretário de Segurança da Informação e Cibernética do Gabinete de Segurança Institucional da Presidência da República, cedeu uma entrevista exclusiva ao TecMundo detalhando o uso de inteligência artificial nos sistemas de defesa no Governo Brasileiro. O encontro ocorreu na última…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/governo-brasileiro-testa-ia-de-fronteira-contra-ciberataques/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-16T01:00:00.000Z",
+          "alsoIn": [],
+          "score": 7.92
         }
       ]
     },
@@ -3368,7 +3368,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T04:00:31.838Z",
+  "updatedAt": "2026-12-16T07:16:33.481Z",
   "sources": [
     {
       "name": "CISO Advisor",
