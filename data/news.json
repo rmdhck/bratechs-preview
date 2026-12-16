@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-16-18h",
+      "date": "2026-12-16",
+      "slot": "18h",
+      "publishedAt": "2026-12-16T19:13:56.076Z",
+      "items": [
+        {
+          "id": "vLWRvLXBhcmFuYS8",
+          "title": "Banco Central relata vazamento de dados de chaves Pix no Ministério Público do Paraná",
+          "originalTitle": "Banco Central relata vazamento de dados de chaves Pix no Ministério Público do Paraná",
+          "summary": "O número de pessoas afetadas não foi revelado pelas partes. Segundo o BC, não foram expostos dados sensíveis, tais como senhas, informações de movimentações ou saldos financeiros em contas transacionais, ou quaisquer outras informações sob sigilo bancário. Mas sim informações de natureza cadastral.",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/seguranca/banco-central-relata-vazamento-de-dados-de-chaves-pix-no-ministerio-publico-do-parana/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-16T15:58:10.000Z",
+          "alsoIn": [],
+          "score": 10.18
+        },
+        {
+          "id": "IwMjYtMTQ3NTc3Lw",
+          "title": "Falha crítica no FortiManager é explorada e exige atenção às versões corrigidas",
+          "originalTitle": "Falha crítica no FortiManager é explorada e exige atenção às versões corrigidas",
+          "summary": "Uma falha crítica de autenticação em ferramentas de gerenciamento e análise da Fortinet permite a execução remota de comandos sem credenciais. A exploração foi relatada em instalações FortiManager; organizações devem verificar também uma segunda vulnerabilidade [...] The post Falha crítica no…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/fortimanager-falha-autenticacao-cve-2026-147577/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-16T17:34:33.000Z",
+          "alsoIn": [],
+          "score": 9.47
+        },
+        {
+          "id": "ZXMtaW50ZXJuYXMv",
+          "title": "Falha crítica no FortiWeb é explorada para acessar aplicações internas",
+          "originalTitle": "Falha crítica no FortiWeb é explorada para acessar aplicações internas",
+          "summary": "Pesquisadores registraram ataques contra um FortiWeb preparado como isca após a divulgação da CVE-2026-142383. Em uma das ações observadas, o invasor criou uma conta administrativa, obteve a configuração do equipamento e acessou aplicações internas do [...] The post Falha crítica no FortiWeb é…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/fortiweb-cve-2026-142383-ataques-aplicacoes-internas/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-16T17:34:40.000Z",
+          "alsoIn": [],
+          "score": 8.97
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-06h",
       "date": "2026-12-16",
       "slot": "06h",
@@ -3368,7 +3433,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T09:24:26.580Z",
+  "updatedAt": "2026-12-16T19:13:56.076Z",
   "sources": [
     {
       "name": "CISO Advisor",
