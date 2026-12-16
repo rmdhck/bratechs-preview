@@ -1,6 +1,76 @@
 {
   "editions": [
     {
+      "id": "2026-12-16-06h",
+      "date": "2026-12-16",
+      "slot": "06h",
+      "publishedAt": "2026-12-16T04:00:31.838Z",
+      "items": [
+        {
+          "id": "RlLWNsaWVudGVzLw",
+          "title": "Gol revela vazamento de dados pessoais de clientes",
+          "originalTitle": "Gol revela vazamento de dados pessoais de clientes",
+          "summary": "Companhia aérea diz que houve um incidente cibernético, mas não identificou vazamento de senhas, dados de cartões de crédito ou informações de pagamento. ANPD já foi comunicada.",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/mercado/gol-revela-vazamento-de-dados-pessoais-de-clientes/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-15T21:42:14.000Z",
+          "alsoIn": [
+            {
+              "name": "Tecnoblog",
+              "link": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/"
+            }
+          ],
+          "score": 11.51
+        },
+        {
+          "id": "liZXJhdGFxdWVzLw",
+          "title": "Governo brasileiro testa IA de fronteira contra ciberataques",
+          "originalTitle": "Governo brasileiro testa IA de fronteira contra ciberataques",
+          "summary": "André Molina, Secretário de Segurança da Informação e Cibernética do Gabinete de Segurança Institucional da Presidência da República, cedeu uma entrevista exclusiva ao TecMundo detalhando o uso de inteligência artificial nos sistemas de defesa no Governo Brasileiro. O encontro ocorreu na última…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/governo-brasileiro-testa-ia-de-fronteira-contra-ciberataques/",
+          "source": {
+            "name": "Tecmundo",
+            "home": "https://www.estadao.com.br"
+          },
+          "publishedAt": "2026-12-16T01:00:00.000Z",
+          "alsoIn": [],
+          "score": 8.42
+        },
+        {
+          "id": "cGFyYS1nb2xwZXMv",
+          "title": "Gol confirma vazamento de dados de passageiros e alerta para golpes",
+          "originalTitle": "Gol confirma vazamento de dados de passageiros e alerta para golpes",
+          "summary": "Incidente ocorreu em 10 de dezembro e expôs informações como CPF, telefone e dados de reservas; companhia afirma que senhas e dados financeiros não foram comprometidos O post Gol confirma vazamento de dados de passageiros e alerta para golpes apareceu primeiro em Olhar Digital .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/15/seguranca/gol-confirma-vazamento-de-dados-de-passageiros-e-alerta-para-golpes/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-15T21:31:39.000Z",
+          "alsoIn": [],
+          "score": 8.39
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-12h",
       "date": "2026-12-15",
       "slot": "12h",
@@ -3298,7 +3368,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T15:13:13.556Z",
+  "updatedAt": "2026-12-16T04:00:31.838Z",
   "sources": [
     {
       "name": "CISO Advisor",
