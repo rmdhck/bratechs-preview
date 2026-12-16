@@ -4,7 +4,7 @@
       "id": "2026-12-16-18h",
       "date": "2026-12-16",
       "slot": "18h",
-      "publishedAt": "2026-12-16T19:13:56.076Z",
+      "publishedAt": "2026-12-16T22:28:46.774Z",
       "items": [
         {
           "id": "vLWRvLXBhcmFuYS8",
@@ -23,7 +23,7 @@
           },
           "publishedAt": "2026-12-16T15:58:10.000Z",
           "alsoIn": [],
-          "score": 10.18
+          "score": 9.68
         },
         {
           "id": "IwMjYtMTQ3NTc3Lw",
@@ -42,26 +42,26 @@
           },
           "publishedAt": "2026-12-16T17:34:33.000Z",
           "alsoIn": [],
-          "score": 9.47
+          "score": 8.91
         },
         {
-          "id": "ZXMtaW50ZXJuYXMv",
-          "title": "Falha crítica no FortiWeb é explorada para acessar aplicações internas",
-          "originalTitle": "Falha crítica no FortiWeb é explorada para acessar aplicações internas",
-          "summary": "Pesquisadores registraram ataques contra um FortiWeb preparado como isca após a divulgação da CVE-2026-142383. Em uma das ações observadas, o invasor criou uma conta administrativa, obteve a configuração do equipamento e acessou aplicações internas do [...] The post Falha crítica no FortiWeb é…",
+          "id": "aWNhLW5vLXBhaXMv",
+          "title": "Juscelino Filho apresenta Refibra, regime especial para desonerar redes de fibra óptica no país",
+          "originalTitle": "Juscelino Filho apresenta Refibra, regime especial para desonerar redes de fibra óptica no país",
+          "summary": "O Refibra vai enfrentar dois desafios estruturais da infraestrutura digital brasileira: a vulnerabilidade de municípios que dependem de uma única rota física de fibra óptica e a insuficiência de redes de alta capacidade para sustentar a expansão das atividades econômicas intensivas em processamento…",
           "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
           "category": "Vulnerabilidade",
-          "severity": "critica",
+          "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://minutodaseguranca.blog.br/fortiweb-cve-2026-142383-ataques-aplicacoes-internas/",
+          "link": "https://convergenciadigital.com.br/governo/juscelino-filho-apresenta-refibra-regime-especial-para-desonerar-redes-de-fibra-optica-no-pais/",
           "source": {
-            "name": "Minuto da Segurança",
-            "home": "https://minutodaseguranca.blog.br"
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
           },
-          "publishedAt": "2026-12-16T17:34:40.000Z",
+          "publishedAt": "2026-12-16T13:17:32.000Z",
           "alsoIn": [],
-          "score": 8.97
+          "score": 8.56
         }
       ]
     },
@@ -3433,7 +3433,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T19:13:56.076Z",
+  "updatedAt": "2026-12-16T22:28:46.774Z",
   "sources": [
     {
       "name": "CISO Advisor",
