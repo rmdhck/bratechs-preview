@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-17-12h",
+      "date": "2026-12-17",
+      "slot": "12h",
+      "publishedAt": "2026-12-17T15:31:18.347Z",
+      "items": [
+        {
+          "id": "hc2EtZnRkLXZwbi8",
+          "title": "Cisco confirma exploração de falha crítica na VPN do ASA e do FTD",
+          "originalTitle": "Cisco confirma exploração de falha crítica na VPN do ASA e do FTD",
+          "summary": "A Cisco confirmou em 16 de dezembro que a falha crítica CVE-2026-131524 estava sendo explorada na VPN de acesso remoto dos firewalls Cisco Secure Firewall ASA e FTD. A correção já estava disponível desde setembro. Para quem opera esses equipamentos, a prioridade é confirmar a versão instalada e…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/cve-2026-131524-cisco-asa-ftd-vpn/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-17T12:44:01.000Z",
+          "alsoIn": [],
+          "score": 10.96
+        },
+        {
+          "id": "LWFydGlmaWNpYWwv",
+          "title": "PL de IA: Relator rebaixa ANPD e ria Conselho Brasileiro de Inteligência Artificial",
+          "originalTitle": "PL de IA: Relator rebaixa ANPD e ria Conselho Brasileiro de Inteligência Artificial",
+          "summary": "No parecer protocolado na Câmara para votação à toque de caixa, o deputado Aguinaldo Ribeiro (PP/PB), fez mudanças relevantes entre elas estabelecer multas de até 2% do faturamento bruto global das empresas por infrações no uso da Inteligência Artificial.",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/governo/pl-de-ia-relator-rebaixa-anpd-e-ria-conselho-brasileiro-de-inteligencia-artificial/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-17T13:35:29.000Z",
+          "alsoIn": [],
+          "score": 8.41
+        },
+        {
+          "id": "aS1hY29udGVjZXIv",
+          "title": "Suas conversas com a Character.AI podem ser vendidas; entenda o que vai acontecer",
+          "originalTitle": "Suas conversas com a Character.AI podem ser vendidas; entenda o que vai acontecer",
+          "summary": "Com 9 milhões de contas de brasileiros, a Character.AI enfrenta disputa sobre dados privados; contas de menores deverão ficar fora da transferência O post Suas conversas com a Character.AI podem ser vendidas; entenda o que vai acontecer apareceu primeiro em Olhar Digital .",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/suas-conversas-com-a-character-ai-podem-ser-vendidas-entenda-o-que-vai-acontecer/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-17T11:06:55.000Z",
+          "alsoIn": [],
+          "score": 8.19
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-18h",
       "date": "2026-12-16",
       "slot": "18h",
@@ -3433,7 +3498,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T01:41:09.133Z",
+  "updatedAt": "2026-12-17T15:31:18.347Z",
   "sources": [
     {
       "name": "CISO Advisor",
