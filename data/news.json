@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-17-18h",
+      "date": "2026-12-17",
+      "slot": "18h",
+      "publishedAt": "2026-12-17T19:29:49.003Z",
+      "items": [
+        {
+          "id": "9yZGUtZ2xvYmFsLw",
+          "title": "Ataques de ransomware caem 40,6% no Brasil, na contramão do recorde global",
+          "originalTitle": "Ataques de ransomware caem 40,6% no Brasil, na contramão do recorde global",
+          "summary": "O Brasil registrou 19 vítimas corporativas de ransomware em novembro e deixou o Top 5 mundial, figurando na posição mais baixa desde maio no ranking dos dez países mais visados. Segundo dados da plataforma Ransomware.live, da Cohesity, o resultado representa uma retração de 40,6% em comparação aos…",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/ataques-de-ransomware-caem-406-no-brasil-na-contramao-do-recorde-global/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-17T18:05:33.000Z",
+          "alsoIn": [],
+          "score": 10.71
+        },
+        {
+          "id": "zLW5vLWJyYXNpbC8",
+          "title": "Nova onda de ataques contra iPhones antigos atinge usuários no Brasil",
+          "originalTitle": "Nova onda de ataques contra iPhones antigos atinge usuários no Brasil",
+          "summary": "O Coruna, ameaça cibernética contra iPhones identificada em março deste ano pelo Google Threat Intelligence Group (GTIG), segue ativa. Um novo levantamento do Netskope Threat Labs encontrou 118 sites legítimos comprometidos e três ondas de atividades entre outubro e dezembro, com a última ainda em…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/nova-onda-de-ataques-contra-iphones-antigos-atinge-usuarios-no-brasil/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-17T18:00:08.000Z",
+          "alsoIn": [],
+          "score": 8.9
+        },
+        {
+          "id": "yMDI2LTEyNzUwNy8",
+          "title": "Oracle24Shell: falha crítica no Oracle Database permite execução remota sem autenticação",
+          "originalTitle": "Oracle24Shell: falha crítica no Oracle Database permite execução remota sem autenticação",
+          "summary": "Uma vulnerabilidade crítica no Oracle Database permite que um invasor com acesso de rede ao componente afetado tente executar comandos no servidor sem apresentar credenciais válidas. Identificada como CVE-2026-127507 e batizada de Oracle24Shell pela equipe [...] The post Oracle24Shell: falha crítica…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/oracle24shell-falha-oracle-database-cve-2026-127507/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-17T06:20:00.000Z",
+          "alsoIn": [],
+          "score": 7.47
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-12h",
       "date": "2026-12-17",
       "slot": "12h",
@@ -3498,7 +3563,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T15:31:18.347Z",
+  "updatedAt": "2026-12-17T19:29:49.003Z",
   "sources": [
     {
       "name": "CISO Advisor",
