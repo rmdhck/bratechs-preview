@@ -4,8 +4,32 @@
       "id": "2026-12-17-18h",
       "date": "2026-12-17",
       "slot": "18h",
-      "publishedAt": "2026-12-17T19:29:49.003Z",
+      "publishedAt": "2026-12-18T00:07:20.750Z",
       "items": [
+        {
+          "id": "tcGl4LXBhcmFuYS8",
+          "title": "Banco Central registra vazamento de chaves Pix em sistema do Ministério Público",
+          "originalTitle": "Banco Central registra vazamento de chaves Pix em sistema do Ministério Público",
+          "summary": "Incidente expõe dados cadastrais de usuários do sistema operado no estado do Paraná, sem atingir saldos e senhas",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://itforum.com.br/vazamento-dados-pix-parana/",
+          "source": {
+            "name": "IT Forum",
+            "home": "https://itforum.com.br"
+          },
+          "publishedAt": "2026-12-16T14:15:52.000Z",
+          "alsoIn": [
+            {
+              "name": "Security Leaders",
+              "link": "https://securityleaders.com.br/acesso-indevido-a-sistema-do-mppr-expoe-dados-de-530-pessoas-vinculados-ao-pix/"
+            }
+          ],
+          "score": 10.87
+        },
         {
           "id": "9yZGUtZ2xvYmFsLw",
           "title": "Ataques de ransomware caem 40,6% no Brasil, na contramão do recorde global",
@@ -23,45 +47,26 @@
           },
           "publishedAt": "2026-12-17T18:05:33.000Z",
           "alsoIn": [],
-          "score": 10.71
+          "score": 9.95
         },
         {
-          "id": "zLW5vLWJyYXNpbC8",
-          "title": "Nova onda de ataques contra iPhones antigos atinge usuários no Brasil",
-          "originalTitle": "Nova onda de ataques contra iPhones antigos atinge usuários no Brasil",
-          "summary": "O Coruna, ameaça cibernética contra iPhones identificada em março deste ano pelo Google Threat Intelligence Group (GTIG), segue ativa. Um novo levantamento do Netskope Threat Labs encontrou 118 sites legítimos comprometidos e três ondas de atividades entre outubro e dezembro, com a última ainda em…",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
+          "id": "Mtbm8tYnJhc2lsLw",
+          "title": "Câmara acelera votação do Marco Legal da IA e abre caminho para novas regras no Brasil",
+          "originalTitle": "Câmara acelera votação do Marco Legal da IA e abre caminho para novas regras no Brasil",
+          "summary": "A Câmara dos Deputados aprovou, em 16 de dezembro, o regime de urgência para o Projeto de Lei 2.338/2023, que estabelece o Marco Legal da Inteligência Artificial no Brasil. O requerimento recebeu 298 votos favoráveis, 154 contrários e duas abstenções. Com a decisão, a proposta poderá ser votada…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://securityleaders.com.br/nova-onda-de-ataques-contra-iphones-antigos-atinge-usuarios-no-brasil/",
+          "link": "https://securityleaders.com.br/camara-acelera-votacao-do-marco-legal-da-ia-e-abre-caminho-para-novas-regras-no-brasil/",
           "source": {
             "name": "Security Leaders",
             "home": "https://securityleaders.com.br"
           },
-          "publishedAt": "2026-12-17T18:00:08.000Z",
+          "publishedAt": "2026-12-17T19:00:02.000Z",
           "alsoIn": [],
-          "score": 8.9
-        },
-        {
-          "id": "yMDI2LTEyNzUwNy8",
-          "title": "Oracle24Shell: falha crítica no Oracle Database permite execução remota sem autenticação",
-          "originalTitle": "Oracle24Shell: falha crítica no Oracle Database permite execução remota sem autenticação",
-          "summary": "Uma vulnerabilidade crítica no Oracle Database permite que um invasor com acesso de rede ao componente afetado tente executar comandos no servidor sem apresentar credenciais válidas. Identificada como CVE-2026-127507 e batizada de Oracle24Shell pela equipe [...] The post Oracle24Shell: falha crítica…",
-          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
-          "category": "Vulnerabilidade",
-          "severity": "critica",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://minutodaseguranca.blog.br/oracle24shell-falha-oracle-database-cve-2026-127507/",
-          "source": {
-            "name": "Minuto da Segurança",
-            "home": "https://minutodaseguranca.blog.br"
-          },
-          "publishedAt": "2026-12-17T06:20:00.000Z",
-          "alsoIn": [],
-          "score": 7.47
+          "score": 9.28
         }
       ]
     },
@@ -3563,7 +3568,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T19:29:49.003Z",
+  "updatedAt": "2026-12-18T00:07:20.750Z",
   "sources": [
     {
       "name": "CISO Advisor",
