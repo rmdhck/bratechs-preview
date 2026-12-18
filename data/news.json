@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-18-12h",
+      "date": "2026-12-18",
+      "slot": "12h",
+      "publishedAt": "2026-12-18T15:31:09.222Z",
+      "items": [
+        {
+          "id": "uY2EtZW0tMjAyNy8",
+          "title": "Agentes de IA, integridade de dados e criptografia pós-quântica guiam a cibersegurança em 2027",
+          "originalTitle": "Agentes de IA, integridade de dados e criptografia pós-quântica guiam a cibersegurança em 2027",
+          "summary": "A expansão da inteligência artificial nas empresas amplia os desafios de cibersegurança e leva o debate para além das equipes de tecnologia. Em 2027, conselhos de administração precisarão avaliar não apenas as ameaças enfrentadas, mas também se conseguem identificar quem ou o que toma decisões,…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/agentes-de-ia-integridade-de-dados-e-criptografia-pos-quantica-guiam-a-ciberseguranca-em-2027/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-18T12:00:18.000Z",
+          "alsoIn": [],
+          "score": 9.03
+        },
+        {
+          "id": "YXMtZW1wcmVzYXMv",
+          "title": "PL das big techs e os impactos da regulação dos mercados digitais para as empresas",
+          "originalTitle": "PL das big techs e os impactos da regulação dos mercados digitais para as empresas",
+          "summary": "*Por Camila Camargo A Câmara dos Deputados aprovou, no dia 3 de dezembro, o Projeto de Lei nº 4.675/2025, conhecido como PL das big techs, que altera a Lei Federal nº 12.529/2011, responsável por disciplinar a defesa da concorrência no Brasil. Encaminhada pelo Poder Executivo em 2025, a proposta…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/pl-das-big-techs-e-os-impactos-da-regulacao-dos-mercados-digitais-para-as-empresas/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-18T12:00:13.000Z",
+          "alsoIn": [],
+          "score": 7.33
+        },
+        {
+          "id": "yMDI2LTEyNzUwNy8",
+          "title": "Oracle24Shell: falha crítica no Oracle Database permite execução remota sem autenticação",
+          "originalTitle": "Oracle24Shell: falha crítica no Oracle Database permite execução remota sem autenticação",
+          "summary": "Uma vulnerabilidade crítica no Oracle Database permite que um invasor com acesso de rede ao componente afetado tente executar comandos no servidor sem apresentar credenciais válidas. Identificada como CVE-2026-127507 e batizada de Oracle24Shell pela equipe [...] The post Oracle24Shell: falha crítica…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/oracle24shell-falha-oracle-database-cve-2026-127507/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-17T06:20:00.000Z",
+          "alsoIn": [],
+          "score": 6.58
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-18h",
       "date": "2026-12-17",
       "slot": "18h",
@@ -3568,7 +3633,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T00:07:20.750Z",
+  "updatedAt": "2026-12-18T15:31:09.222Z",
   "sources": [
     {
       "name": "CISO Advisor",
