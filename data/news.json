@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-18-18h",
+      "date": "2026-12-18",
+      "slot": "18h",
+      "publishedAt": "2026-12-18T19:27:27.832Z",
+      "items": [
+        {
+          "id": "zLW5vLWJyYXNpbC8",
+          "title": "Nova onda de ataques contra iPhones antigos atinge usuários no Brasil",
+          "originalTitle": "Nova onda de ataques contra iPhones antigos atinge usuários no Brasil",
+          "summary": "O Coruna, ameaça cibernética contra iPhones identificada em março deste ano pelo Google Threat Intelligence Group (GTIG), segue ativa. Um novo levantamento do Netskope Threat Labs encontrou 118 sites legítimos comprometidos e três ondas de atividades entre outubro e dezembro, com a última ainda em…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/nova-onda-de-ataques-contra-iphones-antigos-atinge-usuarios-no-brasil/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-17T18:00:08.000Z",
+          "alsoIn": [],
+          "score": 6.69
+        },
+        {
+          "id": "tYXJ0aWZpY2lhbC8",
+          "title": "Congresso terá comissão permanente para Proteção de Dados, segurança cibernética e inteligência artificial",
+          "originalTitle": "Congresso terá comissão permanente para Proteção de Dados, segurança cibernética e inteligência artificial",
+          "summary": "A nova comissão deve ser responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos nessas áreas.",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://convergenciadigital.com.br/governo/congresso-tera-comissao-permanente-para-protecao-de-dados-seguranca-cibernetica-e-inteligencia-artificial/",
+          "source": {
+            "name": "Convergência Digital",
+            "home": "https://convergenciadigital.com.br"
+          },
+          "publishedAt": "2026-12-18T16:18:28.000Z",
+          "alsoIn": [],
+          "score": 5.2
+        },
+        {
+          "id": "LWVzc2VuY2lhaXMv",
+          "title": "Ciberataques ampliam pressão sobre governos, bancos e operações essenciais",
+          "originalTitle": "Ciberataques ampliam pressão sobre governos, bancos e operações essenciais",
+          "summary": "Uma sequência de ataques cibernéticos registrada nas últimas semanas atingiu empresas de grande porte, instituições financeiras e órgãos governamentais em diferentes países. Embora tenham características distintas, os episódios revelam um problema em comum: a dependência de sistemas digitais para…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/ciberataques-ampliam-pressao-sobre-governos-bancos-e-operacoes-essenciais/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-18T12:00:27.000Z",
+          "alsoIn": [],
+          "score": 4.96
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-12h",
       "date": "2026-12-18",
       "slot": "12h",
@@ -3633,7 +3698,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T15:31:09.222Z",
+  "updatedAt": "2026-12-18T19:27:27.832Z",
   "sources": [
     {
       "name": "CISO Advisor",
