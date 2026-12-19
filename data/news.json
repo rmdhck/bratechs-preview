@@ -4,7 +4,7 @@
       "id": "2026-12-19-18h",
       "date": "2026-12-19",
       "slot": "18h",
-      "publishedAt": "2026-12-19T18:59:13.051Z",
+      "publishedAt": "2026-12-19T23:41:40.846Z",
       "items": [
         {
           "id": "9yZ2FuaXphY2FvLw",
@@ -23,26 +23,7 @@
           },
           "publishedAt": "2026-12-16T18:00:11.000Z",
           "alsoIn": [],
-          "score": 5.02
-        },
-        {
-          "id": "0by1kZS1kYWRvcy8",
-          "title": "Passageiros da Gol recebem cobranças falsas pelo WhatsApp após vazamento de dados",
-          "originalTitle": "Passageiros da Gol recebem cobranças falsas pelo WhatsApp após vazamento de dados",
-          "summary": "Segundo a Gol, o incidente foi identificado em 10 de dezembro e atingiu passageiros com bilhetes ativos para voos futuros O post Passageiros da Gol recebem cobranças falsas pelo WhatsApp após vazamento de dados apareceu primeiro em Olhar Digital .",
-          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
-          "category": "Vazamento de dados",
-          "severity": "alta",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://olhardigital.com.br/2026/12/15/seguranca/passageiros-da-gol-recebem-cobrancas-falsas-pelo-whatsapp-apos-vazamento-de-dados/",
-          "source": {
-            "name": "Olhar Digital",
-            "home": "https://olhardigital.com.br"
-          },
-          "publishedAt": "2026-12-15T22:36:17.000Z",
-          "alsoIn": [],
-          "score": 5
+          "score": 5.01
         },
         {
           "id": "pbmEtZW0tMjAyNy8",
@@ -61,7 +42,26 @@
           },
           "publishedAt": "2026-12-16T18:05:56.000Z",
           "alsoIn": [],
-          "score": 4.52
+          "score": 4.51
+        },
+        {
+          "id": "lhaXMtZ2l0aHViLw",
+          "title": "AI Hulud usa configurações de projetos para atingir credenciais em repositórios",
+          "originalTitle": "AI Hulud usa configurações de projetos para atingir credenciais em repositórios",
+          "summary": "Campanha usa configurações de ferramentas de programação e workflows para tentar alcançar credenciais em estações e pipelines de desenvolvimento. [...] The post AI Hulud usa configurações de projetos para atingir credenciais em repositórios appeared first on Minuto da Segurança da Informação .",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/ai-hulud-configuracoes-projetos-credenciais-github/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-16T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 4.01
         }
       ]
     },
@@ -3828,7 +3828,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T18:59:13.051Z",
+  "updatedAt": "2026-12-19T23:41:40.846Z",
   "sources": [
     {
       "name": "CISO Advisor",
