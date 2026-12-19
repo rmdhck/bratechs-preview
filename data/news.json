@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-19-12h",
+      "date": "2026-12-19",
+      "slot": "12h",
+      "publishedAt": "2026-12-19T14:49:30.265Z",
+      "items": [
+        {
+          "id": "ZXMtaW50ZXJuYXMv",
+          "title": "Falha crítica no FortiWeb é explorada para acessar aplicações internas",
+          "originalTitle": "Falha crítica no FortiWeb é explorada para acessar aplicações internas",
+          "summary": "Pesquisadores registraram ataques contra um FortiWeb preparado como isca após a divulgação da CVE-2026-142383. Em uma das ações observadas, o invasor criou uma conta administrativa, obteve a configuração do equipamento e acessou aplicações internas do [...] The post Falha crítica no FortiWeb é…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/fortiweb-cve-2026-142383-ataques-aplicacoes-internas/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-16T17:34:40.000Z",
+          "alsoIn": [],
+          "score": 6.32
+        },
+        {
+          "id": "uY2EtZG8tcGFpcy8",
+          "title": "Prêmio Security Leaders 2026 consagra os principais líderes e cases de cibersegurança do país",
+          "originalTitle": "Prêmio Security Leaders 2026 consagra os principais líderes e cases de cibersegurança do país",
+          "summary": "Realizada na última sexta-feira (11), a 17ª edição do Prêmio Security Leaders reforçou o papel estratégico da Cibersegurança no ambiente corporativo e institucional brasileiro. Na categoria Líder do Ano, a iniciativa reconheceu profissionais que, além de conduzirem estratégias de proteção em suas…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/premio-security-leaders-2026-consagra-os-principais-lideres-e-cases-de-ciberseguranca-do-pais/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-16T19:01:34.000Z",
+          "alsoIn": [],
+          "score": 5.02
+        },
+        {
+          "id": "Utc2VndXJhbmNhLw",
+          "title": "Gol confirma vazamento de dados pessoais e de viagens de clientes após falha de segurança",
+          "originalTitle": "Gol confirma vazamento de dados pessoais e de viagens de clientes após falha de segurança",
+          "summary": "A Gol Linhas Aéreas informou nesta terça-feira (15) que um de seus sistemas tecnológicos sofreu acesso não autorizado em 10 de dezembro, expondo dados cadastrais e de reservas de passageiros com bilhetes ativos para voos futuros. As informações acessadas incluem nome, CPF (ou número do passaporte,…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/gol-confirma-vazamento-de-dados-pessoais-e-de-viagens-de-clientes-apos-falha-de-seguranca/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-16T18:10:32.000Z",
+          "alsoIn": [],
+          "score": 5.02
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-18h",
       "date": "2026-12-18",
       "slot": "18h",
@@ -3698,7 +3763,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T00:03:17.742Z",
+  "updatedAt": "2026-12-19T14:49:30.265Z",
   "sources": [
     {
       "name": "CISO Advisor",
