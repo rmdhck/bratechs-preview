@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-19-18h",
+      "date": "2026-12-19",
+      "slot": "18h",
+      "publishedAt": "2026-12-19T18:59:13.051Z",
+      "items": [
+        {
+          "id": "9yZ2FuaXphY2FvLw",
+          "title": "Brasil chega ao fim de 2026 com média de 4 mil ataques cibernéticos semanais por organização",
+          "originalTitle": "Brasil chega ao fim de 2026 com média de 4 mil ataques cibernéticos semanais por organização",
+          "summary": "Em novembro de 2026, as organizações brasileiras registraram uma média de 4.009 ataques cibernéticos por semana, alta de 20% na comparação com novembro de 2025, segundo o relatório mensal da Check Point Research (CPR), divisão de inteligência em ameaças da Check Point Software. O volume no país…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/brasil-chega-ao-fim-de-2026-com-media-de-4-mil-ataques-ciberneticos-semanais-por-organizacao/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-16T18:00:11.000Z",
+          "alsoIn": [],
+          "score": 5.02
+        },
+        {
+          "id": "0by1kZS1kYWRvcy8",
+          "title": "Passageiros da Gol recebem cobranças falsas pelo WhatsApp após vazamento de dados",
+          "originalTitle": "Passageiros da Gol recebem cobranças falsas pelo WhatsApp após vazamento de dados",
+          "summary": "Segundo a Gol, o incidente foi identificado em 10 de dezembro e atingiu passageiros com bilhetes ativos para voos futuros O post Passageiros da Gol recebem cobranças falsas pelo WhatsApp após vazamento de dados apareceu primeiro em Olhar Digital .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/15/seguranca/passageiros-da-gol-recebem-cobrancas-falsas-pelo-whatsapp-apos-vazamento-de-dados/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-15T22:36:17.000Z",
+          "alsoIn": [],
+          "score": 5
+        },
+        {
+          "id": "pbmEtZW0tMjAyNy8",
+          "title": "KnowBe4 prevê avanço de fraudes com IA e pagamentos instantâneos na América Latina em 2027",
+          "originalTitle": "KnowBe4 prevê avanço de fraudes com IA e pagamentos instantâneos na América Latina em 2027",
+          "summary": "A inteligência artificial deve tornar as fraudes digitais mais sofisticadas na América Latina em 2027, especialmente no setor financeiro. Segundo previsões da KnowBe4, líder global em segurança da força de trabalho digital, protegendo pessoas e agentes de IA, criminosos devem explorar ferramentas de…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/knowbe4-preve-avanco-de-fraudes-com-ia-e-pagamentos-instantaneos-na-america-latina-em-2027/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-16T18:05:56.000Z",
+          "alsoIn": [],
+          "score": 4.52
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-12h",
       "date": "2026-12-19",
       "slot": "12h",
@@ -3763,7 +3828,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T14:49:30.265Z",
+  "updatedAt": "2026-12-19T18:59:13.051Z",
   "sources": [
     {
       "name": "CISO Advisor",
