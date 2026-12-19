@@ -4,7 +4,7 @@
       "id": "2026-12-18-18h",
       "date": "2026-12-18",
       "slot": "18h",
-      "publishedAt": "2026-12-18T19:27:27.832Z",
+      "publishedAt": "2026-12-19T00:03:17.742Z",
       "items": [
         {
           "id": "zLW5vLWJyYXNpbC8",
@@ -23,45 +23,45 @@
           },
           "publishedAt": "2026-12-17T18:00:08.000Z",
           "alsoIn": [],
-          "score": 6.69
+          "score": 6.55
         },
         {
-          "id": "tYXJ0aWZpY2lhbC8",
-          "title": "Congresso terá comissão permanente para Proteção de Dados, segurança cibernética e inteligência artificial",
-          "originalTitle": "Congresso terá comissão permanente para Proteção de Dados, segurança cibernética e inteligência artificial",
-          "summary": "A nova comissão deve ser responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos nessas áreas.",
+          "id": "Itc2VndXJhbmNhLw",
+          "title": "IA acelera riscos à criptografia e Microsoft corre para reforçar segurança",
+          "originalTitle": "IA acelera riscos à criptografia e Microsoft corre para reforçar segurança",
+          "summary": "Empresa mudou prazo de 2029 para o fim de 2027 e cita riscos associados ao avanço da inteligência artificial e da computação quântica; iniciativa também inclui novas ferramentas para identificar fragilidades em sistemas O post IA acelera riscos à criptografia e Microsoft corre para reforçar…",
           "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
           "category": "IA e segurança",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://convergenciadigital.com.br/governo/congresso-tera-comissao-permanente-para-protecao-de-dados-seguranca-cibernetica-e-inteligencia-artificial/",
+          "link": "https://olhardigital.com.br/2026/12/18/seguranca/ia-acelera-riscos-a-criptografia-e-microsoft-corre-para-reforcar-seguranca/",
           "source": {
-            "name": "Convergência Digital",
-            "home": "https://convergenciadigital.com.br"
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
           },
-          "publishedAt": "2026-12-18T16:18:28.000Z",
+          "publishedAt": "2026-12-18T19:49:27.000Z",
           "alsoIn": [],
-          "score": 5.2
+          "score": 6.42
         },
         {
-          "id": "LWVzc2VuY2lhaXMv",
-          "title": "Ciberataques ampliam pressão sobre governos, bancos e operações essenciais",
-          "originalTitle": "Ciberataques ampliam pressão sobre governos, bancos e operações essenciais",
-          "summary": "Uma sequência de ataques cibernéticos registrada nas últimas semanas atingiu empresas de grande porte, instituições financeiras e órgãos governamentais em diferentes países. Embora tenham características distintas, os episódios revelam um problema em comum: a dependência de sistemas digitais para…",
-          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
-          "category": "Regulação e justiça",
-          "severity": "media",
+          "id": "plbWJyby0yMDI2Lw",
+          "title": "PHP corrige falhas críticas e alerta para configurações que ampliam o risco",
+          "originalTitle": "PHP corrige falhas críticas e alerta para configurações que ampliam o risco",
+          "summary": "Atualizações atingem todos os ramos suportados da linguagem. Problemas no módulo Apache, no compilador JIT e no acesso a bancos de dados exigem atenção às condições de cada ambiente. [...] The post PHP corrige falhas críticas e alerta para configurações que ampliam o risco appeared first on Minuto…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
           "lang": "pt",
           "ai": false,
-          "link": "https://securityleaders.com.br/ciberataques-ampliam-pressao-sobre-governos-bancos-e-operacoes-essenciais/",
+          "link": "https://minutodaseguranca.blog.br/php-atualizacoes-seguranca-falhas-criticas-dezembro-2026/",
           "source": {
-            "name": "Security Leaders",
-            "home": "https://securityleaders.com.br"
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
           },
-          "publishedAt": "2026-12-18T12:00:27.000Z",
+          "publishedAt": "2026-12-17T19:15:58.000Z",
           "alsoIn": [],
-          "score": 4.96
+          "score": 4.68
         }
       ]
     },
@@ -3698,7 +3698,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T19:27:27.832Z",
+  "updatedAt": "2026-12-19T00:03:17.742Z",
   "sources": [
     {
       "name": "CISO Advisor",
