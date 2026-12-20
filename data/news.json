@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-20-18h",
+      "date": "2026-12-20",
+      "slot": "18h",
+      "publishedAt": "2026-12-20T19:00:02.592Z",
+      "items": [
+        {
+          "id": "wtbm8tYnJhc2lsLw",
+          "title": "Biometria facial obrigatória transforma a telefonia móvel no Brasil",
+          "originalTitle": "Biometria facial obrigatória transforma a telefonia móvel no Brasil",
+          "summary": "Biometria facial será obrigatória em operadoras de telefonia móvel, com prova de vida e novas exigências para prevenir fraudes e proteger dados de usuários. O post Biometria facial obrigatória transforma a telefonia móvel no Brasil apareceu primeiro em CryptoID .",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://cryptoid.com.br/dados-data/protecao-de-dados-datamind/biometria-facial-obrigatoria-transforma-a-telefonia-movel-no-brasil/",
+          "source": {
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
+          },
+          "publishedAt": "2026-12-18T13:11:34.000Z",
+          "alsoIn": [],
+          "score": 7.16
+        },
+        {
+          "id": "5maW9zLXRpdml0Lw",
+          "title": "Novos executivos da semana: Lysis, WatchGuard, Infios, Tivit e mais",
+          "originalTitle": "Novos executivos da semana: Lysis, WatchGuard, Infios, Tivit e mais",
+          "summary": "O mercado de tecnologia registra novas movimentações em posições de liderança nesta semana. Lysis, WatchGuard, Infios, Tivit, DB1 Group e Nutralis anunciaram mudanças em suas estruturas executivas para fortalecer operações e estratégias de crescimento. As nomeações abrangem áreas como inteligência…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://itforum.com.br/noticias/executivos-lysis-watchguard-infios-tivit/",
+          "source": {
+            "name": "IT Forum",
+            "home": "https://itforum.com.br"
+          },
+          "publishedAt": "2026-12-18T17:00:16.000Z",
+          "alsoIn": [],
+          "score": 6.38
+        },
+        {
+          "id": "uZXQtYmFua2luZy8",
+          "title": "Instituições financeiras poderão oferecer cadastro no Contrata+Brasil pelo aplicativo ou internet banking",
+          "originalTitle": "Instituições financeiras poderão oferecer cadastro no Contrata+Brasil pelo aplicativo ou internet banking",
+          "summary": "Iniciativa do MGI e do MEMP busca facilitar o acesso de mais de oito milhões de microempreendedores individuais às oportunidades de trabalho em órgãos públicos, sem compartilhamento de dados bancários O post Instituições financeiras poderão oferecer cadastro no Contrata+Brasil pelo aplicativo ou…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://cryptoid.com.br/identidade-digital-destaques/instituicoes-financeiras-poderao-oferecer-cadastro-no-contratabrasil-pelo-aplicativo-ou-internet-banking/",
+          "source": {
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
+          },
+          "publishedAt": "2026-12-18T15:01:05.000Z",
+          "alsoIn": [],
+          "score": 5.67
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-12h",
       "date": "2026-12-20",
       "slot": "12h",
@@ -3893,7 +3958,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-20T14:59:27.083Z",
+  "updatedAt": "2026-12-20T19:00:02.592Z",
   "sources": [
     {
       "name": "CISO Advisor",
