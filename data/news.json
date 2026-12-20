@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-20-12h",
+      "date": "2026-12-20",
+      "slot": "12h",
+      "publishedAt": "2026-12-20T14:59:27.083Z",
+      "items": [
+        {
+          "id": "hLWF1c3RyYWxpYS8",
+          "title": "Ataque hacker afeta abastecimento de supermercados na Austrália",
+          "originalTitle": "Ataque hacker afeta abastecimento de supermercados na Austrália",
+          "summary": "Um ataque hacker à rede Woolworths deixou prateleiras vazias e afetou a distribuição de alimentos na Austrália antes do Natal O post Ataque hacker afeta abastecimento de supermercados na Austrália apareceu primeiro em Olhar Digital .",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-20T13:01:17.000Z",
+          "alsoIn": [],
+          "score": 4.61
+        },
+        {
+          "id": "EtcGFyYS0yMDI3Lw",
+          "title": "APIs, identidades não humanas e agentes de IA lideram desafios de cibersegurança para 2027",
+          "originalTitle": "APIs, identidades não humanas e agentes de IA lideram desafios de cibersegurança para 2027",
+          "summary": "Ataques que exploram funcionalidades legítimas de aplicações, credenciais e conexões entre sistemas estão entre os principais desafios de segurança das empresas. Segundo análise da Akamai, APIs, identidades não humanas e agentes de inteligência artificial lideram as preocupações para 2027, pois os…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://securityleaders.com.br/apis-identidades-nao-humanas-e-agentes-de-ia-lideram-desafios-de-ciberseguranca-para-2027/",
+          "source": {
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
+          },
+          "publishedAt": "2026-12-17T18:10:13.000Z",
+          "alsoIn": [],
+          "score": 4.22
+        },
+        {
+          "id": "9zLXBlc3NvYWlzLw",
+          "title": "A planilha foi para o grupo errado. O problema começa antes do clique",
+          "originalTitle": "A planilha foi para o grupo errado. O problema começa antes do clique",
+          "summary": "Uma analista de RH precisa enviar à empresa de transporte a escala da semana. O fornecedor só precisa dos nomes e horários de embarque. Com pressa, ela anexa a planilha de trabalho, que também guarda [...] The post A planilha foi para o grupo errado. O problema começa antes do clique appeared first…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/risco-humano-compartilhamento-dados-pessoais/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-19T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 3.28
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-18h",
       "date": "2026-12-19",
       "slot": "18h",
@@ -3828,7 +3893,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T23:41:40.846Z",
+  "updatedAt": "2026-12-20T14:59:27.083Z",
   "sources": [
     {
       "name": "CISO Advisor",
