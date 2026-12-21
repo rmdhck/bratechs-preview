@@ -4,64 +4,64 @@
       "id": "2026-12-21-18h",
       "date": "2026-12-21",
       "slot": "18h",
-      "publishedAt": "2026-12-21T18:28:19.080Z",
+      "publishedAt": "2026-12-21T22:21:27.916Z",
       "items": [
         {
-          "id": "LTE3LTcyNi1taWwv",
-          "title": "ANPD abre inscrições para o primeiro processo seletivo. Salário inicial é de R$ 17.726 mil",
-          "originalTitle": "ANPD abre inscrições para o primeiro processo seletivo. Salário inicial é de R$ 17.726 mil",
-          "summary": "Inscrições começam na segunda-feira, 28 de dezmbro, e vai até 25 de janeiro",
-          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
-          "category": "Ameaças",
-          "severity": "media",
+          "id": "YXppYS1hLWFucGQv",
+          "title": "Câmara adia votação do PL de IA para 2027. Relator insiste na criação de conselho de IA e esvazia a ANPD",
+          "originalTitle": "Câmara adia votação do PL de IA para 2027. Relator insiste na criação de conselho de IA e esvazia a ANPD",
+          "summary": "Deputado Aguinaldo Ribeiro (PP-PB) minimizou as críticas feitas ao seu texto e se disse aberto a fazer mudanças. A questão é que o parlamentar pode ser ministro no Governo Lula 4 e deixar o Congresso Nacional.",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "critica",
           "lang": "pt",
           "ai": false,
-          "link": "https://convergenciadigital.com.br/governo/anpd-abre-inscricoes-para-o-primeiro-processo-seletivo-salario-inicial-e-de-r-17-726-mil/",
+          "link": "https://convergenciadigital.com.br/governo/camara-adia-votacao-do-pl-de-ia-para-2027-relator-insiste-na-criacao-de-conselho-de-ia-e-esvazia-a-anpd/",
           "source": {
             "name": "Convergência Digital",
             "home": "https://convergenciadigital.com.br"
           },
-          "publishedAt": "2026-12-21T14:07:49.000Z",
+          "publishedAt": "2026-12-21T18:53:05.000Z",
           "alsoIn": [],
-          "score": 7
+          "score": 9.64
         },
         {
-          "id": "cm9qZWN0LXplcm8v",
-          "title": "CVE-2026-98432: pesquisa mostra risco no Linux mesmo sem MPTCP",
-          "originalTitle": "CVE-2026-98432: pesquisa mostra risco no Linux mesmo sem MPTCP",
-          "summary": "Um estudo do Google Project Zero traz um novo alerta para equipes que administram servidores Linux: a vulnerabilidade CVE-2026-98432 pode ser acionada mesmo quando o Multipath TCP (MPTCP) está desativado. O resultado foi obtido em [...] The post CVE-2026-98432: pesquisa mostra risco no Linux mesmo…",
-          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
-          "category": "Vulnerabilidade",
+          "id": "RlLXByb3RlY2FvLw",
+          "title": "Menos ruído, mais Zero Trust de verdade: o que 2026 ensinou ao CISO brasileiro",
+          "originalTitle": "Menos ruído, mais Zero Trust de verdade: o que 2026 ensinou ao CISO brasileiro",
+          "summary": "A expansão da IA e dos agentes autônomos reforça os desafios de cibersegurança, gestão de identidades e Zero Trust para 2027 O post Menos ruído, mais Zero Trust de verdade: o que 2026 ensinou ao CISO brasileiro apareceu primeiro em CryptoID .",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://minutodaseguranca.blog.br/cve-2026-98432-linux-sem-mptcp-project-zero/",
+          "link": "https://cryptoid.com.br/ciberseguranca-seguranca-da-informacao/menos-ruido-mais-zero-trust-de-verdade-o-que-2026-ensinou-ao-ciso-brasileiro-ciberseguranca-em-2027-exige-novas-estrategias-de-protecao/",
           "source": {
-            "name": "Minuto da Segurança",
-            "home": "https://minutodaseguranca.blog.br"
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
           },
-          "publishedAt": "2026-12-21T06:25:00.000Z",
+          "publishedAt": "2026-12-21T12:07:12.000Z",
           "alsoIn": [],
-          "score": 6.27
+          "score": 7.04
         },
         {
-          "id": "YS1taWNyb3NvZnQv",
-          "title": "IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft",
-          "originalTitle": "IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft",
-          "summary": "Para o CEO da Microsoft, combinar modelos de IA e ampliar a pesquisa defensiva pode ajudar empresas a conter custos de segurança digital O post IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft apareceu primeiro em Olhar Digital .",
+          "id": "zLWNyeXB0by1pZC8",
+          "title": "ID Talk 2026: 149 entrevistas mapeiam identidade, cibersegurança e criptografia",
+          "originalTitle": "ID Talk 2026: 149 entrevistas mapeiam identidade, cibersegurança e criptografia",
+          "summary": "Os ID Talk em 2026 mostram como o mercado global se move e onde o Brasil segue um caminho próprio. O post ID Talk 2026: 149 entrevistas mapeiam identidade, cibersegurança e criptografia apareceu primeiro em CryptoID .",
           "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
           "category": "Ameaças",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/ia-mais-poderosa-pode-encarecer-a-seguranca-das-empresas-diz-ceo-da-microsoft/",
+          "link": "https://cryptoid.com.br/entrevistas/id-talk-2026-entrevistas-crypto-id/",
           "source": {
-            "name": "Olhar Digital",
-            "home": "https://olhardigital.com.br"
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
           },
-          "publishedAt": "2026-12-21T11:50:18.000Z",
+          "publishedAt": "2026-12-21T20:25:21.000Z",
           "alsoIn": [],
-          "score": 5.07
+          "score": 7.01
         }
       ]
     },
@@ -4023,7 +4023,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T18:28:19.080Z",
+  "updatedAt": "2026-12-21T22:21:27.916Z",
   "sources": [
     {
       "name": "CISO Advisor",
