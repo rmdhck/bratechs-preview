@@ -4,64 +4,64 @@
       "id": "2026-12-20-18h",
       "date": "2026-12-20",
       "slot": "18h",
-      "publishedAt": "2026-12-20T19:00:02.592Z",
+      "publishedAt": "2026-12-21T00:05:14.405Z",
       "items": [
         {
-          "id": "wtbm8tYnJhc2lsLw",
-          "title": "Biometria facial obrigatória transforma a telefonia móvel no Brasil",
-          "originalTitle": "Biometria facial obrigatória transforma a telefonia móvel no Brasil",
-          "summary": "Biometria facial será obrigatória em operadoras de telefonia móvel, com prova de vida e novas exigências para prevenir fraudes e proteger dados de usuários. O post Biometria facial obrigatória transforma a telefonia móvel no Brasil apareceu primeiro em CryptoID .",
-          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
-          "category": "Phishing e golpes",
+          "id": "LWVzc2VuY2lhaXMv",
+          "title": "Ciberataques ampliam pressão sobre governos, bancos e operações essenciais",
+          "originalTitle": "Ciberataques ampliam pressão sobre governos, bancos e operações essenciais",
+          "summary": "Uma sequência de ataques cibernéticos registrada nas últimas semanas atingiu empresas de grande porte, instituições financeiras e órgãos governamentais em diferentes países. Embora tenham características distintas, os episódios revelam um problema em comum: a dependência de sistemas digitais para…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://cryptoid.com.br/dados-data/protecao-de-dados-datamind/biometria-facial-obrigatoria-transforma-a-telefonia-movel-no-brasil/",
+          "link": "https://securityleaders.com.br/ciberataques-ampliam-pressao-sobre-governos-bancos-e-operacoes-essenciais/",
           "source": {
-            "name": "Crypto ID",
-            "home": "https://cryptoid.com.br"
+            "name": "Security Leaders",
+            "home": "https://securityleaders.com.br"
           },
-          "publishedAt": "2026-12-18T13:11:34.000Z",
+          "publishedAt": "2026-12-18T12:00:27.000Z",
           "alsoIn": [],
-          "score": 7.16
+          "score": 3.24
         },
         {
-          "id": "5maW9zLXRpdml0Lw",
-          "title": "Novos executivos da semana: Lysis, WatchGuard, Infios, Tivit e mais",
-          "originalTitle": "Novos executivos da semana: Lysis, WatchGuard, Infios, Tivit e mais",
-          "summary": "O mercado de tecnologia registra novas movimentações em posições de liderança nesta semana. Lysis, WatchGuard, Infios, Tivit, DB1 Group e Nutralis anunciaram mudanças em suas estruturas executivas para fortalecer operações e estratégias de crescimento. As nomeações abrangem áreas como inteligência…",
-          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
-          "category": "IA e segurança",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://itforum.com.br/noticias/executivos-lysis-watchguard-infios-tivit/",
-          "source": {
-            "name": "IT Forum",
-            "home": "https://itforum.com.br"
-          },
-          "publishedAt": "2026-12-18T17:00:16.000Z",
-          "alsoIn": [],
-          "score": 6.38
-        },
-        {
-          "id": "uZXQtYmFua2luZy8",
-          "title": "Instituições financeiras poderão oferecer cadastro no Contrata+Brasil pelo aplicativo ou internet banking",
-          "originalTitle": "Instituições financeiras poderão oferecer cadastro no Contrata+Brasil pelo aplicativo ou internet banking",
-          "summary": "Iniciativa do MGI e do MEMP busca facilitar o acesso de mais de oito milhões de microempreendedores individuais às oportunidades de trabalho em órgãos públicos, sem compartilhamento de dados bancários O post Instituições financeiras poderão oferecer cadastro no Contrata+Brasil pelo aplicativo ou…",
+          "id": "Z2lyLXJlc2dhdGUv",
+          "title": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate",
+          "originalTitle": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate",
+          "summary": "Grupo criminoso analisou milhares de prontuários com ferramentas como ChatGPT, Claude e DeepSeek; dados de 5.468 pessoas foram comprometidos O post Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate apareceu primeiro em Olhar Digital .",
           "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
           "category": "Ameaças",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://cryptoid.com.br/identidade-digital-destaques/instituicoes-financeiras-poderao-oferecer-cadastro-no-contratabrasil-pelo-aplicativo-ou-internet-banking/",
+          "link": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
           "source": {
-            "name": "Crypto ID",
-            "home": "https://cryptoid.com.br"
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
           },
-          "publishedAt": "2026-12-18T15:01:05.000Z",
+          "publishedAt": "2026-12-17T01:33:57.000Z",
           "alsoIn": [],
-          "score": 5.67
+          "score": 3.2
+        },
+        {
+          "id": "NyZWRlbmNpYWlzLw",
+          "title": "SerDia: atualizador de diagnóstico de motores distribuiu código para roubo de credenciais",
+          "originalTitle": "SerDia: atualizador de diagnóstico de motores distribuiu código para roubo de credenciais",
+          "summary": "O atualizador do SerDia, programa de diagnóstico de motores da DEUTZ, distribuiu componentes voltados ao roubo de credenciais em mais de mil dispositivos de centenas de empresas, segundo a Microsoft. Uma ferramenta usada na manutenção [...] The post SerDia: atualizador de diagnóstico de motores…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/serdia-atualizador-malware-roubo-credenciais/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-18T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 3.03
         }
       ]
     },
@@ -3958,7 +3958,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-20T19:00:02.592Z",
+  "updatedAt": "2026-12-21T00:05:14.405Z",
   "sources": [
     {
       "name": "CISO Advisor",
