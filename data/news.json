@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-22-12h",
+      "date": "2026-12-22",
+      "slot": "12h",
+      "publishedAt": "2026-12-22T16:23:14.389Z",
+      "items": [
+        {
+          "id": "VtLXItMTctbWlsLw",
+          "title": "ANPD abre primeiro concurso público com salário de R$ 17 mil",
+          "originalTitle": "ANPD abre primeiro concurso público com salário de R$ 17 mil",
+          "summary": "Seleção oferece 50 vagas para profissionais com nível superior em quatro especialidades. Inscrições começam em 28/12, com taxa de R$ 160. ANPD abre primeiro concurso público com salário de R$ 17 mil",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/anpd-abre-primeiro-concurso-publico-salario-comeca-em-r-17-mil/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-22T15:50:59.000Z",
+          "alsoIn": [],
+          "score": 7.89
+        },
+        {
+          "id": "pcy1pYS1udXZlbS8",
+          "title": "Falha crítica no LiteLLM pode expor credenciais de IA e nuvem",
+          "originalTitle": "Falha crítica no LiteLLM pode expor credenciais de IA e nuvem",
+          "summary": "Vulnerabilidade no proxy afeta versões do LiteLLM e pode expor chaves de provedores e credenciais de nuvem. Entenda os riscos e as correções. [...] The post Falha crítica no LiteLLM pode expor credenciais de IA e nuvem appeared first on Minuto da Segurança da Informação .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/litellm-falha-critica-proxy-credenciais-ia-nuvem/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-22T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 6.75
+        },
+        {
+          "id": "lc3NvLWN1c3Rvcy8",
+          "title": "Gemini Titanium: Google apresenta IA para ciberdefesa com acesso restrito",
+          "originalTitle": "Gemini Titanium: Google apresenta IA para ciberdefesa com acesso restrito",
+          "summary": "O Google apresentou o Gemini Titanium, um modelo de inteligência artificial especializado em segurança que poderá auxiliar equipes a identificar vulnerabilidades, testar sua exploração e propor correções. O acesso direto, porém, está condicionado a uma [...] The post Gemini Titanium: Google…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/gemini-titanium-google-ia-ciberdefesa-acesso-custos/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-22T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 5.43
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-18h",
       "date": "2026-12-21",
       "slot": "18h",
@@ -4023,7 +4088,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T02:31:30.502Z",
+  "updatedAt": "2026-12-22T16:23:14.389Z",
   "sources": [
     {
       "name": "CISO Advisor",
