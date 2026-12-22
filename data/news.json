@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-22-18h",
+      "date": "2026-12-22",
+      "slot": "18h",
+      "publishedAt": "2026-12-22T20:39:23.951Z",
+      "items": [
+        {
+          "id": "Etbm8tY2hyb21lLw",
+          "title": "Google corrige 16 falhas de segurança no Chrome",
+          "originalTitle": "Google corrige 16 falhas de segurança no Chrome",
+          "summary": "Atualização inclui correção para uma vulnerabilidade crítica e 13 graves. Nova versão também está sendo distribuída para Android. Google corrige 16 falhas de segurança no Chrome",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/google-corrige-16-falhas-de-seguranca-no-chrome/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-22T18:40:16.000Z",
+          "alsoIn": [],
+          "score": 9.3
+        },
+        {
+          "id": "jcmVkZW5jaWFpcy8",
+          "title": "Ivanti suspende ITSM em nuvem após incidente e orienta revisar credenciais",
+          "originalTitle": "Ivanti suspende ITSM em nuvem após incidente e orienta revisar credenciais",
+          "summary": "Além da paralisação do Ivanti ITSM, o incidente exige que clientes revisem credenciais usadas para conectar o serviço a e-mail, identidade e outros sistemas corporativos. A Ivanti suspendeu todos os ambientes em nuvem de sua [...] The post Ivanti suspende ITSM em nuvem após incidente e orienta…",
+          "why": "Erros de configuração em nuvem estão entre as maiores causas de exposição de dados.",
+          "category": "Nuvem",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/ivanti-itsm-nuvem-incidente-credenciais/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-22T12:47:36.000Z",
+          "alsoIn": [],
+          "score": 4.71
+        },
+        {
+          "id": "taW9zLTI3LTMtMS8",
+          "title": "Apple corrige falha possivelmente explorada em ataques direcionados a iPhones",
+          "originalTitle": "Apple corrige falha possivelmente explorada em ataques direcionados a iPhones",
+          "summary": "A Apple corrigiu uma falha no MobileBackup e informou ter conhecimento de um relato de possível exploração sofisticada contra pessoas específicas. [...] The post Apple corrige falha possivelmente explorada em ataques direcionados a iPhones appeared first on Minuto da Segurança da Informação .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/apple-falha-seguranca-iphone-ios-27-3-1/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-22T12:07:57.000Z",
+          "alsoIn": [],
+          "score": 4.63
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-12h",
       "date": "2026-12-22",
       "slot": "12h",
@@ -4088,7 +4153,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T16:23:14.389Z",
+  "updatedAt": "2026-12-22T20:39:23.951Z",
   "sources": [
     {
       "name": "CISO Advisor",
