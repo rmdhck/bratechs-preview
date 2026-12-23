@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-23-12h",
+      "date": "2026-12-23",
+      "slot": "12h",
+      "publishedAt": "2026-12-23T16:10:37.779Z",
+      "items": [
+        {
+          "id": "tY2hhdmVzLXBpeC8",
+          "title": "Neon sofre vazamento de dados de 471 mil chaves Pix",
+          "originalTitle": "Neon sofre vazamento de dados de 471 mil chaves Pix",
+          "summary": "Banco Central identificou acesso indevido a informações cadastrais de clientes, incluindo número da conta e CPF. Neon sofre vazamento de dados de 471 mil chaves Pix",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/neon-sofre-vazamento-de-dados-de-471-mil-chaves-pix/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-23T12:28:57.000Z",
+          "alsoIn": [],
+          "score": 10.3
+        },
+        {
+          "id": "Y29zLWRlLTIwMjYv",
+          "title": "13 ataques cibernéticos que marcaram 2026",
+          "originalTitle": "13 ataques cibernéticos que marcaram 2026",
+          "summary": "Bancos, hospitais, plataformas digitais, fornecedores de tecnologia e operadores de infraestrutura crítica estiveram entre os alvos de ataques cibernéticos em 2026. Os incidentes provocaram prejuízos financeiros, comprometeram informações pessoais de milhões de pessoas e exigiram a revisão de…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://itforum.com.br/noticias/os-maiores-ataques-ciberneticos-de-2026/",
+          "source": {
+            "name": "IT Forum",
+            "home": "https://itforum.com.br"
+          },
+          "publishedAt": "2026-12-23T12:02:49.000Z",
+          "alsoIn": [],
+          "score": 7.53
+        },
+        {
+          "id": "hY2FvLXJpc2Nvcy8",
+          "title": "Cibersegurança no agronegócio: transformação digital e riscos cibernéticos",
+          "originalTitle": "Cibersegurança no agronegócio: transformação digital e riscos cibernéticos",
+          "summary": "O agronegócio brasileiro passa por uma transformação digital que está redefinindo a forma como os alimentos e produtos agropecuários são produzidos, processados e distribuídos. Responsável por aproximadamente 25,2% do produto interno bruto (PIB) nacional em 2025, segundo estimativas do Centro de…",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://itforum.com.br/ciberseguranca-agronegocio-transformacao-riscos/",
+          "source": {
+            "name": "IT Forum",
+            "home": "https://itforum.com.br"
+          },
+          "publishedAt": "2026-12-22T15:00:42.000Z",
+          "alsoIn": [],
+          "score": 6.3
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-18h",
       "date": "2026-12-22",
       "slot": "18h",
@@ -4153,7 +4218,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T00:57:13.599Z",
+  "updatedAt": "2026-12-23T16:10:37.779Z",
   "sources": [
     {
       "name": "CISO Advisor",
