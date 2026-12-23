@@ -4,8 +4,27 @@
       "id": "2026-12-22-18h",
       "date": "2026-12-22",
       "slot": "18h",
-      "publishedAt": "2026-12-22T20:39:23.951Z",
+      "publishedAt": "2026-12-23T00:57:13.599Z",
       "items": [
+        {
+          "id": "0ZXMtZGEtbmVvbi8",
+          "title": "Vazamento expõe dados de 471 mil chaves Pix de clientes da Neon",
+          "originalTitle": "Vazamento expõe dados de 471 mil chaves Pix de clientes da Neon",
+          "summary": "Incidente expôs nomes, CPFs e dados bancários de clientes, mas não comprometeu senhas ou informações sobre movimentações financeiras O post Vazamento expõe dados de 471 mil chaves Pix de clientes da Neon apareceu primeiro em Olhar Digital .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/22/seguranca/vazamento-expoe-dados-de-471-mil-chaves-pix-de-clientes-da-neon/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-22T22:23:09.000Z",
+          "alsoIn": [],
+          "score": 11.7
+        },
         {
           "id": "Etbm8tY2hyb21lLw",
           "title": "Google corrige 16 falhas de segurança no Chrome",
@@ -23,7 +42,7 @@
           },
           "publishedAt": "2026-12-22T18:40:16.000Z",
           "alsoIn": [],
-          "score": 9.3
+          "score": 8.62
         },
         {
           "id": "jcmVkZW5jaWFpcy8",
@@ -42,26 +61,7 @@
           },
           "publishedAt": "2026-12-22T12:47:36.000Z",
           "alsoIn": [],
-          "score": 4.71
-        },
-        {
-          "id": "taW9zLTI3LTMtMS8",
-          "title": "Apple corrige falha possivelmente explorada em ataques direcionados a iPhones",
-          "originalTitle": "Apple corrige falha possivelmente explorada em ataques direcionados a iPhones",
-          "summary": "A Apple corrigiu uma falha no MobileBackup e informou ter conhecimento de um relato de possível exploração sofisticada contra pessoas específicas. [...] The post Apple corrige falha possivelmente explorada em ataques direcionados a iPhones appeared first on Minuto da Segurança da Informação .",
-          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
-          "category": "Vulnerabilidade",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://minutodaseguranca.blog.br/apple-falha-seguranca-iphone-ios-27-3-1/",
-          "source": {
-            "name": "Minuto da Segurança",
-            "home": "https://minutodaseguranca.blog.br"
-          },
-          "publishedAt": "2026-12-22T12:07:57.000Z",
-          "alsoIn": [],
-          "score": 4.63
+          "score": 4.26
         }
       ]
     },
@@ -4153,7 +4153,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T20:39:23.951Z",
+  "updatedAt": "2026-12-23T00:57:13.599Z",
   "sources": [
     {
       "name": "CISO Advisor",
