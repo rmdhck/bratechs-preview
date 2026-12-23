@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-23-18h",
+      "date": "2026-12-23",
+      "slot": "18h",
+      "publishedAt": "2026-12-23T20:24:50.014Z",
+      "items": [
+        {
+          "id": "FzLWRlLXNpdGVzLw",
+          "title": "Claude copia ChatGPT e agora salva senhas de sites",
+          "originalTitle": "Claude copia ChatGPT e agora salva senhas de sites",
+          "summary": "Usuários podem escolher em quais sites a IA terá permissão para fazer login automaticamente. Recurso estreia nos EUA. Claude copia ChatGPT e agora salva senhas de sites",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-23T14:28:06.000Z",
+          "alsoIn": [],
+          "score": 5.16
+        },
+        {
+          "id": "Y3JlZGVuY2lhaXMv",
+          "title": "ARTEX: arquivos revelam operação automatizada de coleta de credenciais",
+          "originalTitle": "ARTEX: arquivos revelam operação automatizada de coleta de credenciais",
+          "summary": "Investigação da Rapid7 examina arquivos associados ao ARTEX e aponta riscos em plataformas de automação que concentram credenciais de integração. [...] The post ARTEX: arquivos revelam operação automatizada de coleta de credenciais appeared first on Minuto da Segurança da Informação .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/artex-operacao-automatizada-coleta-credenciais/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-23T18:08:20.000Z",
+          "alsoIn": [],
+          "score": 4.35
+        },
+        {
+          "id": "odG1sLXNlbmhhcy8",
+          "title": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
+          "originalTitle": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
+          "summary": "O invasor entrou por um serviço de validação de HTML, acessou sistemas internos e copiou o diretório de credenciais de contas; o consórcio diz que os padrões publicados não foram alterados. O World Wide Web [...] The post W3C redefine senhas após invasão a sistemas internos por falha em validador…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/w3c-invasao-validador-html-senhas/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-23T18:01:34.000Z",
+          "alsoIn": [],
+          "score": 4.33
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-12h",
       "date": "2026-12-23",
       "slot": "12h",
@@ -4218,7 +4283,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T16:10:37.779Z",
+  "updatedAt": "2026-12-23T20:24:50.014Z",
   "sources": [
     {
       "name": "CISO Advisor",
