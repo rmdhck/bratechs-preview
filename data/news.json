@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-24-12h",
+      "date": "2026-12-24",
+      "slot": "12h",
+      "publishedAt": "2026-12-24T16:01:30.127Z",
+      "items": [
+        {
+          "id": "xncGQtcHJhem9zLw",
+          "title": "Por quanto tempo as empresas podem guardar seus dados pessoais?",
+          "originalTitle": "Por quanto tempo as empresas podem guardar seus dados pessoais?",
+          "summary": "Entenda como funcionam a retenção e a exclusão de dados pessoais, o que diz a LGPD e quais riscos existem quando informações permanecem guardadas por tempo excessivo. [...] The post Por quanto tempo as empresas podem guardar seus dados pessoais? appeared first on Minuto da Segurança da Informação .",
+          "why": "Mudanças legais e ações policiais afetam obrigações e o cenário de ameaças das empresas.",
+          "category": "Regulação e justiça",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/retencao-exclusao-dados-pessoais-lgpd-prazos/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-24T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 6.27
+        },
+        {
+          "id": "hLW1lbnNhZ2Vucy8",
+          "title": "WhatsApp começa a adotar criptografia pós-quântica",
+          "originalTitle": "WhatsApp começa a adotar criptografia pós-quântica",
+          "summary": "Recurso é ativado automaticamente e complementa a criptografia de ponta a ponta nas mensagens. Proteção chega ao Android e iPhone. WhatsApp começa a adotar criptografia pós-quântica",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-24T14:25:54.000Z",
+          "alsoIn": [],
+          "score": 5.88
+        },
+        {
+          "id": "YS1taWNyb3NvZnQv",
+          "title": "IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft",
+          "originalTitle": "IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft",
+          "summary": "Para o CEO da Microsoft, combinar modelos de IA e ampliar a pesquisa defensiva pode ajudar empresas a conter custos de segurança digital O post IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/ia-mais-poderosa-pode-encarecer-a-seguranca-das-empresas-diz-ceo-da-microsoft/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-21T11:50:18.000Z",
+          "alsoIn": [],
+          "score": 3.21
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-18h",
       "date": "2026-12-23",
       "slot": "18h",
@@ -4283,7 +4348,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T01:04:42.520Z",
+  "updatedAt": "2026-12-24T16:01:30.127Z",
   "sources": [
     {
       "name": "CISO Advisor",
