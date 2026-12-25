@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-25-12h",
+      "date": "2026-12-25",
+      "slot": "12h",
+      "publishedAt": "2026-12-25T16:09:34.241Z",
+      "items": [
+        {
+          "id": "JlaWEtZG8tc3VsLw",
+          "title": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
+          "originalTitle": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
+          "summary": "Especialistas alertam que os agentes de inteligência artificial, capazes de executar diferentes etapas de uma ofensiva cibernética com pouca intervenção humana, têm permitido que hackers realizem ataques com maior rapidez e em escala mais ampla O post Mais um! Ataque hacker com IA expõe dados de 860…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-25T11:56:52.000Z",
+          "alsoIn": [],
+          "score": 5.22
+        },
+        {
+          "id": "b2RlLW1hbHdhcmUv",
+          "title": "Falsas correções no GitHub usam Codex e Claude Code como isca para malware",
+          "originalTitle": "Falsas correções no GitHub usam Codex e Claude Code como isca para malware",
+          "summary": "Toque ou clique para ampliar o infográfico. Criminosos estão aproveitando relatos reais de falhas no GitHub para oferecer falsas correções que levam desenvolvedores a executar código malicioso no próprio computador. Os comentários apareceram em discussões [...] The post Falsas correções no GitHub…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/falsas-correcoes-github-codex-claude-code-malware/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-22T06:25:00.000Z",
+          "alsoIn": [],
+          "score": 3.01
+        },
+        {
+          "id": "Y2llLWVtLWNhc2Ev",
+          "title": "Entenda por que o Canadá recomenda guardar dinheiro em espécie em casa",
+          "originalTitle": "Entenda por que o Canadá recomenda guardar dinheiro em espécie em casa",
+          "summary": "Diante do avanço de ciberataques com IA, o governo canadense divulgou medidas de segurança digital e preparo para falhas bancárias O post Entenda por que o Canadá recomenda guardar dinheiro em espécie em casa apareceu primeiro em Olhar Digital .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/23/seguranca/entenda-por-que-o-canada-recomenda-guardar-dinheiro-em-especie-em-casa/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-23T14:02:28.000Z",
+          "alsoIn": [],
+          "score": 2.08
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-18h",
       "date": "2026-12-24",
       "slot": "18h",
@@ -4413,7 +4478,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T01:00:33.723Z",
+  "updatedAt": "2026-12-25T16:09:34.241Z",
   "sources": [
     {
       "name": "CISO Advisor",
