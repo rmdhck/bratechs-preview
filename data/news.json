@@ -1,6 +1,52 @@
 {
   "editions": [
     {
+      "id": "2026-12-26-12h",
+      "date": "2026-12-26",
+      "slot": "12h",
+      "publishedAt": "2026-12-26T15:26:21.213Z",
+      "items": [
+        {
+          "id": "IwMjYtMTU5NjUxLw",
+          "title": "Google descobre backdoor no Anacron que pode executar código como root no Linux",
+          "originalTitle": "Google descobre backdoor no Anacron que pode executar código como root no Linux",
+          "summary": "Uma auditoria do Google Security revelou código malicioso incorporado ao Anacron, utilitário de tarefas periódicas do Linux. A falha, registrada como CVE-2026-159651, pode permitir que um invasor com acesso local execute código como root. Debian [...] The post Google descobre backdoor no Anacron que…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/backdoor-no-anacron-linux-cve-2026-159651/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-26T01:18:06.000Z",
+          "alsoIn": [],
+          "score": 6.09
+        },
+        {
+          "id": "yaWRhZGUtbG9ncy8",
+          "title": "Rsyslog corrige falha que pode comprometer a confiança nos logs",
+          "originalTitle": "Rsyslog corrige falha que pode comprometer a confiança nos logs",
+          "summary": "Falha no driver OpenSSL do Rsyslog pode aceitar pares não autorizados em configurações específicas e comprometer a confiança nos logs de segurança. [...] The post Rsyslog corrige falha que pode comprometer a confiança nos logs appeared first on Minuto da Segurança da Informação .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/rsyslog-falha-autorizacao-integridade-logs/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-26T01:16:56.000Z",
+          "alsoIn": [],
+          "score": 2.89
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-18h",
       "date": "2026-12-25",
       "slot": "18h",
@@ -4543,7 +4589,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T00:49:24.647Z",
+  "updatedAt": "2026-12-26T15:26:21.213Z",
   "sources": [
     {
       "name": "CISO Advisor",
