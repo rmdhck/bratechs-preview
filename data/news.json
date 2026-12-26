@@ -4,7 +4,7 @@
       "id": "2026-12-25-18h",
       "date": "2026-12-25",
       "slot": "18h",
-      "publishedAt": "2026-12-25T20:22:51.501Z",
+      "publishedAt": "2026-12-26T00:49:24.647Z",
       "items": [
         {
           "id": "JlaWEtZG8tc3VsLw",
@@ -23,7 +23,7 @@
           },
           "publishedAt": "2026-12-25T17:04:09.000Z",
           "alsoIn": [],
-          "score": 4.37
+          "score": 3.72
         },
         {
           "id": "vY2FyLXNlbmhhcy8",
@@ -61,7 +61,7 @@
           },
           "publishedAt": "2026-12-23T18:01:34.000Z",
           "alsoIn": [],
-          "score": 1.88
+          "score": 1.86
         }
       ]
     },
@@ -4543,7 +4543,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T20:22:51.501Z",
+  "updatedAt": "2026-12-26T00:49:24.647Z",
   "sources": [
     {
       "name": "CISO Advisor",
