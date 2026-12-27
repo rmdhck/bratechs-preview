@@ -1,6 +1,33 @@
 {
   "editions": [
     {
+      "id": "2026-12-27-12h",
+      "date": "2026-12-27",
+      "slot": "12h",
+      "publishedAt": "2026-12-27T15:48:37.516Z",
+      "items": [
+        {
+          "id": "aWEtbm8tbmF0YWwv",
+          "title": "Seis países registram ataques cibernéticos em sequência no Natal",
+          "originalTitle": "Seis países registram ataques cibernéticos em sequência no Natal",
+          "summary": "Casos no Canadá, Austrália, Coreia do Sul, Itália, EUA e China incluem dados expostos, fraudes em pagamentos e roubo de dinheiro O post Seis países registram ataques cibernéticos em sequência no Natal apareceu primeiro em Olhar Digital .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/27/seguranca/seis-paises-registram-ataques-ciberneticos-em-sequencia-no-natal/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-27T14:49:18.000Z",
+          "alsoIn": [],
+          "score": 9.3
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-18h",
       "date": "2026-12-26",
       "slot": "18h",
@@ -4635,7 +4662,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T00:18:25.516Z",
+  "updatedAt": "2026-12-27T15:48:37.516Z",
   "sources": [
     {
       "name": "CISO Advisor",
