@@ -1,6 +1,33 @@
 {
   "editions": [
     {
+      "id": "2026-12-27-18h",
+      "date": "2026-12-27",
+      "slot": "18h",
+      "publishedAt": "2026-12-27T19:23:31.432Z",
+      "items": [
+        {
+          "id": "JpcHRvbW9lZGFzLw",
+          "title": "Hackers da Coreia do Norte usaram ChatGPT e Gemini em golpes com criptomoedas",
+          "originalTitle": "Hackers da Coreia do Norte usaram ChatGPT e Gemini em golpes com criptomoedas",
+          "summary": "Investigação identificou como hackers norte-coreanos usaram Gemini, ChatGPT e outras IAs para aplicar golpes e roubar criptomoedas O post Hackers da Coreia do Norte usaram ChatGPT e Gemini em golpes com criptomoedas apareceu primeiro em Olhar Digital .",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/27/seguranca/hackers-da-coreia-do-norte-usaram-chatgpt-e-gemini-em-golpes-com-criptomoedas/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-27T16:53:57.000Z",
+          "alsoIn": [],
+          "score": 6.01
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-12h",
       "date": "2026-12-27",
       "slot": "12h",
@@ -4662,7 +4689,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T15:48:37.516Z",
+  "updatedAt": "2026-12-27T19:23:31.432Z",
   "sources": [
     {
       "name": "CISO Advisor",
