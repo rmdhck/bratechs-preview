@@ -4,7 +4,7 @@
       "id": "2026-12-27-18h",
       "date": "2026-12-27",
       "slot": "18h",
-      "publishedAt": "2026-12-27T19:23:31.432Z",
+      "publishedAt": "2026-12-28T00:30:10.688Z",
       "items": [
         {
           "id": "JpcHRvbW9lZGFzLw",
@@ -23,7 +23,7 @@
           },
           "publishedAt": "2026-12-27T16:53:57.000Z",
           "alsoIn": [],
-          "score": 6.01
+          "score": 5.24
         }
       ]
     },
@@ -4689,7 +4689,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T19:23:31.432Z",
+  "updatedAt": "2026-12-28T00:30:10.688Z",
   "sources": [
     {
       "name": "CISO Advisor",
