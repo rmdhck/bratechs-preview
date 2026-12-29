@@ -1,6 +1,52 @@
 {
   "editions": [
     {
+      "id": "2026-12-29-12h",
+      "date": "2026-12-29",
+      "slot": "12h",
+      "publishedAt": "2026-12-29T16:53:51.002Z",
+      "items": [
+        {
+          "id": "yMDI2LTE1MjY1NC8",
+          "title": "CISA inclui falha crítica do SonicWall SMA1000 no catálogo de vulnerabilidades exploradas",
+          "originalTitle": "CISA inclui falha crítica do SonicWall SMA1000 no catálogo de vulnerabilidades exploradas",
+          "summary": "A agência de cibersegurança dos Estados Unidos adicionou a CVE-2026-152654 ao catálogo de vulnerabilidades com exploração conhecida (KEV), em 28 de dezembro. A falha crítica atinge a interface de gerenciamento de determinadas versões do SonicWall SMA1000 e pode permitir que um atacante altere…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/sonicwall-sma1000-cve-2026-152654/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-29T11:34:43.000Z",
+          "alsoIn": [],
+          "score": 9.85
+        },
+        {
+          "id": "YnJhc2lsLTIwMjYv",
+          "title": "Cenário da cibersegurança no Brasil em 2026: onde estamos e para onde vamos",
+          "originalTitle": "Cenário da cibersegurança no Brasil em 2026: onde estamos e para onde vamos",
+          "summary": "O balanço brasileiro de 2026 mostra que um incidente cibernético pode produzir consequências graves mesmo quando não há vazamento de dados. Ataques contra a disponibilidade, comprometimento de sistemas de autenticação e interrupções de serviços colocaram [...] The post Cenário da cibersegurança no…",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/cenario-ciberseguranca-brasil-2026/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-29T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 9.18
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-06h",
       "date": "2026-12-29",
       "slot": "06h",
@@ -4781,7 +4827,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29T03:24:58.463Z",
+  "updatedAt": "2026-12-29T16:53:51.002Z",
   "sources": [
     {
       "name": "CISO Advisor",
