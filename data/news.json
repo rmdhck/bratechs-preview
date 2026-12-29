@@ -1,6 +1,33 @@
 {
   "editions": [
     {
+      "id": "2026-12-29-06h",
+      "date": "2026-12-29",
+      "slot": "06h",
+      "publishedAt": "2026-12-29T03:24:58.463Z",
+      "items": [
+        {
+          "id": "LTUxLXBlbnRlc3Qv",
+          "title": "Kali Linux 2026.4 chega com cinco novas ferramentas, GNOME 51 e atualizações de segurança",
+          "originalTitle": "Kali Linux 2026.4 chega com cinco novas ferramentas, GNOME 51 e atualizações de segurança",
+          "summary": "O Kali Linux 2026.4, lançado em 24 de dezembro, encerra o ano com cinco novos pacotes de ferramentas, 148 atualizações de software, GNOME 51 e melhorias no NetHunter. A nova versão amplia as opções de [...] The post Kali Linux 2026.4 chega com cinco novas ferramentas, GNOME 51 e atualizações de…",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/kali-linux-2026-4-ferramentas-gnome-51-pentest/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-28T06:15:00.000Z",
+          "alsoIn": [],
+          "score": 2.46
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-18h",
       "date": "2026-12-28",
       "slot": "18h",
@@ -4754,7 +4781,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29T00:02:14.742Z",
+  "updatedAt": "2026-12-29T03:24:58.463Z",
   "sources": [
     {
       "name": "CISO Advisor",
