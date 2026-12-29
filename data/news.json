@@ -4,27 +4,8 @@
       "id": "2026-12-28-18h",
       "date": "2026-12-28",
       "slot": "18h",
-      "publishedAt": "2026-12-28T19:38:38.113Z",
+      "publishedAt": "2026-12-29T00:02:14.742Z",
       "items": [
-        {
-          "id": "pdGktZW0tMjAyNi8",
-          "title": "Crypto ID faz a Retrospectiva do ITI em 2026",
-          "originalTitle": "Crypto ID faz a Retrospectiva do ITI em 2026",
-          "summary": "Retrospectiva ITI 2026 reúne 17,6 milhões de certificados ativos, IA antifraude e preparação pós-quântica Mais de 40% das assinaturas GOV.BR já feitas ocorreram em 2026: 300 milhões, de um total acima de 700 milhões. O dado abre a retrospectiva publicada em 22 de dezembro pelo Instituto Nacional de…",
-          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
-          "category": "Phishing e golpes",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://cryptoid.com.br/icp-brasil/crypto-id-faz-a-retrospectiva-do-iti-em-2026/",
-          "source": {
-            "name": "Crypto ID",
-            "home": "https://cryptoid.com.br"
-          },
-          "publishedAt": "2026-12-28T12:31:40.000Z",
-          "alsoIn": [],
-          "score": 7.7
-        },
         {
           "id": "jaWJlcm5ldGljYS8",
           "title": "As ferramentas de IA que detectam e contêm ataques do e-mail à nuvem",
@@ -42,7 +23,7 @@
           },
           "publishedAt": "2026-12-28T06:00:00.000Z",
           "alsoIn": [],
-          "score": 7.43
+          "score": 7.13
         },
         {
           "id": "OC13ZWJzb2NrZXQv",
@@ -61,7 +42,26 @@
           },
           "publishedAt": "2026-12-28T16:02:36.000Z",
           "alsoIn": [],
-          "score": 6.62
+          "score": 5.99
+        },
+        {
+          "id": "LXF1ZS1wYXJlY2Uv",
+          "title": "Apagões de 2026 mostram por que a internet é mais frágil do que parece",
+          "originalTitle": "Apagões de 2026 mostram por que a internet é mais frágil do que parece",
+          "summary": "Falhas em Microsoft, Cloudflare, Google e AWS travaram bancos, empresas e tribunais no ano e expuseram riscos da nuvem O post Apagões de 2026 mostram por que a internet é mais frágil do que parece apareceu primeiro em Olhar Digital .",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/28/seguranca/apagoes-de-2026-mostram-por-que-a-internet-e-mais-fragil-do-que-parece/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-28T07:03:00.000Z",
+          "alsoIn": [],
+          "score": 4.09
         }
       ]
     },
@@ -4754,7 +4754,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T19:38:38.113Z",
+  "updatedAt": "2026-12-29T00:02:14.742Z",
   "sources": [
     {
       "name": "CISO Advisor",
