@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-30-18h",
+      "date": "2026-12-30",
+      "slot": "18h",
+      "publishedAt": "2026-12-30T19:02:47.450Z",
+      "items": [
+        {
+          "id": "1yYWRhci1hbnBkLw",
+          "title": "ANPD analisa impactos do ransomware sobre a proteção de dados e as obrigações da LGPD",
+          "originalTitle": "ANPD analisa impactos do ransomware sobre a proteção de dados e as obrigações da LGPD",
+          "summary": "O novo Radar Tecnológico da ANPD examina as relações entre ransomware e LGPD e mostra por que recuperar os sistemas é apenas uma parte da resposta a um ataque que compromete dados pessoais. A Agência [...] The post ANPD analisa impactos do ransomware sobre a proteção de dados e as obrigações da LGPD…",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/ransomware-lgpd-radar-anpd/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-30T06:10:00.000Z",
+          "alsoIn": [],
+          "score": 9
+        },
+        {
+          "id": "MjAyNi0xMjY1MDIv",
+          "title": "Falha crítica no TP-Link Omada Controller pode permitir execução remota de código",
+          "originalTitle": "Falha crítica no TP-Link Omada Controller pode permitir execução remota de código",
+          "summary": "A TP-Link divulgou seis vulnerabilidades no Omada Controller, entre elas uma falha crítica que pode permitir a execução remota de código sem autenticação prévia. Identificada como CVE-2026-126502, a fragilidade está em um serviço interno de [...] The post Falha crítica no TP-Link Omada Controller…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "critica",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/tp-link-omada-controller-cve-2026-126502/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-30T13:58:47.000Z",
+          "alsoIn": [],
+          "score": 8.39
+        },
+        {
+          "id": "b2tzLWFudGlnb3Mv",
+          "title": "Asus recomenda aposentar 239 notebooks antigos",
+          "originalTitle": "Asus recomenda aposentar 239 notebooks antigos",
+          "summary": "Falha de segurança afeta driver que deixou de receber atualizações. Lista inclui modelos vendidos no Brasil. Asus recomenda aposentar 239 notebooks antigos",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/asus-recomenda-aposentar-239-notebooks-antigos/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-30T14:43:55.000Z",
+          "alsoIn": [],
+          "score": 7.2
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-18h",
       "date": "2026-12-29",
       "slot": "18h",
@@ -4892,7 +4957,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-30T01:45:15.031Z",
+  "updatedAt": "2026-12-30T19:02:47.450Z",
   "sources": [
     {
       "name": "CISO Advisor",
