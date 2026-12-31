@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2026-12-31-18h",
+      "date": "2026-12-31",
+      "slot": "18h",
+      "publishedAt": "2026-12-31T21:10:20.620Z",
+      "items": [
+        {
+          "id": "cm9zLXdpbmRvd3Mv",
+          "title": "Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros",
+          "originalTitle": "Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros",
+          "summary": "Extensões nocivas podem capturar informações financeiras e códigos de uso único em uma campanha para Windows que se disfarça de atualizações da Microsoft. [...] The post Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros appeared first on Minuto da…",
+          "why": "Grupos patrocinados por Estados miram cadeias de fornecedores; organizações sensíveis devem redobrar a atenção.",
+          "category": "Espionagem",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/extensoes-maliciosas-dados-financeiros-windows/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-30T21:32:14.000Z",
+          "alsoIn": [],
+          "score": 5.35
+        },
+        {
+          "id": "zYS1pYS1yaXZhbC8",
+          "title": "Resumo do OD: FBI ajuda Google; Anthropic quase invadida; Grok “usa” IA rival",
+          "originalTitle": "Resumo do OD: FBI ajuda Google; Anthropic quase invadida; Grok “usa” IA rival",
+          "summary": "E mais: algoritmos de criptografia vulneráveis; Snapchat faz acordo; Diretor da Meta se desculpa O post Resumo do OD: FBI ajuda Google; Anthropic quase invadida; Grok “usa” IA rival apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/31/seguranca/resumo-do-od-fbi-ajuda-google-anthropic-quase-invadida-grok-usa-ia-rival/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-31T09:00:00.000Z",
+          "alsoIn": [],
+          "score": 4.46
+        },
+        {
+          "id": "ZXJuZWwtbGludXgv",
+          "title": "ConfusedTCP: falha no kernel Linux pode derrubar servidores remotamente",
+          "originalTitle": "ConfusedTCP: falha no kernel Linux pode derrubar servidores remotamente",
+          "summary": "Divulgada em 29 de dezembro, a vulnerabilidade CVE-2026-157840, conhecida como ConfusedTCP, está no processamento de tráfego de rede do kernel Linux e pode provocar a paralisação de servidores sem que um invasor precise se autenticar. [...] The post ConfusedTCP: falha no kernel Linux pode derrubar…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/confusedtcp-cve-2026-157840-falha-kernel-linux/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-30T13:58:02.000Z",
+          "alsoIn": [],
+          "score": 4.12
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-12h",
       "date": "2026-12-31",
       "slot": "12h",
@@ -5022,7 +5087,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T16:54:57.258Z",
+  "updatedAt": "2026-12-31T21:10:20.620Z",
   "sources": [
     {
       "name": "CISO Advisor",
