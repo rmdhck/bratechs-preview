@@ -4,26 +4,45 @@
       "id": "2026-12-31-18h",
       "date": "2026-12-31",
       "slot": "18h",
-      "publishedAt": "2026-12-31T21:10:20.620Z",
+      "publishedAt": "2027-01-01T01:46:32.127Z",
       "items": [
         {
-          "id": "cm9zLXdpbmRvd3Mv",
-          "title": "Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros",
-          "originalTitle": "Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros",
-          "summary": "Extensões nocivas podem capturar informações financeiras e códigos de uso único em uma campanha para Windows que se disfarça de atualizações da Microsoft. [...] The post Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros appeared first on Minuto da…",
-          "why": "Grupos patrocinados por Estados miram cadeias de fornecedores; organizações sensíveis devem redobrar a atenção.",
-          "category": "Espionagem",
+          "id": "1leHBsb3JhZGFzLw",
+          "title": "CISA adiciona oito vulnerabilidades exploradas ao KEV: Trellix, VMware e PaperCut exigem atenção",
+          "originalTitle": "CISA adiciona oito vulnerabilidades exploradas ao KEV: Trellix, VMware e PaperCut exigem atenção",
+          "summary": "CISA KEV inclui oito falhas em Trellix HX, VMware vCenter e PaperCut. Saiba quais produtos corrigir e como investigar a exposição anterior. [...] The post CISA adiciona oito vulnerabilidades exploradas ao KEV: Trellix, VMware e PaperCut exigem atenção appeared first on Minuto da Segurança da…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://minutodaseguranca.blog.br/extensoes-maliciosas-dados-financeiros-windows/",
+          "link": "https://minutodaseguranca.blog.br/cisa-kev-oito-vulnerabilidades-exploradas/",
           "source": {
             "name": "Minuto da Segurança",
             "home": "https://minutodaseguranca.blog.br"
           },
-          "publishedAt": "2026-12-30T21:32:14.000Z",
+          "publishedAt": "2026-12-31T21:18:24.000Z",
           "alsoIn": [],
-          "score": 5.35
+          "score": 6.68
+        },
+        {
+          "id": "b3MtY2xpZW50ZXMv",
+          "title": "Zoho confirma cópia de informações de clientes após engenharia social",
+          "originalTitle": "Zoho confirma cópia de informações de clientes após engenharia social",
+          "summary": "O comprometimento de duas contas de funcionários permitiu a cópia de registros comerciais internos da Zoho. Embora os dados armazenados nas aplicações dos clientes não tenham sido afetados, segundo a empresa, informações sobre contratos, cobranças e contatos podem favorecer golpes direcionados.…",
+          "why": "Golpes por e-mail e mensagem continuam sendo a porta de entrada mais comum; treinamento e filtros fazem diferença.",
+          "category": "Phishing e golpes",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/zoho-engenharia-social-dados-clientes/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-31T21:18:11.000Z",
+          "alsoIn": [],
+          "score": 6.68
         },
         {
           "id": "zYS1pYS1yaXZhbC8",
@@ -42,26 +61,7 @@
           },
           "publishedAt": "2026-12-31T09:00:00.000Z",
           "alsoIn": [],
-          "score": 4.46
-        },
-        {
-          "id": "ZXJuZWwtbGludXgv",
-          "title": "ConfusedTCP: falha no kernel Linux pode derrubar servidores remotamente",
-          "originalTitle": "ConfusedTCP: falha no kernel Linux pode derrubar servidores remotamente",
-          "summary": "Divulgada em 29 de dezembro, a vulnerabilidade CVE-2026-157840, conhecida como ConfusedTCP, está no processamento de tráfego de rede do kernel Linux e pode provocar a paralisação de servidores sem que um invasor precise se autenticar. [...] The post ConfusedTCP: falha no kernel Linux pode derrubar…",
-          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
-          "category": "Vulnerabilidade",
-          "severity": "media",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://minutodaseguranca.blog.br/confusedtcp-cve-2026-157840-falha-kernel-linux/",
-          "source": {
-            "name": "Minuto da Segurança",
-            "home": "https://minutodaseguranca.blog.br"
-          },
-          "publishedAt": "2026-12-30T13:58:02.000Z",
-          "alsoIn": [],
-          "score": 4.12
+          "score": 4.11
         }
       ]
     },
@@ -5087,7 +5087,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T21:10:20.620Z",
+  "updatedAt": "2027-01-01T01:46:32.127Z",
   "sources": [
     {
       "name": "CISO Advisor",
