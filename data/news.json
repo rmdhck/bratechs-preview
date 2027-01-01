@@ -1,6 +1,76 @@
 {
   "editions": [
     {
+      "id": "2027-01-01-18h",
+      "date": "2027-01-01",
+      "slot": "18h",
+      "publishedAt": "2027-01-01T21:33:31.334Z",
+      "items": [
+        {
+          "id": "b3JnYW5pemFjYW8v",
+          "title": "Brasil chega ao fim de 2026 com média de 4 mil ataques cibernéticos semanais por organização",
+          "originalTitle": "Brasil chega ao fim de 2026 com média de 4 mil ataques cibernéticos semanais por organização",
+          "summary": "No mundo, volume semanal recua 9% em relação a outubro, mas permanece 16% acima do registrado em 2025; ataques de ransomware atingem recorde histórico Em novembro de 2026, as organizações brasileiras registraram uma média de 4.009 ataques cibernéticos por semana, alta de 20% na comparação com…",
+          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
+          "category": "Ransomware",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://cryptoid.com.br/ciberseguranca-seguranca-da-informacao/brasil-chega-ao-fim-de-2026-com-media-de-4-mil-ataques-ciberneticos-semanais-por-organizacao/",
+          "source": {
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
+          },
+          "publishedAt": "2027-01-01T12:30:00.000Z",
+          "alsoIn": [],
+          "score": 8.97
+        },
+        {
+          "id": "YS1lLWRvLXBlcnUv",
+          "title": "Certificação digital: estudo compara os modelos de confiança do Brasil, da Colômbia e do Peru",
+          "originalTitle": "Certificação digital: estudo compara os modelos de confiança do Brasil, da Colômbia e do Peru",
+          "summary": "Pesquisa analisa diferenças entre as infraestruturas de chaves públicas e os desafios ao reconhecimento transfronteiriço de certificados digitais. O post Certificação digital: estudo compara os modelos de confiança do Brasil, da Colômbia e do Peru apareceu primeiro em CryptoID .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://cryptoid.com.br/artigos-de-opiniao/certificacao-digital-estudo-compara-os-modelos-de-confianca-do-brasil-da-colombia-e-do-peru/",
+          "source": {
+            "name": "Crypto ID",
+            "home": "https://cryptoid.com.br"
+          },
+          "publishedAt": "2026-12-31T15:04:35.000Z",
+          "alsoIn": [],
+          "score": 5.94
+        },
+        {
+          "id": "vLWRvLWdlbWluaS8",
+          "title": "Surpresa natalina: hacker invade Google e rouba código do Gemini",
+          "originalTitle": "Surpresa natalina: hacker invade Google e rouba código do Gemini",
+          "summary": "Ataque atingiu dois modelos de IA em um ambiente de testes na nuvem. Empresa diz que não há indícios de acesso a dados de usuários. Surpresa natalina: hacker invade Google e rouba código do Gemini",
+          "why": "Erros de configuração em nuvem estão entre as maiores causas de exposição de dados.",
+          "category": "Nuvem",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://tecnoblog.net/noticias/surpresa-natalina-hacker-invade-google-e-rouba-codigo-do-gemini/",
+          "source": {
+            "name": "Tecnoblog",
+            "home": "https://tecnoblog.net"
+          },
+          "publishedAt": "2026-12-30T11:50:50.000Z",
+          "alsoIn": [
+            {
+              "name": "IT Forum",
+              "link": "https://itforum.com.br/noticias/roubo-codigo-gemini-google/"
+            }
+          ],
+          "score": 5.05
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-12h",
       "date": "2027-01-01",
       "slot": "12h",
@@ -5152,7 +5222,7 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-01T17:01:16.823Z",
+  "updatedAt": "2027-01-01T21:33:31.334Z",
   "sources": [
     {
       "name": "CISO Advisor",
