@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2027-01-01-12h",
+      "date": "2027-01-01",
+      "slot": "12h",
+      "publishedAt": "2027-01-01T17:01:16.823Z",
+      "items": [
+        {
+          "id": "MtZG8tY2xhdWRlLw",
+          "title": "Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude",
+          "originalTitle": "Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude",
+          "summary": "Mesmo depois de desativar um dos mecanismos, a empresa foi associada a outros sistemas capazes de coletar informações sobre computadores e atividades dos usuários O post Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-enfrenta-nova-crise-de-privacidade-apos-rastrear-usuarios-do-claude/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2027-01-01T13:59:08.000Z",
+          "alsoIn": [],
+          "score": 5.62
+        },
+        {
+          "id": "cm9zLXdpbmRvd3Mv",
+          "title": "Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros",
+          "originalTitle": "Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros",
+          "summary": "Extensões nocivas podem capturar informações financeiras e códigos de uso único em uma campanha para Windows que se disfarça de atualizações da Microsoft. [...] The post Campanha usa falsas atualizações para instalar extensões maliciosas e roubar dados financeiros appeared first on Minuto da…",
+          "why": "Grupos patrocinados por Estados miram cadeias de fornecedores; organizações sensíveis devem redobrar a atenção.",
+          "category": "Espionagem",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/extensoes-maliciosas-dados-financeiros-windows/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2026-12-30T21:32:14.000Z",
+          "alsoIn": [],
+          "score": 4.93
+        },
+        {
+          "id": "LWRlc2F0aXZhZGEv",
+          "title": "Bug no Codex fez OpenAI receber códigos privados mesmo com coleta desativada",
+          "originalTitle": "Bug no Codex fez OpenAI receber códigos privados mesmo com coleta desativada",
+          "summary": "Companhia, porém, não consegue informar individualmente quais arquivos recebeu e estima que levará cerca de cinco dias para concluir a exclusão das informações armazenadas O post Bug no Codex fez OpenAI receber códigos privados mesmo com coleta desativada apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2027/01/01/seguranca/bug-no-codex-fez-openai-receber-codigos-privados-mesmo-com-coleta-desativada/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2027-01-01T14:32:33.000Z",
+          "alsoIn": [],
+          "score": 4.51
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-18h",
       "date": "2026-12-31",
       "slot": "18h",
@@ -5087,7 +5152,7 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-01T01:46:32.127Z",
+  "updatedAt": "2027-01-01T17:01:16.823Z",
   "sources": [
     {
       "name": "CISO Advisor",
