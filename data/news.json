@@ -4,69 +4,64 @@
       "id": "2027-01-01-18h",
       "date": "2027-01-01",
       "slot": "18h",
-      "publishedAt": "2027-01-01T21:33:31.334Z",
+      "publishedAt": "2027-01-02T01:47:58.467Z",
       "items": [
         {
-          "id": "b3JnYW5pemFjYW8v",
-          "title": "Brasil chega ao fim de 2026 com média de 4 mil ataques cibernéticos semanais por organização",
-          "originalTitle": "Brasil chega ao fim de 2026 com média de 4 mil ataques cibernéticos semanais por organização",
-          "summary": "No mundo, volume semanal recua 9% em relação a outubro, mas permanece 16% acima do registrado em 2025; ataques de ransomware atingem recorde histórico Em novembro de 2026, as organizações brasileiras registraram uma média de 4.009 ataques cibernéticos por semana, alta de 20% na comparação com…",
-          "why": "Ransomware segue como a principal causa de paralisação de operações; backups testados e EDR ativo reduzem o impacto.",
-          "category": "Ransomware",
-          "severity": "alta",
-          "lang": "pt",
-          "ai": false,
-          "link": "https://cryptoid.com.br/ciberseguranca-seguranca-da-informacao/brasil-chega-ao-fim-de-2026-com-media-de-4-mil-ataques-ciberneticos-semanais-por-organizacao/",
-          "source": {
-            "name": "Crypto ID",
-            "home": "https://cryptoid.com.br"
-          },
-          "publishedAt": "2027-01-01T12:30:00.000Z",
-          "alsoIn": [],
-          "score": 8.97
-        },
-        {
-          "id": "YS1lLWRvLXBlcnUv",
-          "title": "Certificação digital: estudo compara os modelos de confiança do Brasil, da Colômbia e do Peru",
-          "originalTitle": "Certificação digital: estudo compara os modelos de confiança do Brasil, da Colômbia e do Peru",
-          "summary": "Pesquisa analisa diferenças entre as infraestruturas de chaves públicas e os desafios ao reconhecimento transfronteiriço de certificados digitais. O post Certificação digital: estudo compara os modelos de confiança do Brasil, da Colômbia e do Peru apareceu primeiro em CryptoID .",
+          "id": "cy1kby1jbGF1ZGUv",
+          "title": "Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude",
+          "originalTitle": "Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude",
+          "summary": "Informações incluíam títulos de conversas, projetos e arquivos criados com o chatbot O post Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude apareceu primeiro em Olhar Digital .",
           "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
           "category": "Ameaças",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://cryptoid.com.br/artigos-de-opiniao/certificacao-digital-estudo-compara-os-modelos-de-confianca-do-brasil-da-colombia-e-do-peru/",
+          "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-admite-que-compartilhou-dados-de-conversas-e-localizacao-de-usuarios-do-claude/",
           "source": {
-            "name": "Crypto ID",
-            "home": "https://cryptoid.com.br"
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
           },
-          "publishedAt": "2026-12-31T15:04:35.000Z",
+          "publishedAt": "2027-01-01T21:31:46.000Z",
           "alsoIn": [],
-          "score": 5.94
+          "score": 5.41
         },
         {
-          "id": "vLWRvLWdlbWluaS8",
-          "title": "Surpresa natalina: hacker invade Google e rouba código do Gemini",
-          "originalTitle": "Surpresa natalina: hacker invade Google e rouba código do Gemini",
-          "summary": "Ataque atingiu dois modelos de IA em um ambiente de testes na nuvem. Empresa diz que não há indícios de acesso a dados de usuários. Surpresa natalina: hacker invade Google e rouba código do Gemini",
-          "why": "Erros de configuração em nuvem estão entre as maiores causas de exposição de dados.",
-          "category": "Nuvem",
+          "id": "ZXJuZWwtbGludXgv",
+          "title": "ConfusedTCP: falha no kernel Linux pode derrubar servidores remotamente",
+          "originalTitle": "ConfusedTCP: falha no kernel Linux pode derrubar servidores remotamente",
+          "summary": "Divulgada em 29 de dezembro, a vulnerabilidade CVE-2026-157840, conhecida como ConfusedTCP, está no processamento de tráfego de rede do kernel Linux e pode provocar a paralisação de servidores sem que um invasor precise se autenticar. [...] The post ConfusedTCP: falha no kernel Linux pode derrubar…",
+          "why": "Falhas exploráveis exigem atualização rápida; vale revisar se o sistema afetado existe no seu ambiente.",
+          "category": "Vulnerabilidade",
           "severity": "media",
           "lang": "pt",
           "ai": false,
-          "link": "https://tecnoblog.net/noticias/surpresa-natalina-hacker-invade-google-e-rouba-codigo-do-gemini/",
+          "link": "https://minutodaseguranca.blog.br/confusedtcp-cve-2026-157840-falha-kernel-linux/",
           "source": {
-            "name": "Tecnoblog",
-            "home": "https://tecnoblog.net"
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
           },
-          "publishedAt": "2026-12-30T11:50:50.000Z",
-          "alsoIn": [
-            {
-              "name": "IT Forum",
-              "link": "https://itforum.com.br/noticias/roubo-codigo-gemini-google/"
-            }
-          ],
-          "score": 5.05
+          "publishedAt": "2026-12-30T13:58:02.000Z",
+          "alsoIn": [],
+          "score": 3.84
+        },
+        {
+          "id": "F1aXNhcy0yMDI2Lw",
+          "title": "IA na cibersegurança: do código-fonte ao chão de fábrica, o que revelam as pesquisas de 2026",
+          "originalTitle": "IA na cibersegurança: do código-fonte ao chão de fábrica, o que revelam as pesquisas de 2026",
+          "summary": "Dez pesquisas de 2026 revelam como a inteligência artificial transforma a segurança de aplicações, dados, operações e indústria — e por que a governança precisa acompanhar a autonomia. [...] The post IA na cibersegurança: do código-fonte ao chão de fábrica, o que revelam as pesquisas de 2026…",
+          "why": "A IA acelera tanto ataques quanto defesas; políticas de uso e monitoramento são essenciais.",
+          "category": "IA e segurança",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/ia-ciberseguranca-pesquisas-2026/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2027-01-01T06:00:00.000Z",
+          "alsoIn": [],
+          "score": 3.53
         }
       ]
     },
@@ -5222,7 +5217,7 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-01T21:33:31.334Z",
+  "updatedAt": "2027-01-02T01:47:58.467Z",
   "sources": [
     {
       "name": "CISO Advisor",
