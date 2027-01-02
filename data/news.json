@@ -1,6 +1,71 @@
 {
   "editions": [
     {
+      "id": "2027-01-02-12h",
+      "date": "2027-01-02",
+      "slot": "12h",
+      "publishedAt": "2027-01-02T15:56:31.072Z",
+      "items": [
+        {
+          "id": "lY2FvLWNvbnRhcy8",
+          "title": "Golpes com dados vazados e IA: o que ainda protege suas contas",
+          "originalTitle": "Golpes com dados vazados e IA: o que ainda protege suas contas",
+          "summary": "Vazamentos e inteligência artificial deixam os golpes mais convincentes. Veja quais cuidados com senhas, autenticação e mensagens continuam fazendo diferença. [...] The post Golpes com dados vazados e IA: o que ainda protege suas contas appeared first on Minuto da Segurança da Informação .",
+          "why": "Dados expostos alimentam golpes e fraudes direcionadas; acompanhe comunicados e reforce a autenticação.",
+          "category": "Vazamento de dados",
+          "severity": "alta",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://minutodaseguranca.blog.br/golpes-dados-vazados-ia-protecao-contas/",
+          "source": {
+            "name": "Minuto da Segurança",
+            "home": "https://minutodaseguranca.blog.br"
+          },
+          "publishedAt": "2027-01-02T06:00:35.000Z",
+          "alsoIn": [],
+          "score": 8.78
+        },
+        {
+          "id": "1kZS1pbnZhc2FvLw",
+          "title": "Após ataque ao Google, Anthropic barra tentativas de invasão",
+          "originalTitle": "Após ataque ao Google, Anthropic barra tentativas de invasão",
+          "summary": "Segundo uma fonte ouvida pela Reuters, a empresa não encontrou evidências de que informações ou tecnologias tenham sido comprometidas O post Após ataque ao Google, Anthropic barra tentativas de invasão apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/30/seguranca/apos-ataque-ao-google-anthropic-barra-tentativas-de-invasao/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-30T21:39:05.000Z",
+          "alsoIn": [],
+          "score": 3.23
+        },
+        {
+          "id": "cmEtZW1wcmVzYXMv",
+          "title": "Itália registra aumento de dez vezes em incidentes cibernéticos contra empresas",
+          "originalTitle": "Itália registra aumento de dez vezes em incidentes cibernéticos contra empresas",
+          "summary": "Entre 1º de outubro e 28 de dezembro, foram identificados 1.422 episódios com impacto confirmado, contra 137 no mesmo período do ano anterior O post Itália registra aumento de dez vezes em incidentes cibernéticos contra empresas apareceu primeiro em Olhar Digital .",
+          "why": "Acompanhar o cenário de ameaças ajuda a priorizar investimentos e respostas.",
+          "category": "Ameaças",
+          "severity": "media",
+          "lang": "pt",
+          "ai": false,
+          "link": "https://olhardigital.com.br/2026/12/30/seguranca/italia-registra-aumento-de-dez-vezes-em-incidentes-ciberneticos-contra-empresas/",
+          "source": {
+            "name": "Olhar Digital",
+            "home": "https://olhardigital.com.br"
+          },
+          "publishedAt": "2026-12-30T19:18:35.000Z",
+          "alsoIn": [],
+          "score": 3.22
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-18h",
       "date": "2027-01-01",
       "slot": "18h",
@@ -5217,7 +5282,7 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-02T01:47:58.467Z",
+  "updatedAt": "2027-01-02T15:56:31.072Z",
   "sources": [
     {
       "name": "CISO Advisor",
